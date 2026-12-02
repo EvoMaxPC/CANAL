@@ -1,0 +1,44 @@
+# Cómo comprobar si una optimización ayuda en tu PC
+
+Este procedimiento compara ajustes sin dar por hecho que un consejo de YouTube funcione en todos los equipos. El Modo Juego y la preferencia gráfica «Alto rendimiento» son ajustes diferentes.
+
+## 1. Preparación
+
+- Elegí el benchmark interno de un juego o una ruta corta y reproducible. Conservá resolución, calidad, modo de pantalla, límite de FPS, versión del juego y controladores.
+- Mantené la misma alimentación, aplicaciones, captura y overlays. Evitá programas innecesarios y no agregues una segunda herramienta de monitoreo solo en algunas pasadas.
+- Calentá el equipo hasta una temperatura habitual y dejá terminar la compilación inicial de shaders. Anotá el juego, hardware, versión de Windows, driver, estado de los ajustes y condiciones.
+
+## 2. Captura
+
+1. Descargá [Intel PresentMon desde su sitio oficial](https://game.intel.com/us/intel-presentmon/) o usá el benchmark interno del juego si ofrece estas métricas. La compatibilidad y los nombres de los controles dependen de la versión y del juego.
+2. Abrí el juego y seleccioná su proceso en PresentMon. Empezá una captura, recorré la misma escena y detené la captura al terminar. Conservá los archivos de cada pasada y su resumen. Evitá capturar menús o cargas, salvo que formen parte de la prueba.
+3. Compará FPS promedio, 1 % bajo y tiempos de fotograma. El promedio resume el rendimiento general; el 1 % bajo ayuda a ver los cuadros más lentos; los picos altos de frametime pueden coincidir con tirones. Usá la misma herramienta y definición de métrica en todas las pasadas.
+
+## 3. Comparación de ajustes
+
+Para una comparación básica del Modo Juego, alterná activado/desactivado/activado/desactivado. Hacé varias pasadas de igual duración, anotá la variación y repetí si los resultados se superponen.
+
+Si querés separar el efecto del Modo Juego y de la preferencia gráfica, probá las cuatro combinaciones, sin cambiar otras variables:
+
+| Modo Juego | Preferencia gráfica del juego |
+|---|---|
+| Desactivado | Dejar que Windows decida |
+| Activado | Dejar que Windows decida |
+| Desactivado | Alto rendimiento |
+| Activado | Alto rendimiento |
+
+Repetí y alterná el orden de las combinaciones; reiniciá el juego tras cambiar la preferencia gráfica. En Windows 11: **Configuración → Sistema → Pantalla → Gráficos → elegir juego → Opciones**. Los nombres y rutas pueden variar según versión. La opción «Alto rendimiento» selecciona una preferencia de GPU cuando hay más de una: si solo hay una GPU integrada, ambas opciones pueden apuntar a la misma. No implica un aumento automático de potencia ni es un plan de energía.
+
+Si calculás un cambio porcentual, indicá claramente qué comparación usaste: `(FPS nuevo − FPS de referencia) / FPS de referencia × 100`. No concluyas que un ajuste funciona si la diferencia es similar a la variación entre pasadas. Una asociación reproducible no identifica necesariamente el mecanismo causal.
+
+## Caso reportado para este video
+
+El usuario informó aproximadamente **10 % más de FPS** en una ASUS PN64 con Intel Core i3-1220P, 16 GB de RAM, gráficos integrados Intel UHD y SSD de 480 GB, al mantener el Modo Juego desactivado y no usar la preferencia gráfica «Alto rendimiento». No se proporcionaron los datos crudos ni detalles del juego; por lo tanto, el resultado no fue verificado independientemente y no permite atribuir la diferencia a un ajuste concreto ni generalizarla.
+
+## Fuentes
+
+- [ASUS: especificaciones del ExpertCenter PN64](https://www.asus.com/displays-desktops/mini-pcs/pn-series/asus-expertcenter-pn64/techspec/).
+- [Intel PresentMon: funciones y descarga](https://game.intel.com/us/intel-presentmon/).
+- [PresentMon: documentación de la aplicación de captura](https://github.com/GameTechDev/PresentMon/blob/main/README-CaptureApplication.md).
+- [Microsoft: optimizaciones y preferencias gráficas en Windows 11](https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11).
+- [Xbox Support: Modo Juego](https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/use-game-mode-gaming-on-pc).
