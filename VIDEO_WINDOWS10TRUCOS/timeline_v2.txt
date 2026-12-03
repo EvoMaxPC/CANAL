@@ -1,0 +1,12 @@
+0.00	42.03	Introducción
+41.43	76.90	Truco 1: Animaciones pesadas
+76.30	113.40	Truco 2: Programas de inicio
+112.80	165.11	Truco 3: Publicidad
+164.51	209.58	Truco 4: Súper portapapeles
+208.98	256.71	Truco 5: Modo de juego + HAGS
+256.11	301.22	Truco 6: Bloatware
+300.62	349.02	Truco 7: Sensor de almacenamiento
+348.42	391.62	Truco 8: Atajo secreto pantalla congelada
+391.02	442.36	Truco 9: DNS DoH 1.1.1.1
+441.76	480.16	Truco 10: Telemetría
+479.56	514.59	Conclusión
