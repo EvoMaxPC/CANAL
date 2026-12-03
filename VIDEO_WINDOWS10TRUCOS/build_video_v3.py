@@ -29,8 +29,6 @@ logo = os.path.join(FX, "logo_av.mp4")
 assert os.path.exists(logo), "falta logo_av.mp4"
 seg_av.append(logo); seg_durs.append(2.0)
 print("logo segment ok (2.0s)", flush=True)
-
-motion_idx = 0
 for seg_idx, (slides, audio, astart, adur, name) in enumerate(D.SEGMENTS):
     full = duration(os.path.join(D.AUDIO, audio))
     if adur is None:
@@ -38,18 +36,12 @@ for seg_idx, (slides, audio, astart, adur, name) in enumerate(D.SEGMENTS):
     seg_dur = adur + PAD
     seg_durs.append(seg_dur)
     sub_dur = seg_dur / len(slides)
-    frames = max(30, int(round(sub_dur * 30)))
     sub_files = []
     for si, sl in enumerate(slides):
         out = os.path.join(SUB, f"{name}_s{si}.mp4")
         sub_files.append(out)
         if os.path.exists(out) and os.path.getsize(out) > 10_000:
             continue
-        if motion_idx % 2 == 0:
-            z = f"1+0.10*on/{frames}"
-        else:
-            z = f"1.10-0.10*on/{frames}"
-        motion_idx += 1
         # ¿subclip con gráfico animado?
         chart = None
         if name == "seg05_t05" and si == 3:
@@ -57,9 +49,9 @@ for seg_idx, (slides, audio, astart, adur, name) in enumerate(D.SEGMENTS):
         if name == "seg07_t07" and si == 3:
             chart = ("storage", 0.5)
         if chart is None:
-            vf = (f"scale=2560:1440,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-                  f":d={frames}:s=1920x1080:fps=30,format=yuv420p")
-            run([FF, "-y", "-i", os.path.join(SLIDES, sl), "-vf", vf, "-t", f"{sub_dur:.3f}",
+            # plano FIJO (sin zoom/ken burns)
+            run([FF, "-y", "-loop", "1", "-framerate", "30", "-t", f"{sub_dur:.3f}",
+                 "-i", os.path.join(SLIDES, sl), "-vf", "format=yuv420p",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-r", "30", out],
                 f"sub {name} s{si}")
         else:
@@ -68,9 +60,8 @@ for seg_idx, (slides, audio, astart, adur, name) in enumerate(D.SEGMENTS):
             ox, oy = (S3.GPU_REGION if kind == "gpu" else S3.STORAGE_REGION)[:2]
             fc = (f"[0:v]fps=30[bg];"
                   f"[1:v]fps=30[cs];"
-                  f"[bg][cs]overlay=x={ox}:y={oy}:enable='gte(t,{delay})':eof_action=repeat[c0];"
-                  f"[c0]scale=2560:1440,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-                  f":d=1:s=1920x1080:fps=30,format=yuv420p[v]")
+                  f"[bg][cs]overlay=x={ox}:y={oy}:enable='gte(t,{delay})':eof_action=repeat,"
+                  f"format=yuv420p[v]")
             cmd = [FF, "-y", "-loop", "1", "-framerate", "30", "-t", f"{sub_dur:.3f}",
                    "-i", os.path.join(SLIDES, sl),
                    "-framerate", "30", "-i", seq,
