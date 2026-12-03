@@ -6,7 +6,7 @@ Honestidad: sin porcentajes inventados; los `changes` son cualitativos.
 
 TRICKS = [
     dict(
-        n=1, slug="t01", shot="t01_sysdm", photo="bg_t01.jpg",
+        n=1, slug="t01", shot="t01_sysdm", photo="v4/shots/t01_prop.png",
         title="DESACTIVAR ANIMACIONES",
         sub="Menos efectos, más respuesta",
         problem=dict(
@@ -184,7 +184,7 @@ TRICKS = [
                      "Descargas con antigüedad controlada"],
             limits="Revisa qué borra antes de la primera limpieza.")),
     dict(
-        n=8, slug="t08", shot=None, photo="bg_t08.jpg",
+        n=8, slug="t08", shot=None, photo="v4/shots/t08_screen.png",
         title="PANTALLA CONGELADA",
         sub="Win + Ctrl + Shift + B",
         problem=dict(
@@ -233,7 +233,7 @@ TRICKS = [
                      "Menos metadatos para tu ISP"],
             limits="La velocidad depende de tu DNS actual.")),
     dict(
-        n=10, slug="t10", shot="t10_diag", photo="bg_t10.jpg",
+        n=10, slug="t10", shot="t10_opt", photo="v4/shots/t10_diag.png",
         title="FRENAR LA TELEMETRÍA",
         sub="Privacidad → Diagnóstico",
         problem=dict(

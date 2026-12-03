@@ -85,3 +85,23 @@
 - SRT re-timado +10.10 s (primer cue: 00:00:12.100) y capítulos de la
   descripción desplazados en consecuencia.
 - Duración final: **8:56.00** · el V4 base sin bumper queda en el commit `317ae84`.
+
+## 12. Reemplazo de capturas por imágenes del usuario (ronda 1 + 2)
+
+- **13 imágenes** entregadas por el usuario (11 + 2 faltantes) integradas sin forzar
+  las que chocaban con la narración:
+  - `thumbnail_youtube_v4.png` ← "10 TRUCOS OCULTOS DE PC / CERO MITOS" (4.jpg).
+  - Truco 01: demo ← *Opciones de rendimiento* (Sin título); foto de contexto del
+    problema/resultados ← *Propiedades del sistema* (image-3).
+  - Trucos 02/04/05/06/07: demos ← startup, portapapeles, modo de juego, apps
+    instaladas, almacenamiento (2/4/5/10/7.webp).
+  - Truco 08: foto de fondo (problema + teclas WIN+CTRL+SHIFT+B) ← escritorio (8.webp).
+  - Truco 10: foto problema/resultados ← *Diagnósticos* superior (3.webp); demo ←
+    *Enviar datos de diagnóstico necesarios* (image-2), acción exacta de la narración.
+  - `6.webp` (Game Bar) y `9.webp` (Protección del sistema): sin slot compatible con
+    la narración → guardados en `v4/shots/extra_6.png` / `extra_9.png`.
+- Trucos 03 y 09 conservan sus capturas originales (ya coincidían con el audio).
+- Proceso: slides reconstruidos, 25 segmentos re-renderizados, `build_video_v4` +
+  `build_final_v4` + concat de bumper re-ejecutados. QC: 536.00 s (8:56),
+  41,695,574 B, 17 fotogramas verificados (sheet `v4/qc_img_sheet.png`), RMS
+  coherente en bumper/cuerpo/final, SRT primer cue 00:00:12,100.

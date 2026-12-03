@@ -37,11 +37,21 @@ def _save(img, name):
     return True
 
 
+def _photo_path(photo):
+    """Ruta de foto: relativas a BASE (v4/shots/...) o por defecto en v3/."""
+    if not photo:
+        return None
+    cand = os.path.join(BASE, photo)
+    if os.path.exists(cand):
+        return cand
+    return os.path.join(PHOTOS, photo)
+
+
 def tech_bg(photo=None, dimf=0.34, grid=True):
     img = Image.new("RGBA", (W, H), B.BLACK + (255,))
     if photo:
-        p = os.path.join(PHOTOS, photo)
-        if os.path.exists(p):
+        p = _photo_path(photo)
+        if p and os.path.exists(p):
             ph = B.cover(Image.open(p).convert("RGB"), W, H)
             ph = Image.blend(Image.new("RGB", (W, H), B.BLACK), ph, dimf)
             img.alpha_composite(ph.convert("RGBA"))
@@ -234,8 +244,8 @@ def slide_result(t):
     img.alpha_composite(comp, (70, 270))
     # panel lateral: foto del truco atenuada como contexto
     if t["photo"]:
-        p = os.path.join(PHOTOS, t["photo"])
-        if os.path.exists(p):
+        p = _photo_path(t["photo"])
+        if p and os.path.exists(p):
             ph = B.cover(Image.open(p).convert("RGB"), 640, 520)
             ph = Image.blend(Image.new("RGB", (640, 520), B.BLACK), ph, 0.30)
             img.alpha_composite(ph.convert("RGBA"), (1220, 270))
