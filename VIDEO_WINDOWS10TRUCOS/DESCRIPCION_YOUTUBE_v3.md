@@ -15,15 +15,15 @@ Subtítulos palabra por palabra, fondos cinematográficos, gráficos animados y 
 👇 CAPÍTULOS
 00:00 Introducción
 00:42 Truco 1: Desactivar las animaciones pesadas (sysdm.cpl)
-01:17 Truco 2: Apagar los programas fantasma de inicio
+01:19 Truco 2: Apagar los programas fantasma de inicio
 01:54 Truco 3: Matar la publicidad y sugerencias del sistema
 02:45 Truco 4: Activar el súper portapapeles (Windows + V)
 03:30 Truco 5: Modo de juego y GPU acelerada por hardware (HAGS)
 04:17 Truco 6: Eliminar el bloatware y juegos basura
-05:01 Truco 7: Limpieza automática con Sensor de almacenamiento
+05:02 Truco 7: Limpieza automática con Sensor de almacenamiento
 05:49 Truco 8: El atajo secreto cuando se congela la pantalla (Win + Ctrl + Shift + B)
 06:32 Truco 9: Navegar más rápido y privado con DoH (DNS 1.1.1.1)
-07:23 Truco 10: Frenar la telemetría agresiva de Windows
+07:24 Truco 10: Frenar la telemetría agresiva de Windows
 08:01 Conclusión y próximo video
 
 Dime en los comentarios: ¿cuál de estos trucos no conocías? ¿El atajo de pantalla congelada o el portapapeles con historial?

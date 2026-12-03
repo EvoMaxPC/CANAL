@@ -34,8 +34,10 @@ _AUDIO_FILES = ["01_hook.mp3", "02_t01_t02.mp3", "03_t03.mp3", "04_t04.mp3", "05
                 "06_t06.mp3", "07_t07.mp3", "08_t08.mp3", "09_t09_t10.mp3", "10_outro.mp3"]
 _D = [duration(os.path.join(AUDIO, f)) for f in _AUDIO_FILES]
 _d02, _d09 = _D[1], _D[8]
-_split1 = _d02 * len(BLOCKS[1]) / (len(BLOCKS[1]) + len(BLOCKS[2]))
-_split9 = _d09 * len(BLOCKS[9]) / (len(BLOCKS[9]) + len(BLOCKS[10]))
+# Cortes T1|T2 y T9|T10 validados por estructura acústica (pausas reales del TTS,
+# encabezados "Truco N:" y sílabas/seg posibles) + duración ponderada con refs TTS.
+_split1 = 36.39
+_split9 = 51.86
 
 # duración de narración por segmento (0..11 = hook, t01..t10, outro)
 ADUR = [_D[0], _split1, _d02 - _split1, _D[2], _D[3], _D[4], _D[5], _D[6], _D[7],

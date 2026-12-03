@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Final V3 en 2 pasadas: 1) xfade 13 segmentos + timeline, 2) sfx + subs ASS + música duck + encode lento."""
-import os, sys, subprocess
+import os, sys, subprocess, wave
+import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import v3_data as D
 
@@ -102,10 +103,55 @@ if not (os.path.exists(sfx_path) and os.path.getsize(sfx_path) > 100_000):
         events.append((starts[i] + 0.5, "boom", 0.35, 50 + i))
     D.synth_sfx(sfx_path, events, vdur)
 
-# ================= SUBS ASS (palabra a palabra) =================
+# ================= SUBS ASS (palabra a palabra, anclado a pausas reales) =================
 def ass_time(t):
     h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
     return f"{h}:{m:02d}:{s:05.2f}"
+
+def _srt_time(t):
+    ms = int(round(max(0.0, t) * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+PUNCT = (".", "!", "?", "…", ";", ":")
+_pause_cache = {}
+
+def seg_pauses(i):
+    """Pausas reales (inicio, fin) en tiempo local del segmento i."""
+    if i in _pause_cache:
+        return _pause_cache[i]
+    runs = []
+    try:
+        _, mp3, astart, _, _ = D.SEGMENTS[i]
+        adur_i = D.ADUR[i]
+        out = f"/tmp/_pause_{i}.wav"
+        subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{astart:.3f}",
+                        "-t", f"{adur_i + 0.05:.3f}", "-i", os.path.join(D.AUDIO, mp3),
+                        "-ac", "1", "-ar", "16000", out], check=True)
+        wf = wave.open(out)
+        x = np.frombuffer(wf.readframes(wf.getnframes()), dtype="<i2").astype(np.float64)
+        wf.close()
+        hop = 160
+        n = len(x) // hop
+        rms = np.sqrt(np.array([(x[k * hop:(k + 1) * hop] ** 2).mean() for k in range(n)]))
+        thr = 0.07 * np.percentile(rms, 97)
+        mask = rms < thr
+        k = 0
+        while k < n:
+            if mask[k]:
+                j = k
+                while j < n and mask[j]:
+                    j += 1
+                if (j - k) * 10 >= 110:
+                    t0, t1 = k * 0.01, j * 0.01
+                    if t0 >= 0.15 and t1 <= adur_i - 0.05:
+                        runs.append((t0, t1))
+                k = j
+            else:
+                k += 1
+    except Exception as e:
+        print(f"  [subs] pausas seg {i} no disponibles: {e}", flush=True)
+    _pause_cache[i] = runs
+    return runs
 
 ass_path = os.path.join(FX, "subs.ass")
 if not (os.path.exists(ass_path) and os.path.getsize(ass_path) > 10_000):
@@ -125,6 +171,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = [hdr]
     n_dialog = 0
+    srt_rows = []
     for i in range(12):
         words = D.BLOCKS[i].split()
         weights = [len(w) + 1 for w in words]
@@ -135,34 +182,73 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             dt = D.ADUR[i] * w / total
             spans.append((t, t + dt))
             t += dt
-        base = starts[i + 1]           # segmento i+1 (0=logo)
+        # chunks (mismo criterio que antes)
+        chunks = []
         chunk = []
-        def emit(idxs):
-            global n_dialog
-            for k in idxs:
-                ws, we = spans[k]
-                prefix = " ".join(words[idxs[0]:k])
-                cs = max(1, int(round((we - ws) * 100)))
-                txt = (prefix + " " if prefix else "") + "{\\kf%d}%s" % (cs, words[k])
-                st, en = base + ws, base + we
-                lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},Sub,,0,0,0,,{txt}")
-                n_dialog += 1
         for j, w in enumerate(words):
             chunk.append(j)
             cum_len = sum(len(words[m]) + 1 for m in chunk)
-            if len(chunk) >= 6 or w.endswith((".", "!", "?", "…", ";", ":")) or cum_len >= 42:
-                emit(chunk)
+            if len(chunk) >= 6 or w.endswith(PUNCT) or cum_len >= 42:
+                chunks.append(chunk)
                 chunk = []
         if chunk:
-            emit(chunk)
+            chunks.append(chunk)
+        # fronteras propuestas → snap a fin de pausa real (±1.5s, 1 a 1, monótono)
+        bounds = [0.0]
+        for c, ch in enumerate(chunks):
+            bounds.append(D.ADUR[i] if c == len(chunks) - 1 else spans[chunks[c][-1]][1])
+        pauses = seg_pauses(i)
+        used = set()
+        for c in range(len(chunks) - 1):
+            if not words[chunks[c][-1]].endswith(PUNCT):
+                continue
+            ct = bounds[c + 1]
+            best = None
+            for k, (p0, p1) in enumerate(pauses):
+                if k in used or abs(p1 - ct) > 1.5:
+                    continue
+                if best is None or abs(p1 - ct) < abs(pauses[best][1] - ct):
+                    best = k
+            if best is not None and pauses[best][1] > bounds[c] + 0.05:
+                used.add(best)
+                bounds[c + 1] = pauses[best][1]
+        for c in range(1, len(bounds)):
+            if bounds[c] < bounds[c - 1] + 0.05:
+                bounds[c] = bounds[c - 1] + 0.05
+        bounds[-1] = D.ADUR[i]
+        # palabras finales dentro de cada chunk
+        final_spans = [None] * len(words)
+        for c, ch in enumerate(chunks):
+            b0, b1 = bounds[c], bounds[c + 1]
+            wsum = sum(weights[k] for k in ch)
+            tt = b0
+            for k in ch:
+                dt = (b1 - b0) * weights[k] / wsum
+                final_spans[k] = (tt, tt + dt)
+                tt += dt
+        base = starts[i + 1]           # segmento i+1 (0=logo)
+        for c, ch in enumerate(chunks):
+            for k in ch:
+                ws, we = final_spans[k]
+                prefix = " ".join(words[ch[0]:k])
+                cs = max(1, int(round((we - ws) * 100)))
+                txt = (prefix + " " if prefix else "") + "{\\kf%d}%s" % (cs, words[k])
+                lines.append(f"Dialogue: 0,{ass_time(base + ws)},{ass_time(base + we)},Sub,,0,0,0,,{txt}")
+                n_dialog += 1
+            srt_rows.append((base + final_spans[ch[0]][0], base + final_spans[ch[-1]][1],
+                             " ".join(words[k] for k in ch)))
     with open(ass_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"subs.ass: {n_dialog} diálogos", flush=True)
+    srt_path = os.path.join(BASE, "subtitulos_v3.srt")
+    with open(srt_path, "w", encoding="utf-8") as f:
+        for n, (a, b, txt) in enumerate(srt_rows, 1):
+            f.write(f"{n}\n{_srt_time(a)} --> {_srt_time(b)}\n{txt}\n\n")
+    print(f"subs.ass: {n_dialog} diálogos | srt: {len(srt_rows)} cues", flush=True)
 
 # ================= PASADA 2: subs + mix + encode lento =================
 vf = (f"subtitles={ass_path},"
       "eq=contrast=1.05:saturation=1.13:brightness=0.004,format=yuv420p")
-af = ("[1:a]volume=-14dB,afade=t=in:st=0:d=1.5[m];"
+af = ("[1:a]volume=-14dB,volume=2.4:enable='lt(t,1.35)',afade=t=in:st=0:d=0.7[m];"
       "[0:a]asplit=2[n1][n2];"
       "[m][n1]sidechaincompress=threshold=0.018:ratio=9:attack=8:release=420[duck];"
       "[2:a]volume=1.0[s];"

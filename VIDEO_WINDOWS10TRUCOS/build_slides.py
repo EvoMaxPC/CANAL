@@ -207,12 +207,12 @@ def draw_mock(d, kind, x, y, w, h):
         txt(d, (x+28, cy+30), "Modo de juego", font(26), DARKTXT); toggle(d, x+w-130, cy+12, True)
         txt(d, (x+28, cy+86), "GPU acelerada por hardware (HAGS)", font(24, bold=False), DARKTXT); toggle(d, x+w-130, cy+68, True)
         txt(d, (x+28, cy+140), "Latencia  42 ms  →  11 ms", font(24), GREEN)
-        # fps bars
+        # fps bars (debajo del texto, sin solapar)
         for i, v in enumerate([60, 85, 110, 144, 180]):
             bx = x+28+i*90
-            d.rectangle((bx, cy+300-v, bx+60, cy+300), fill=ACCENT)
-            txt(d, (bx+30, cy+316), str(v), font(18, bold=False), DARKTXT, anchor="mm")
-        txt(d, (x+28, cy+330), "FPS", font(20), (100,116,139))
+            d.rectangle((bx, cy+360-v, bx+60, cy+360), fill=ACCENT)
+            txt(d, (bx+30, cy+376), str(v), font(18, bold=False), DARKTXT, anchor="mm")
+        txt(d, (x+28, cy+392), "FPS", font(20), (100,116,139))
     elif kind == "bloat":
         cy = mock_window(d, x, y, w, h, "Aplicaciones instaladas — por tamaño")
         rows = [("Candy Crush Saga", "1,2 GB"), ("TikTok", "890 MB"), ("Prueba antivirus", "640 MB"), ("Tu app favorita", "120 MB")]
