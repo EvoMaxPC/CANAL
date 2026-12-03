@@ -128,3 +128,34 @@
   RMS −17.4/−14.4 dB, SRT primer cue 00:00:12,100.
 - Las 9 ilustraciones no usadas (variantes B sobrantes y capturas con
   barra de tareas/VLC) quedaron fuera por decisión del usuario.
+
+## 14. Pulido completo (unificación HUD-A + franjas invisibles)
+
+- **t05/t07 → capturas A limpias**: `l1wy0(3)` sin taskbar (corte en fila 1476)
+  y `l1wy0(4)` sin chrome VLC (filas 0..57 y ≥1488; sin pillarbox — verificado
+  por columnas). Subtítulo horneado eliminado por interpolación enmascarada;
+  pie de página de t05 conservado y el de t07 redibujado. Las versiones B
+  (`u2vm(2/3)`) quedan retiradas del mapeo `ILL`.
+- **Franjas negras → relleno invisible**: en las 7 ilustraciones restantes
+  (t01, t02, t06, t08demo, t09, outro3 + t05/t07 recién limpiadas) la banda del
+  subtítulo se reconstruye con interpolación vertical entre filas vecinas
+  (máscara de brillo >160, MaxFilter 15) en lugar de negro; residuo brillante
+  ≤254 px. `t09` conserva su badge ELPC.
+- **Índice vuelve al diseño de la intro**: `hook_b3` se regenera con
+  `slide_hook(2)` (foto de marca + categorías), coherente con hook_b1/b2; la
+  variante B (`u2vm(1)`) queda fuera del mapeo.
+- **Beats huérfanos con lenguaje HUD-A**: nuevo `hud_decor()` en
+  `build_slides_v4.py` — degradado púrpura, cuñas doradas (esquina superior
+  derecha + inferior izquierda) y número fantasma — aplicado a `slide_explain`
+  (t08_b2 con "08", t10_b2 con "10"), `slide_outro` (recaps) y `slide_hook`
+  (intro).
+- **Rebuild**: 17 slides regenerados (15 objetivo + t05_b1/t05_b4 ≤50KB
+  reescritos con bytes idénticos); 25 segs borrados (15 cambiantes + 11 con
+  cortes, con 43 en ambos) y rehechos con duraciones idénticas (513.84 s);
+  `build_final_v4` → 515.80 s; bumper concat inicio+final → **536.00 s /
+  43,249,542 B**.
+- **QC**: 18 frames (bumper, costura, los 15 beats modificados, cierre)
+  verificados visual y numéricamente — sin chrome OS, sin franjas negras,
+  cortes reaplicados (flash 81.8 en 53.55 s, fade 2.2 en 491.55 s). SRT
+  byte-idéntico (md5 `f8985eb471b785e0564430956fcb89d5`); RMS −16.5 dB media /
+  0.0 dB pico. Hoja: `v4/qc_polish_sheet.png`.

@@ -100,6 +100,35 @@ def wrapped(d, text, xy, fnt, width, fill, gap=12):
     return y
 
 
+def hud_decor(img, num=None, num_xy=(36, 500)):
+    """Acentos de estilo de las ilustraciones del usuario (Gemini A):
+    degradado púrpura, geometría dorada en bordes y número fantasma."""
+    W, H = img.size
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    grad = Image.new("RGBA", (W, H))
+    gd = ImageDraw.Draw(grad)
+    for yy in range(H):
+        t = yy / H
+        a = int(46 * (1 - t) + 12 * t)
+        gd.line([(0, yy), (W, yy)], fill=(46, 30, 70, a))
+    ov.alpha_composite(grad)
+    d = ImageDraw.Draw(ov)
+    # cuña dorada arriba-derecha (el badge del video se pinta encima)
+    d.polygon([(W, 0), (W, 330), (W - 64, 262), (W - 64, 56)],
+              fill=(255, 210, 30, 64))
+    d.polygon([(W, 330), (W, 372), (W - 64, 304), (W - 64, 262)],
+              fill=(255, 210, 30, 120))
+    # cuña inferior-izquierda
+    d.polygon([(0, H), (0, H - 150), (118, H - 118), (330, H)],
+              fill=(255, 210, 30, 58))
+    if num:
+        d.text(num_xy, num, font=B.font(340, "bold"),
+               fill=(255, 210, 30, 24), stroke_width=3,
+               stroke_fill=(255, 210, 30, 44))
+    img.alpha_composite(ov)
+    return img
+
+
 # ------------------------------------------------------------ BEATS
 def slide_problem(t):
     img = tech_bg(t["photo"], dimf=0.30)
@@ -128,6 +157,7 @@ def slide_problem(t):
 
 def slide_explain(t):
     img = tech_bg(None)
+    hud_decor(img, num=f"{t['n']:02d}")
     d = ImageDraw.Draw(img)
     chrome(img, t["n"], "EXPLICACIÓN")
     e = t["explain"]
@@ -266,6 +296,7 @@ def slide_hook(i):
         ph = Image.blend(Image.new("RGB", (W, H), B.BLACK), ph, 0.22)
         img = ph.convert("RGBA")
         img = B.vignette(img.convert("RGB"), 0.55).convert("RGBA")
+    hud_decor(img)
     d = ImageDraw.Draw(img)
     chrome(img, None, s["beat"])
     if i == 0:
@@ -297,6 +328,7 @@ def slide_hook(i):
 def slide_outro(i):
     s = SC.OUTRO["slides"][i]
     img = tech_bg(None)
+    hud_decor(img)
     d = ImageDraw.Draw(img)
     chrome(img, None, s["beat"])
     y = wrapped(d, s["title"], (70, 240), B.font(92, "bold"), 1500,
@@ -350,7 +382,6 @@ ILL = {
     "t07_b2": "ill_t07.png",
     "t08_b3": "ill_t08demo.png",
     "t09_b2": "ill_t09.png",
-    "hook_b3": "ill_hook3.png",
     "outro_b3": "ill_outro3.png",
 }
 
