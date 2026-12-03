@@ -57,3 +57,7 @@ El usuario informó aproximadamente **10 % más de FPS** en una ASUS PN64 con In
 ## Nota audiovisual
 
 Los gráficos y paneles de rendimiento que aparecen en las ilustraciones son conceptuales y no representan resultados medidos. Algunas referencias adjuntas fueron adaptadas para retirar números no verificados, corregir textos y conservar la advertencia del caso ASUS. La sección de MSI Afterburner muestra esquemas, no capturas reales del programa. Los subtítulos del segmento inicial son estimados; las secciones añadidas tienen alineación automática y pueden necesitar ajustes finos.
+
+## Comparación externa de FPS en Counter-Strike 2
+
+En la versión con imagen estable se incluye un ejemplo de la [comparación de resoluciones publicada por 9Erza](https://github.com/9Erza/CS2-Optimization-Guide#-section-5-resolutions-comparison), no una prueba del Modo Juego. Según el autor, fueron tres pasadas en un mapa de benchmark de CS2 con CapFrameX, durante abril de 2026, en una PC con Ryzen 7 7800X3D, Radeon RX 9070 XT y 32 GB de RAM. Informó **900,1 FPS promedio a 1280 × 960** y **740,5 FPS promedio a 1920 × 1080**. Los resultados son específicos de ese equipo, escena y configuración; un mapa de benchmark no representa necesariamente una partida competitiva. No se verificaron independientemente ni predicen los FPS de una PC de bajos recursos. La escena de juego del video es una ilustración generada, no una captura de CS2.
