@@ -15,20 +15,21 @@ almacenamiento — con su demostración en pantalla y sus **límites explicados*
 ✅ Todo se muestra paso a paso en Windows 11 (y funciona igual en Windows 10).
 ⏱️ Marca temporal abajo — salta al truco que te interese.
 
-**Capítulos:**
+**Capítulos:** *(desplazados +10.10 s por el bumper inicial)*
 ```
-00:00 Intro
-00:43 Truco 01 · Desactivar animaciones
-01:20 Truco 02 · Apagar programas de inicio
-01:55 Truco 03 · Matar publicidad y sugerencias
-02:47 Truco 04 · Súper portapapeles (Win+V)
-03:31 Truco 05 · Modo de juego + HAGS
-04:18 Truco 06 · Eliminar bloatware
-05:03 Truco 07 · Limpieza automática (Sensor de almacenamiento)
-05:50 Truco 08 · Pantalla congelada (Win+Ctrl+Shift+B)
-06:33 Truco 09 · DNS cifrado (1.1.1.1)
-07:25 Truco 10 · Frenar la telemetría
-08:01 Cierre y recap
+00:00 Intro (bumper + EVO LABS PC)
+00:53 Truco 01 · Desactivar animaciones
+01:30 Truco 02 · Apagar programas de inicio
+02:05 Truco 03 · Matar publicidad y sugerencias
+02:57 Truco 04 · Súper portapapeles (Win+V)
+03:41 Truco 05 · Modo de juego + HAGS
+04:28 Truco 06 · Eliminar bloatware
+05:13 Truco 07 · Limpieza automática (Sensor de almacenamiento)
+06:00 Truco 08 · Pantalla congelada (Win+Ctrl+Shift+B)
+06:43 Truco 09 · DNS cifrado (1.1.1.1)
+07:35 Truco 10 · Frenar la telemetría
+08:11 Cierre y recap
+08:36 Bumper final
 ```
 
 **Recap rápido (para el primer comentario fijado):**

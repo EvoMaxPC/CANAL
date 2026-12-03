@@ -78,3 +78,10 @@
 - V3 publicado intacto: `10_TRUCOS_DE_WINDOWS_AAA_v3.mp4` (92.1 MB).
 - V4 es un archivo nuevo; solo se crea `.bak-v4prev` si se re-renderiza V4.
 - V1/V2 y todos los scripts originales siguen en su lugar.
+
+## 11. Bumper Gemini (inicio + final)
+- `gemini_generated_video_45a47ec7.mp4` (10.10 s) normalizado a 1920×1080/30fps
+  con la misma curva loudnorm (I=-14) y colocado **al inicio** y **al final**.
+- SRT re-timado +10.10 s (primer cue: 00:00:12.100) y capítulos de la
+  descripción desplazados en consecuencia.
+- Duración final: **8:56.00** · el V4 base sin bumper queda en el commit `317ae84`.
