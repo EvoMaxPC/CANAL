@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Final V3 en 2 pasadas: 1) xfade 13 segmentos + timeline, 2) sfx + subs ASS + música duck + encode lento."""
+import os, sys, subprocess
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import v3_data as D
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+FX = os.path.join(BASE, "v3")
+SEG = os.path.join(FX, "segments")
+FF = D.ff_bin()
+duration = D.duration
+
+T = 0.6
+TRANSITIONS = ["fade", "slideleft", "dissolve", "smoothup", "slideright", "circleopen",
+               "slideleft", "dissolve", "fadeblack", "fadewhite", "smoothleft", "fade"]
+NAMES = ["logo"] + D.SEG_NAMES
+SEGS = [os.path.join(FX, "logo_av.mp4")] + [os.path.join(SEG, n + "_av.mp4") for n in D.SEG_NAMES]
+FINAL = os.path.join(BASE, "10_TRUCOS_DE_WINDOWS_AAA_v3.mp4")
+
+def run(cmd, tag):
+    print(f"[{tag}] {' '.join(cmd[1:6])} ...", flush=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, cwd=BASE)
+    if r.returncode != 0:
+        print(r.stderr[-5000:]); raise SystemExit(f"falló {tag}")
+    return r
+
+# ================= PASADA 1: xfade en 2 etapas (memoria) =================
+inter = os.path.join(SEG, "final_xfade_v3.mp4")
+mainA = os.path.join(SEG, "main12.mp4")
+if os.path.exists(inter) and os.path.getsize(inter) > 10_000_000:
+    print("[skip] intermedio existe", flush=True)
+else:
+    durs = [duration(p) for p in SEGS]
+    if os.path.exists(mainA) and os.path.getsize(mainA) > 10_000_000:
+        print("[skip] main12 existe", flush=True)
+    else:
+        # etapa A: hook..outro (12 entradas, configuración probada en V2)
+        segs12, d12 = SEGS[1:], durs[1:]
+        inputs = []
+        for p in segs12:
+            inputs += ["-i", p]
+        fc = ["[0:v][1:v]xfade=transition=%s:duration=%.2f:offset=%.3f[vx1]" %
+              (TRANSITIONS[1], T, d12[0] - T),
+              "[0:a][1:a]acrossfade=d=%.2f:c1=tri:c2=tri[ax1]" % T]
+        cum = d12[0]
+        for j in range(1, 11):
+            cum += d12[j]
+            off = cum - T * (j + 1)
+            fc.append(f"[vx{j}][{j+1}:v]xfade=transition={TRANSITIONS[j+1]}:duration={T}:offset={off:.3f}[vx{j+1}]")
+            fc.append(f"[ax{j}][{j+1}:a]acrossfade=d={T}:c1=tri:c2=tri[ax{j+1}]")
+        cmd = [FF, "-y", "-threads", "2"] + inputs + [
+            "-filter_complex", ";".join(fc), "-map", "[vx11]", "-map", "[ax11]",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", mainA]
+        run(cmd, "etapaA xfade 12 segs")
+    # etapa B: logo + main12
+    cmd = [FF, "-y", "-threads", "2", "-i", SEGS[0], "-i", mainA,
+           "-filter_complex",
+           f"[0:v][1:v]xfade=transition={TRANSITIONS[0]}:duration={T}:offset={durs[0] - T:.3f}[vx];"
+           f"[0:a][1:a]acrossfade=d={T}:c1=tri:c2=tri[ax]",
+           "-map", "[vx]", "-map", "[ax]",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+           "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", inter]
+    run(cmd, "etapaB logo + main")
+
+vdur = duration(inter)
+print(f"intermedio: {vdur:.2f}s", flush=True)
+
+# tiempos de segmento y cortes
+durs = [duration(p) for p in SEGS]
+starts, cur = [], 0.0
+for i, d in enumerate(durs):
+    starts.append(cur)
+    cur += d - (T if i < 11 else 0)
+centers = []
+cum = 0.0
+for k in range(12):
+    cum += durs[k]
+    off = cum - T * (k + 1)
+    centers.append(off + T / 2)
+
+# timeline
+with open(os.path.join(BASE, "timeline_v3.txt"), "w") as f:
+    for n, s, d in zip(NAMES, starts, durs):
+        f.write(f"{s:.2f}\t{s + d:.2f}\t{n}\n")
+        print(f"  {int(s // 60):02d}:{int(s % 60):02d} {n}", flush=True)
+
+# ================= SFX =================
+sfx_path = os.path.join(FX, "sfx.wav")
+if not (os.path.exists(sfx_path) and os.path.getsize(sfx_path) > 100_000):
+    events = []
+    for k in range(12):
+        tr = TRANSITIONS[k]
+        g = 0.42 if tr == "fadewhite" else (0.38 if tr == "fadeblack" else 0.30)
+        events.append((max(0.0, centers[k] - 0.40), "whoosh", g, 10 + k))
+    for i in range(2, 12):            # booms al inicio de cada truco (t01..t10)
+        events.append((starts[i] + 0.5, "boom", 0.35, 50 + i))
+    D.synth_sfx(sfx_path, events, vdur)
+
+# ================= SUBS ASS (palabra a palabra) =================
+def ass_time(t):
+    h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
+    return f"{h}:{m:02d}:{s:05.2f}"
+
+ass_path = os.path.join(FX, "subs.ass")
+if not (os.path.exists(ass_path) and os.path.getsize(ass_path) > 10_000):
+    hdr = """[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,56,&H00FFFFFF,&H00EFA400,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,1,2,300,300,58,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lines = [hdr]
+    n_dialog = 0
+    for i in range(12):
+        words = D.BLOCKS[i].split()
+        weights = [len(w) + 1 for w in words]
+        total = sum(weights)
+        t = 0.0
+        spans = []
+        for w in weights:
+            dt = D.ADUR[i] * w / total
+            spans.append((t, t + dt))
+            t += dt
+        base = starts[i + 1]           # segmento i+1 (0=logo)
+        chunk = []
+        def emit(idxs):
+            global n_dialog
+            for k in idxs:
+                ws, we = spans[k]
+                prefix = " ".join(words[idxs[0]:k])
+                cs = max(1, int(round((we - ws) * 100)))
+                txt = (prefix + " " if prefix else "") + "{\\kf%d}%s" % (cs, words[k])
+                st, en = base + ws, base + we
+                lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},Sub,,0,0,0,,{txt}")
+                n_dialog += 1
+        for j, w in enumerate(words):
+            chunk.append(j)
+            cum_len = sum(len(words[m]) + 1 for m in chunk)
+            if len(chunk) >= 6 or w.endswith((".", "!", "?", "…", ";", ":")) or cum_len >= 42:
+                emit(chunk)
+                chunk = []
+        if chunk:
+            emit(chunk)
+    with open(ass_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"subs.ass: {n_dialog} diálogos", flush=True)
+
+# ================= PASADA 2: subs + mix + encode lento =================
+vf = (f"subtitles={ass_path},"
+      "eq=contrast=1.05:saturation=1.13:brightness=0.004,format=yuv420p")
+af = ("[1:a]volume=-14dB[m];"
+      "[0:a]asplit=2[n1][n2];"
+      "[m][n1]sidechaincompress=threshold=0.018:ratio=9:attack=8:release=420[duck];"
+      "[2:a]volume=1.0[s];"
+      "[duck][n2][s]amix=inputs=3:duration=first:normalize=0[mx];"
+      "[mx]loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.97[aout]")
+log = os.path.join(FX, "x264pass")
+cmd1 = [FF, "-y", "-threads", "2", "-i", inter,
+        "-filter_complex", f"[0:v]{vf}[v]", "-map", "[v]", "-an",
+        "-c:v", "libx264", "-preset", "slow", "-b:v", "1250k",
+        "-pass", "1", "-passlogfile", log, "-f", "null", "-"]
+run(cmd1, "pasada2a (análisis)")
+
+cmd2 = [FF, "-y", "-threads", "2", "-i", inter,
+        "-t", f"{vdur:.3f}", "-i", os.path.join(FX, "music.wav"),
+        "-t", f"{vdur:.3f}", "-i", sfx_path,
+        "-filter_complex", f"[0:v]{vf}[v];{af}",
+        "-map", "[v]", "-map", "[aout]",
+        "-c:v", "libx264", "-preset", "slow", "-b:v", "1250k",
+        "-pass", "2", "-passlogfile", log,
+        "-c:a", "aac", "-b:a", "128k", "-t", f"{vdur:.3f}",
+        "-movflags", "+faststart", FINAL]
+run(cmd2, "pasada2b (final)")
+
+fd = duration(FINAL)
+mb = os.path.getsize(FINAL) / 1e6
+print(f"FINAL V3: {fd:.1f}s ({int(fd // 60)}:{int(fd % 60):02d}) {mb:.1f} MB", flush=True)
+assert mb < 100, f"supera 100MB: {mb}"
+print("DONE FINAL V3", flush=True)
