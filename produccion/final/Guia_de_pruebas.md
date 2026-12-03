@@ -14,6 +14,14 @@ Este procedimiento compara ajustes sin dar por hecho que un consejo de YouTube f
 2. Abrí el juego y seleccioná su proceso en PresentMon. Empezá una captura, recorré la misma escena y detené la captura al terminar. Conservá los archivos de cada pasada y su resumen. Evitá capturar menús o cargas, salvo que formen parte de la prueba.
 3. Compará FPS promedio, 1 % bajo y tiempos de fotograma. El promedio resume el rendimiento general; el 1 % bajo ayuda a ver los cuadros más lentos; los picos altos de frametime pueden coincidir con tirones. Usá la misma herramienta y definición de métrica en todas las pasadas.
 
+
+### Alternativa: MSI Afterburner + RivaTuner Statistics Server (RTSS)
+
+1. Descargá [MSI Afterburner desde MSI](https://www.msi.com/Landing/afterburner/graphics-cards) e instalá también RTSS. Usá fuentes oficiales y evitá instaladores de sitios desconocidos. No es necesario modificar frecuencias, voltajes ni controles de overclock para medir.
+2. En **Ajustes → Monitorización**, activá **Framerate** y **Frametime**. Si aparecen, agregá **Framerate Avg** y **Framerate 1% Low**. Para cada métrica que quieras ver, elegí **Mostrar en información en pantalla** y aplicá. Los nombres y la disponibilidad dependen de la versión y el equipo.
+3. En **Benchmark**, asigná atajos distintos para iniciar y detener el registro. Cerrá la ventana de ajustes; con el juego en marcha, iniciá la medición, recorré la misma escena y detenela al terminar. Durante el benchmark, el promedio y el 1 % bajo pueden aparecer en la superposición si están habilitados. Anotá los valores de cada pasada. Si necesitás un registro detallado por fotograma y análisis posterior, PresentMon es una opción; el OSD por sí solo no sustituye ese registro.
+4. Alterná las pasadas manteniendo la misma herramienta y superposición: también pueden consumir recursos. Algunas superposiciones o métricas no funcionan con todos los juegos, API o sistemas antitrampas. El cálculo de «1 % bajo» puede diferir entre herramientas: compará siempre la misma métrica con la misma herramienta.
+
 ## 3. Comparación de ajustes
 
 Para una comparación básica del Modo Juego, alterná activado/desactivado/activado/desactivado. Hacé varias pasadas de igual duración, anotá la variación y repetí si los resultados se superponen.
@@ -42,3 +50,10 @@ El usuario informó aproximadamente **10 % más de FPS** en una ASUS PN64 con In
 - [PresentMon: documentación de la aplicación de captura](https://github.com/GameTechDev/PresentMon/blob/main/README-CaptureApplication.md).
 - [Microsoft: optimizaciones y preferencias gráficas en Windows 11](https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11).
 - [Xbox Support: Modo Juego](https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/use-game-mode-gaming-on-pc).
+
+- [MSI: guía oficial de monitorización, OSD y Benchmark](https://www.msi.com/blog/msi-afterburner-on-screen-display).
+- [CapFrameX: interpretación de métricas y diferencias de cálculo](https://www.capframex.com/blog/post/Explanation%20of%20different%20performance%20metrics).
+
+## Nota audiovisual
+
+Los gráficos y paneles de rendimiento que aparecen en las ilustraciones son conceptuales y no representan resultados medidos. Algunas referencias adjuntas fueron adaptadas para retirar números no verificados, corregir textos y conservar la advertencia del caso ASUS. La sección de MSI Afterburner muestra esquemas, no capturas reales del programa. Los subtítulos del segmento inicial son estimados; las secciones añadidas tienen alineación automática y pueden necesitar ajustes finos.
