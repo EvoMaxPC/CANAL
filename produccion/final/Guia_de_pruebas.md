@@ -75,3 +75,11 @@ La composición y tipografía se diseñaron en lienzo 3840 × 2160, con material
 La versión `Modo_Juego_Tipografia.mp4` renueva la jerarquía de títulos y textos con la familia [Barlow, de Jeremy Tribby](https://github.com/google/fonts/tree/main/ofl/barlow), distribuida bajo la SIL Open Font License. Los subtítulos incrustados tienen una entrada y salida gradual, una leve animación de escala y resaltado de términos importantes; no se trata de karaoke ni pretende señalar la palabra exacta que se pronuncia en cada instante. El encuadre permanece fijo.
 
 El archivo SRT adjunto permite editar o activar subtítulos sin efectos; el ASS conserva el estilo y las animaciones en reproductores compatibles. Para reproducir su diseño, instalá `Fuente_Barlow/Barlow-Bold.ttf` (su licencia está en esa carpeta). Los tiempos se ajustaron mediante reconocimiento automático de voz y revisiones puntuales; pueden necesitar ajustes finos antes de publicar. El video ya tiene los subtítulos con efectos incrustados.
+
+## Edición Motion Premium
+
+`Modo_Juego_Motion_Premium.mp4` aplica una composición negra, violeta y cyan con Inter, subtítulos animados, rótulos progresivos, contadores y diagramas. El encuadre permanece fijo: se animan los elementos gráficos, no la cámara. Los iconos circulares con iniciales son representaciones genéricas, no logotipos oficiales. Los valores intermedios durante los contadores son interpolaciones visuales, no mediciones. Las curvas de frametime son conceptuales y están señaladas como tales.
+
+Los subtítulos mantienen la alineación automática y los ajustes puntuales de la edición tipográfica; pueden requerir una revisión final manual. El MP4 contiene subtítulos incrustados; también se entregan SRT sin efectos y ASS con efectos. Para el ASS independiente, instalá `Fuente_Inter/Inter-Bold.ttf`: la familia [Inter](https://github.com/google/fonts/tree/main/ofl/inter) se distribuye bajo la SIL Open Font License incluida. Los efectos sonoros nuevos fueron sintetizados para esta edición y se mezclan discretamente bajo la voz. La música y narración provienen de la edición anterior.
+
+Persisten las condiciones de las capturas reales de terceros: TheWindowsClub y gHacks están atribuidos, pero la atribución no sustituye la autorización de reutilización. Para publicación comercial, verificá sus derechos o usá capturas propias.

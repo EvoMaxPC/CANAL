@@ -1,0 +1,567 @@
+1
+00:00:00,190 --> 00:00:05,080
+¿Puede una función diseñada para mejorar
+los juegos terminar empeorando la experiencia?
+
+2
+00:00:05,470 --> 00:00:08,770
+Sí, podría coincidir
+con una caída de rendimiento,
+
+3
+00:00:08,950 --> 00:00:12,010
+pero eso no demuestra
+que el Modo Juego sea el culpable.
+
+4
+00:00:12,430 --> 00:00:15,420
+En una PC con pocos recursos, una grabación,
+
+5
+00:00:15,440 --> 00:00:19,670
+un controlador o una tarea en segundo
+plano también pueden producir microcortes.
+
+6
+00:00:20,650 --> 00:00:24,051
+Vamos a separar las causas y, sobre
+todo, a aprender a medirlas.
+
+7
+00:00:25,300 --> 00:00:29,320
+El Modo Juego existe tanto
+en Windows diez como en Windows once.
+
+8
+00:00:29,710 --> 00:00:32,090
+Microsoft explica que, mientras jugás,
+
+9
+00:00:32,560 --> 00:00:37,180
+evita que Windows Update instale
+controladores o muestre avisos de reinicio,
+
+10
+00:00:37,330 --> 00:00:40,030
+y busca una frecuencia de cuadros más estable.
+
+11
+00:00:40,390 --> 00:00:46,463
+La documentación histórica para desarrolladores
+describe acceso prioritario a recursos de CPU y GPU,
+
+12
+00:00:46,720 --> 00:00:49,250
+y en ciertos casos acceso exclusivo a CPU.
+
+13
+00:00:49,960 --> 00:00:53,355
+Esas API son antiguas: no
+garantizan que las versiones
+
+14
+00:00:53,375 --> 00:00:56,020
+actuales reserven
+una cantidad fija de núcleos.
+
+15
+00:00:56,800 --> 00:01:01,035
+Imaginá al planificador
+como un despachante: reparte tiempo
+
+16
+00:01:01,055 --> 00:01:04,090
+de procesador entre los hilos
+que están listos para trabajar.
+
+17
+00:01:04,420 --> 00:01:06,670
+Si el juego compite con otras tareas,
+
+18
+00:01:07,082 --> 00:01:09,640
+favorecerlo puede reducir
+parte de esa competencia.
+
+19
+00:01:10,030 --> 00:01:14,750
+Pero no crea núcleos nuevos, no apaga
+todos los procesos y no garantiza más FPS.
+
+20
+00:01:15,610 --> 00:01:17,835
+Si un hilo esencial ya está saturado,
+
+21
+00:01:17,855 --> 00:01:20,860
+las tareas esperan y los cuadros
+pueden llegar tarde,
+
+22
+00:01:21,070 --> 00:01:24,325
+aunque el uso total de CPU
+no marque el cien por ciento.
+
+23
+00:01:25,060 --> 00:01:27,150
+Con poca memoria RAM, el juego,
+
+24
+00:01:27,170 --> 00:01:30,430
+Windows y las aplicaciones
+comparten un espacio limitado.
+
+25
+00:01:30,700 --> 00:01:32,490
+Cuando falta memoria disponible,
+
+26
+00:01:32,510 --> 00:01:36,930
+el sistema puede recurrir al archivo
+de paginación y a operaciones de disco,
+
+27
+00:01:36,950 --> 00:01:39,070
+mucho más lentas que acceder a la RAM.
+
+28
+00:01:39,340 --> 00:01:41,980
+Las cargas de recursos pueden provocar pausas.
+
+29
+00:01:42,190 --> 00:01:46,360
+El Modo Juego no agrega memoria ni
+garantiza que desaparezca esa presión.
+
+30
+00:01:46,630 --> 00:01:50,890
+En gráficos integrados, además,
+la GPU comparte memoria del sistema.
+
+31
+00:01:51,790 --> 00:01:57,790
+La GPU recibe trabajo de la CPU, procesa
+la escena y entrega cuadros para mostrarlos.
+
+32
+00:01:58,030 --> 00:02:02,290
+Si está saturada, la cola puede crecer
+y el tiempo de respuesta aumentar.
+
+33
+00:02:02,701 --> 00:02:04,940
+Bajar resolución o efectos puede aliviarla.
+
+34
+00:02:05,590 --> 00:02:09,225
+Un ejemplo de Counter-Strike 2:
+una prueba externa
+
+35
+00:02:09,245 --> 00:02:12,010
+comparó resoluciones en una PC de gama alta.
+
+36
+00:02:12,280 --> 00:02:15,805
+En su mapa de prueba, promedió unos 900 FPS
+
+37
+00:02:15,825 --> 00:02:19,300
+a 1280 por 960, y unos
+
+38
+00:02:19,320 --> 00:02:22,850
+740 a 1920 por 1080.
+
+39
+00:02:23,140 --> 00:02:25,545
+No es una comparación del Modo Juego, ni
+
+40
+00:02:25,565 --> 00:02:27,880
+representa una PC de bajos recursos.
+
+41
+00:02:28,720 --> 00:02:31,030
+¿Y qué pasa con una gráfica integrada?
+
+42
+00:02:31,390 --> 00:02:34,390
+En una prueba de Notebookcheck
+a Counter-Strike 2,
+
+43
+00:02:34,810 --> 00:02:37,690
+una Radeon 780M integrada
+
+44
+00:02:37,710 --> 00:02:42,020
+en un Ryzen 9 7940HS promedió
+
+45
+00:02:42,030 --> 00:02:44,930
+102,4 FPS en 1080p
+
+46
+00:02:45,190 --> 00:02:49,340
+con calidad baja y 67,4 con calidad media.
+
+47
+00:02:49,930 --> 00:02:51,910
+Es otra PC y otra prueba.
+
+48
+00:02:52,150 --> 00:02:56,010
+No se puede comparar
+directamente con la ASUS PN64
+
+49
+00:02:56,030 --> 00:02:58,390
+ni atribuir el resultado al Modo Juego.
+
+50
+00:02:58,900 --> 00:03:04,785
+El promedio de FPS no cuenta toda la historia: si
+algunos cuadros tardan mucho más que los demás,
+
+51
+00:03:04,805 --> 00:03:06,040
+aparecen tirones.
+
+52
+00:03:06,340 --> 00:03:09,970
+Mirá también los tiempos de fotograma
+y el uno por ciento más lento.
+
+53
+00:03:10,390 --> 00:03:13,900
+Estos gráficos son conceptuales,
+no resultados medidos.
+
+54
+00:03:14,590 --> 00:03:19,420
+En una PC de bajos recursos, hay menos
+margen para absorber una tarea adicional.
+
+55
+00:03:19,780 --> 00:03:25,060
+Una captura en segundo plano puede
+competir por CPU, GPU, memoria o disco.
+
+56
+00:03:25,303 --> 00:03:28,125
+Las superposiciones
+y los controladores también pueden
+
+57
+00:03:28,145 --> 00:03:30,290
+introducir problemas
+en combinaciones concretas.
+
+58
+00:03:31,120 --> 00:03:34,180
+En una PC media o alta puede haber más margen,
+
+59
+00:03:34,270 --> 00:03:37,480
+pero el cuello de botella
+depende del juego y sus ajustes.
+
+60
+00:03:37,830 --> 00:03:39,120
+Game Bar, captura,
+
+61
+00:03:39,140 --> 00:03:45,130
+optimizaciones de ventana y programación acelerada
+de GPU son funciones distintas del Modo Juego.
+
+62
+00:03:46,120 --> 00:03:48,495
+Para medir de verdad, elegí un juego
+
+63
+00:03:48,515 --> 00:03:51,610
+y una escena repetible, o su prueba integrada.
+
+64
+00:03:51,910 --> 00:03:55,380
+Usá la misma resolución,
+calidad, límite de cuadros
+
+65
+00:03:55,400 --> 00:03:59,085
+y modo de pantalla. Mantené
+constantes la alimentación,
+
+66
+00:03:59,105 --> 00:04:01,920
+los controladores, las aplicaciones abiertas
+
+67
+00:04:01,940 --> 00:04:05,295
+y la grabación. Dejá que el equipo
+alcance su temperatura
+
+68
+00:04:05,315 --> 00:04:08,080
+habitual y esperá a que termine
+la compilación inicial
+
+69
+00:04:08,100 --> 00:04:08,930
+de shaders.
+
+70
+00:04:09,580 --> 00:04:12,885
+Descargá Intel PresentMon
+desde su página oficial
+
+71
+00:04:12,905 --> 00:04:14,890
+y abrilo con el juego en marcha.
+
+72
+00:04:15,130 --> 00:04:18,360
+Seleccioná el proceso
+del juego y comenzá la captura
+
+73
+00:04:18,380 --> 00:04:21,380
+antes de recorrer la escena.
+Al terminar, detenela
+
+74
+00:04:21,760 --> 00:04:24,520
+y guardá los archivos
+para comparar las pasadas.
+
+75
+00:04:24,790 --> 00:04:27,945
+Los controles y las métricas
+disponibles pueden cambiar
+
+76
+00:04:27,965 --> 00:04:29,650
+según la versión y el equipo.
+
+77
+00:04:30,340 --> 00:04:33,486
+Otra opción es MSI Afterburner
+junto con RivaTuner
+
+78
+00:04:33,822 --> 00:04:37,155
+Statistics Server, si son
+compatibles con tu juego y tu
+
+79
+00:04:37,175 --> 00:04:40,709
+equipo. Descargalos desde
+la página oficial de MSI e
+
+80
+00:04:40,729 --> 00:04:44,595
+instalá ambos. En Ajustes,
+Monitorización, activá
+
+81
+00:04:44,615 --> 00:04:47,955
+frecuencia de fotogramas
+y tiempo de fotograma, y elegí
+
+82
+00:04:47,975 --> 00:04:49,330
+mostrarlos en pantalla.
+
+83
+00:04:49,960 --> 00:04:53,205
+En la pestaña Benchmark,
+asigná teclas para empezar
+
+84
+00:04:53,225 --> 00:04:56,295
+y terminar la medición.
+Usá esos atajos durante
+
+85
+00:04:56,315 --> 00:04:59,655
+la misma escena y anotá el promedio
+y el uno por ciento bajo
+
+86
+00:04:59,675 --> 00:05:02,535
+cuando estén disponibles. Repetí las pasadas
+
+87
+00:05:02,555 --> 00:05:05,200
+con la misma herramienta
+y la misma configuración.
+
+88
+00:05:05,477 --> 00:05:08,530
+Las superposiciones también
+pueden consumir recursos,
+
+89
+00:05:08,680 --> 00:05:11,355
+y distintas herramientas
+pueden calcular los mínimos
+
+90
+00:05:11,375 --> 00:05:12,460
+de forma diferente.
+
+91
+00:05:13,150 --> 00:05:15,865
+Registrá cada pasada con una herramienta
+
+92
+00:05:15,885 --> 00:05:19,210
+como Intel PresentMon, si
+es compatible con tu juego.
+
+93
+00:05:19,510 --> 00:05:22,890
+Anotá los FPS promedio, el uno por ciento bajo
+
+94
+00:05:22,910 --> 00:05:26,535
+y los tiempos de fotograma.
+Los FPS promedio muestran
+
+95
+00:05:26,555 --> 00:05:29,715
+el rendimiento general;
+el uno por ciento bajo resume
+
+96
+00:05:29,735 --> 00:05:32,456
+los cuadros más lentos.
+En el gráfico de frametime,
+
+97
+00:05:32,770 --> 00:05:36,405
+los picos altos indican cuadros
+que tardaron más y pueden
+
+98
+00:05:36,425 --> 00:05:37,840
+sentirse como tirones.
+
+99
+00:05:38,470 --> 00:05:41,538
+Hacé varias pasadas
+de la misma duración y alterná
+
+100
+00:05:41,558 --> 00:05:46,120
+el orden: activado, desactivado,
+activado, desactivado.
+
+101
+00:05:46,765 --> 00:05:48,940
+Compará los resultados y su variación.
+
+102
+00:05:49,240 --> 00:05:51,622
+Para separar dos ajustes, probá además
+
+103
+00:05:51,642 --> 00:05:55,695
+las cuatro combinaciones
+posibles: ambos apagados, solo
+
+104
+00:05:55,715 --> 00:05:59,150
+Modo Juego, solo preferencia
+gráfica y ambos activados.
+
+105
+00:05:59,920 --> 00:06:02,415
+Reiniciá el juego después
+de cambiar la preferencia
+
+106
+00:06:02,435 --> 00:06:05,380
+gráfica y no cambies otras
+cosas al mismo tiempo.
+
+107
+00:06:06,070 --> 00:06:08,745
+La opción Alto rendimiento en gráficos no es
+
+108
+00:06:08,765 --> 00:06:12,760
+el Modo Juego ni un plan de energía:
+sirve para elegir una GPU
+
+109
+00:06:12,910 --> 00:06:16,245
+cuando hay más de una. Si
+el equipo solo tiene gráficos
+
+110
+00:06:16,265 --> 00:06:19,158
+integrados, las opciones
+pueden apuntar a la misma GPU;
+
+111
+00:06:19,720 --> 00:06:22,360
+no significa que mágicamente gane potencia.
+
+112
+00:06:22,600 --> 00:06:25,845
+Aun así, una configuración
+concreta puede comportarse
+
+113
+00:06:25,865 --> 00:06:29,470
+mejor o peor. Hay que probarla,
+sin asumir la causa.
+
+114
+00:06:30,130 --> 00:06:32,660
+En nuestra experiencia reportada con una ASUS
+
+115
+00:06:32,780 --> 00:06:36,200
+PN64, Intel Core i3-1220P,
+
+116
+00:06:36,890 --> 00:06:40,790
+16 GB de RAM, gráficos integrados Intel UHD
+
+117
+00:06:41,290 --> 00:06:45,135
+y SSD de 480 GB, al desactivar
+
+118
+00:06:45,155 --> 00:06:47,850
+Modo Juego y dejar de usar
+la preferencia gráfica
+
+119
+00:06:47,870 --> 00:06:51,265
+Alto rendimiento observamos
+alrededor de un diez por ciento
+
+120
+00:06:51,285 --> 00:06:55,395
+más de FPS. Es un resultado
+de esa configuración, no
+
+121
+00:06:55,415 --> 00:06:57,945
+una garantía ni una prueba
+de cuál ajuste causó
+
+122
+00:06:57,965 --> 00:07:01,059
+la diferencia. No sigas
+las optimizaciones de YouTube
+
+123
+00:07:01,079 --> 00:07:04,360
+a ciegas. Probalo y después
+comentame cómo te fue.
