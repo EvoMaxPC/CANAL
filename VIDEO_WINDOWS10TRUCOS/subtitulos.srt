@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:42,020
+Windows viene de fábrica configurado para dos cosas: mostrarte cosas que no pediste y consumir recursos que tu PC necesita para trabajar o jugar. No importa si tienes una laptop básica o una computadora gamer potente: hoy te voy a enseñar diez trucos y ajustes esenciales que debes activar o desactivar ahora mismo para que tu PC vuele, consuma menos batería, no te espíe y trabaje a tu favor. El truco número ocho te salvará la vida si la pantalla se te congela, y el número cuatro es la mejor función de productividad que casi nadie usa. ¡Vamos allá!
+
+2
+00:00:42,020 --> 00:01:17,490
+Truco uno: desactivar las animaciones pesadas. Windows gasta procesador cada vez que abres una ventana solo para hacer transiciones bonitas. Presiona Windows más R, escribe sysdm punto cpl y presiona Enter. Ve a Opciones avanzadas, en Rendimiento pulsa Configuración y marca Ajustar para obtener el mejor rendimiento. Ahora activa manualmente solo dos casillas: Mostrar vistas en miniatura en lugar de iconos, y Suavizar bordes para las fuentes de pantalla. Listo: las ventanas se abren al instante, sin tirones.
+
+3
+00:01:17,490 --> 00:01:54,590
+Truco dos: apagar los programas fantasma de inicio. Cada programa que instalas quiere encenderse junto con tu PC y hace que arranque el doble de lento. Presiona Control más Shift más Escape para abrir el Administrador de tareas, pulsa Más detalles y ve a Aplicaciones de arranque. Revisa la columna Impacto de inicio y desactiva todo lo que no sea indispensable: Spotify, navegadores, Steam, Discord y lanzadores de juegos. Ojo: no desactives controladores de audio, antivirus ni nada de Intel, AMD o Nvidia. Todo lo demás, desactivado.
+
+4
+00:01:54,590 --> 00:02:46,900
+Truco tres: matar la publicidad y las sugerencias del sistema. ¿Sabías que Windows viene con anuncios integrados? Te sugiere apps en el menú inicio, en la pantalla de bloqueo y hasta en las notificaciones. Vamos a callarlo por completo. Ve a Configuración con Windows más I, entra en Sistema y luego en Notificaciones. Baja hasta el final, despliega Configuración adicional y desmarca tres casillas: Mostrar la experiencia de bienvenida de Windows, Sugerir formas de aprovechar Windows, y Obtener trucos y sugerencias al usar Windows. Con esto dejas de recibir alertas que parecen del sistema pero en realidad son promociones de Microsoft.
+
+5
+00:02:46,900 --> 00:03:31,910
+Truco cuatro: activar el súper portapapeles. Este es el truco de productividad definitivo. Normalmente copias algo con Control más C, copias otra cosa y lo primero que copiaste se borra. Ya no más. Presiona en tu teclado Windows más V. Te aparecerá una ventana que dice Historial del portapapeles. Haz clic en Activar. A partir de ahora, cada vez que copies un texto, una imagen o un enlace, se guardará en una lista. Pulsando Windows más V podrás elegir cualquiera de los últimos veinticinco elementos que copiaste. ¡Incluso puedes anclar textos que uses siempre, como tu correo o tu número de cuenta!
+
+6
+00:03:31,910 --> 00:04:19,630
+Truco cinco: modo de juego y GPU acelerada por hardware. Si juegas o editas video, este ajuste le dice a Windows que priorice tu tarjeta gráfica real en vez de gastar recursos en procesos secundarios. Entra a Configuración con Windows más I, ve a la sección Juegos y entra en Modo de juego. Asegúrate de que esté activado. Ahora haz clic abajo en Gráficos, entra en Cambiar la configuración de gráficos predeterminada y activa la opción Programación de GPU acelerada por hardware. Esto reduce la latencia y delega la gestión de memoria directamente a tu tarjeta de video. Te pedirá reiniciar el equipo para que surta efecto.
+
+7
+00:04:19,630 --> 00:05:04,740
+Truco seis: eliminar el bloatware y los juegos basura. Cuando compras o instalas Windows, viene con juegos preinstalados como Candy Crush, TikTok o apps de streaming que nunca pediste. Ve a Configuración, Aplicaciones, Aplicaciones instaladas. Ordena la lista por Tamaño, de mayor a menor, para ver qué te está robando espacio. Desinstala sin miedo los juegos preinstalados, las versiones de prueba de antivirus obsoletos y las herramientas que no utilices. Consejo pro: en Windows once, en la sección de aplicaciones, busca las apps que corren en segundo plano y pon los permisos en Nunca, para que no consuman memoria RAM cuando estén cerradas.
+
+8
+00:05:04,740 --> 00:05:53,130
+Truco siete: limpieza automática con Sensor de almacenamiento. Windows acumula gigas enteros de archivos residuales: copias de seguridad de actualizaciones viejas, archivos temporales e historiales de caché. Deja que Windows los borre solo. Ve a Configuración, Sistema, Almacenamiento y enciende el interruptor de Sensor de almacenamiento. Haz clic sobre él para configurarlo: dile que borre archivos temporales automáticamente cada semana o cada mes. Y ahí mismo, haz clic en Archivos temporales, selecciona la casilla de Archivos de actualización de Windows anteriores, que a veces pesan más de veinte gigas, y pulsa en Quitar archivos. Recuperarás espacio de inmediato y el disco trabajará más desahogado.
+
+9
+00:05:53,130 --> 00:06:36,290
+Truco ocho: el atajo secreto cuando se congela la pantalla. ¿Alguna vez se te ha congelado un juego o la pantalla se ha quedado en negro y lo único que se te ocurre es apagar la PC del botón? Nunca más lo hagas. Windows tiene un comando secreto de reinicio para el controlador de video. Presiona Windows más Control más Shift más B. Cuando lo presionas, la pantalla parpadeará por un segundo, escucharás un pitido corto y el controlador gráfico se reinicia en caliente sin cerrar tus ventanas ni apagar la computadora. Guárdate este truco porque cuando lo necesitas, vale oro puro.
+
+10
+00:06:36,290 --> 00:07:27,630
+Truco nueve: navegar más rápido y privado con DNS sobre HTTPS. Por defecto, tu proveedor de internet registra cada página a la que entras a través de su servidor DNS. Puedes hacer que tus páginas carguen más rápido y cifrar esas búsquedas directamente desde Windows once. Ve a Configuración, Red e Internet, haz clic en las propiedades de tu conexión, Wi-Fi o Ethernet, busca Asignación de servidor DNS y dale a Editar. Cámbialo de Automático a Manual y activa IPv4. En DNS preferido escribe uno punto uno punto uno punto uno, el DNS ultrarrápido de Cloudflare, y en cifrado de DNS selecciona Solo cifrado, DNS sobre HTTPS. Listo: tu conexión ahora es más veloz y nadie en tu red local sabrá qué webs visitas.
+
+11
+00:07:27,630 --> 00:08:06,010
+Truco diez: frenar la telemetría agresiva de Windows. El último ajuste: evitar que Microsoft registre cómo escribes, qué buscas y tus hábitos de uso. Ve a Configuración, Privacidad y seguridad, entra en Diagnóstico y comentarios. Desactiva la opción Enviar datos de diagnóstico opcionales, deja solo los obligatorios. Desactiva Mejorar las entradas manuscritas y la escritura, y desactiva Experiencias personalizadas. No vas a romper nada del sistema, simplemente estás cerrando el grifo del envío constante de datos de rastreo.
+
+12
+00:08:06,010 --> 00:08:41,040
+Si aplicas estos diez cambios, te aseguro que tu PC responderá con más rapidez, estará más limpia y tendrás una experiencia de uso mucho más fluida. Dime en los comentarios: ¿cuál de estos trucos no conocías? ¿El atajo de pantalla congelada o el portapapeles con historial? Si te sirvió el video, déjame un like y suscríbete, porque en el próximo video te voy a enseñar los cinco mejores programas gratuitos y de código abierto que todo usuario de Windows debe tener. ¡Nos vemos en el próximo video!
