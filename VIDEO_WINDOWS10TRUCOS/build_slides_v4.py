@@ -338,17 +338,48 @@ def thumbnail():
 
 
 # ------------------------------------------------------------ MAIN
+# Ilustraciones del usuario (Gemini) que reemplazan beats generados.
+# Los beats no listados conservan su slide generado (capturas Windows intactas).
+ILL = {
+    "t01_b2": "ill_t01.png",
+    "t02_b2": "ill_t02.png",
+    "t03_b2": "ill_t03.png",
+    "t04_b2": "ill_t04.png",
+    "t05_b2": "ill_t05.png",
+    "t06_b2": "ill_t06.png",
+    "t07_b2": "ill_t07.png",
+    "t08_b3": "ill_t08demo.png",
+    "t09_b2": "ill_t09.png",
+    "hook_b3": "ill_hook3.png",
+    "outro_b3": "ill_outro3.png",
+}
+
+
+def _maybe_ill(name):
+    """Devuelve la ilustración del usuario si existe para este beat."""
+    f = ILL.get(name)
+    if f:
+        p = os.path.join(SHOTS, f)
+        if os.path.exists(p):
+            return Image.open(p)
+    return None
+
+
 def main():
     n = 0
     for t in SC.TRICKS:
         n += _save(slide_problem(t), f"{t['slug']}_b1") or 0
-        n += _save(slide_explain(t), f"{t['slug']}_b2") or 0
-        n += _save(slide_demo(t), f"{t['slug']}_b3") or 0
+        n += _save(_maybe_ill(f"{t['slug']}_b2") or slide_explain(t),
+                   f"{t['slug']}_b2") or 0
+        n += _save(_maybe_ill(f"{t['slug']}_b3") or slide_demo(t),
+                   f"{t['slug']}_b3") or 0
         n += _save(slide_result(t), f"{t['slug']}_b4") or 0
     for i in range(len(SC.HOOK["slides"])):
-        n += _save(slide_hook(i), f"hook_b{i+1}") or 0
+        n += _save(_maybe_ill(f"hook_b{i+1}") or slide_hook(i),
+                   f"hook_b{i+1}") or 0
     for i in range(len(SC.OUTRO["slides"])):
-        n += _save(slide_outro(i), f"outro_b{i+1}") or 0
+        n += _save(_maybe_ill(f"outro_b{i+1}") or slide_outro(i),
+                   f"outro_b{i+1}") or 0
     th = thumbnail()
     th.convert("RGB").save(os.path.join(BASE, "thumbnail_youtube_v4.png"))
     total = len([f for f in os.listdir(OUT) if f.endswith(".png")])

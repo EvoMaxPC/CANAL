@@ -105,3 +105,26 @@
   `build_final_v4` + concat de bumper re-ejecutados. QC: 536.00 s (8:56),
   41,695,574 B, 17 fotogramas verificados (sheet `v4/qc_img_sheet.png`), RMS
   coherente en bumper/cuerpo/final, SRT primer cue 00:00:12,100.
+
+## 13. Ilustraciones del usuario (Gemini) reemplazan slides generados
+
+- **11 ilustraciones** del usuario integradas (mezcla elegida por él: estilo HUD
+  limpio A para 01/02/03/04/06/08/09 + cierre; estilo grunge B para 05/07 +
+  índice en el intro):
+  - `t01_b2…t07_b2`, `t09_b2` = slides de EXPLICACIÓN de los trucos 01–07 y 09.
+  - `t08_b3` = demostración WIN+CTRL+SHIFT+B (teclas ilustradas).
+  - `hook_b3` = índice "DE A AJUSTES" (foto de marca).
+  - `outro_b3` = cierre "¿QUÉ AJUSTE FUE EL TUYO? / SUSCRÍBETE".
+- **No se tocaron** las capturas Windows (demos b3 de 01–07/09/10, fotos de
+  b1/b4, trucos 03/08/10 donde ya coincidían) ni los beats sin ilustración
+  (t08_b2, t10_b2, hook_b1/b2, outro_b1/b2).
+- Proceso: recorte a 16:9, **franja de subtítulo embebido en negro** (el SRT
+  real se quema encima) salvo en t03/t04 que no traían subtítulo; auditoría
+  visual hoja `v4/qc_ill_video_sheet.png` (10/11) + verificación por píxeles
+  del panel de t03 en el frame final (fix determinista).
+- Builder: `ILL{}` + `_maybe_ill()` en `build_slides_v4.py` (override por beat).
+- Rebuild: 11 slides + 11 segmentos → `build_video_v4` + `build_final_v4` +
+  concat bumper. QC: 536.00 s (8:56), 43,708,612 B, 13 frames no-negros,
+  RMS −17.4/−14.4 dB, SRT primer cue 00:00:12,100.
+- Las 9 ilustraciones no usadas (variantes B sobrantes y capturas con
+  barra de tareas/VLC) quedaron fuera por decisión del usuario.
