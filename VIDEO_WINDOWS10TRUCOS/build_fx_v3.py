@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_slides as B
 import build_slides_v3 as S
 import v3_data as D
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 FX = os.path.join(BASE, "v3")
@@ -114,33 +114,57 @@ def render_endcard():
     img.save(path)
     print("endcard ok", flush=True)
 
-# ---------------- 4) logo intro (2 s) ----------------
+# ---------------- 4) logo intro (2 s) — marca EVO LABS PC ----------------
+def _cover(im, w, h):
+    scale = max(w / im.width, h / im.height)
+    im = im.resize((int(im.width * scale) + 1, int(im.height * scale) + 1), Image.LANCZOS)
+    x = (im.width - w) // 2; y = (im.height - h) // 2
+    return im.crop((x, y, x + w, y + h))
+
 def build_logo():
     out_mp4 = os.path.join(FX, "logo_av.mp4")
     if os.path.exists(out_mp4) and os.path.getsize(out_mp4) > 50_000:
         return
-    bg = S.load_bg("hook", darken=0.80).convert("RGBA")
+    YELLOW = (255, 210, 30)
+    # foto del canal (EVO LABS PC) oscurecida
+    photo = _cover(Image.open(os.path.join(FX, "bg_brand.png")).convert("RGB"), 1920, 1080)
+    photo = photo.filter(ImageFilter.GaussianBlur(1.0))
+    photo = Image.blend(Image.new("RGB", (1920, 1080), (4, 9, 18)), photo, 0.42)
+    # viñeta
+    grad = Image.new("L", (1, 1080))
+    for yy in range(1080):
+        grad.putpixel((0, yy), int(80 * (yy / 1080)))
+    photo = Image.composite(Image.new("RGB", (1920, 1080), (2, 5, 10)), photo, grad.resize((1920, 1080)))
+    bg = photo.convert("RGBA")
     n = 60
     for f in range(n):
         img = bg.copy()
         d = ImageDraw.Draw(img)
-        p_in = min(1.0, f / 14.0)
+        cx = 960
+        # "BIENVENIDO A"
+        a1 = int(255 * min(1.0, max(0.0, (f - 2) / 10.0)))
+        if a1 > 0:
+            d.text((cx, 398), "B I E V E N I D O   A", font=B.font(40),
+                   fill=(210, 224, 240, a1), anchor="mm")
+        # "EVO LABS PC" con pop
+        p_in = min(1.0, max(0.0, (f - 8) / 16.0))
         ease = 1 - (1 - p_in) ** 3
-        size = int(118 + 46 * ease)
-        alpha = int(255 * min(1.0, f / 10.0))
-        fnt = B.font(size)
-        cx, cy = 960, 470
-        for dx, dy in [(-4, 0), (4, 0), (0, -4), (0, 4)]:
-            d.text((cx + dx, cy + dy), "CANAL", font=fnt, fill=(0, 164, 239, alpha), anchor="mm")
-        d.text((cx, cy), "CANAL", font=fnt, fill=(255, 255, 255, alpha), anchor="mm")
-        # subrayado que crece
-        uw = int(430 * min(1.0, max(0.0, (f - 8) / 22.0)))
+        if p_in > 0:
+            size = int(92 + 26 * ease)
+            alpha = int(255 * min(1.0, p_in * 1.4))
+            fnt = B.font(size)
+            for dx, dy in [(-5, 0), (5, 0), (0, -5), (0, 5), (-3, -3), (3, 3)]:
+                d.text((cx + dx, 486 + dy), "EVO LABS PC", font=fnt, fill=YELLOW + (alpha,), anchor="mm")
+            d.text((cx, 486), "EVO LABS PC", font=fnt, fill=(255, 255, 255, alpha), anchor="mm")
+        # subrayado amarillo que crece
+        uw = int(560 * min(1.0, max(0.0, (f - 16) / 20.0)))
         if uw > 4:
-            d.rectangle((cx - uw // 2, 552, cx + uw // 2, 560), fill=(0, 164, 239, 255))
+            d.rectangle((cx - uw // 2, 548, cx + uw // 2, 556), fill=YELLOW + (255,))
         # bajada
-        if f >= 20:
-            a2 = int(255 * min(1.0, (f - 20) / 10.0))
-            d.text((cx, 618), "TUTORIALES PARA TU PC", font=B.font(34), fill=(200, 215, 235, a2), anchor="mm")
+        a2 = int(255 * min(1.0, max(0.0, (f - 26) / 10.0)))
+        if a2 > 0:
+            d.text((cx, 606), "TU LABORATORIO DE PC", font=B.font(32),
+                   fill=(200, 215, 235, a2), anchor="mm")
         img.convert("RGB").save(os.path.join(FX, "logo", f"f{f:03d}.png"))
     FF = D.ff_bin()
     cmd = [FF, "-y", "-loglevel", "error", "-framerate", "30",

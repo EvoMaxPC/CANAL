@@ -42,13 +42,16 @@ else:
             inputs += ["-i", p]
         fc = ["[0:v][1:v]xfade=transition=%s:duration=%.2f:offset=%.3f[vx1]" %
               (TRANSITIONS[1], T, d12[0] - T),
-              "[0:a][1:a]acrossfade=d=%.2f:c1=tri:c2=tri[ax1]" % T]
+              # audio: corte limpio (sin fade que se traga la primera palabra)
+              "[0:a]atrim=0:%.3f,asetpts=PTS-STARTPTS[a0]" % (d12[0] - T),
+              "[a0][1:a]concat=n=2:v=0:a=1[ax1]"]
         cum = d12[0]
         for j in range(1, 11):
             cum += d12[j]
             off = cum - T * (j + 1)
             fc.append(f"[vx{j}][{j+1}:v]xfade=transition={TRANSITIONS[j+1]}:duration={T}:offset={off:.3f}[vx{j+1}]")
-            fc.append(f"[ax{j}][{j+1}:a]acrossfade=d={T}:c1=tri:c2=tri[ax{j+1}]")
+            fc.append("[ax%d]atrim=0:%.3f,asetpts=PTS-STARTPTS[at%d]" % (j, cum - (j + 1) * T, j))
+            fc.append("[at%d][%d:a]concat=n=2:v=0:a=1[ax%d]" % (j, j + 1, j + 1))
         cmd = [FF, "-y", "-threads", "2"] + inputs + [
             "-filter_complex", ";".join(fc), "-map", "[vx11]", "-map", "[ax11]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
@@ -58,7 +61,8 @@ else:
     cmd = [FF, "-y", "-threads", "2", "-i", SEGS[0], "-i", mainA,
            "-filter_complex",
            f"[0:v][1:v]xfade=transition={TRANSITIONS[0]}:duration={T}:offset={durs[0] - T:.3f}[vx];"
-           f"[0:a][1:a]acrossfade=d={T}:c1=tri:c2=tri[ax]",
+           f"[0:a]atrim=0:{durs[0] - T:.3f},asetpts=PTS-STARTPTS[a0];"
+           f"[a0][1:a]concat=n=2:v=0:a=1[ax]",
            "-map", "[vx]", "-map", "[ax]",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", inter]
@@ -89,7 +93,7 @@ with open(os.path.join(BASE, "timeline_v3.txt"), "w") as f:
 # ================= SFX =================
 sfx_path = os.path.join(FX, "sfx.wav")
 if not (os.path.exists(sfx_path) and os.path.getsize(sfx_path) > 100_000):
-    events = []
+    events = [(0.05, "whoosh", 0.28, 99)]   # entrada suave de la intro
     for k in range(12):
         tr = TRANSITIONS[k]
         g = 0.42 if tr == "fadewhite" else (0.38 if tr == "fadeblack" else 0.30)
@@ -158,7 +162,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 # ================= PASADA 2: subs + mix + encode lento =================
 vf = (f"subtitles={ass_path},"
       "eq=contrast=1.05:saturation=1.13:brightness=0.004,format=yuv420p")
-af = ("[1:a]volume=-14dB[m];"
+af = ("[1:a]volume=-14dB,afade=t=in:st=0:d=1.5[m];"
       "[0:a]asplit=2[n1][n2];"
       "[m][n1]sidechaincompress=threshold=0.018:ratio=9:attack=8:release=420[duck];"
       "[2:a]volume=1.0[s];"
