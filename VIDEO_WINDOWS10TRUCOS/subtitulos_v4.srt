@@ -1,0 +1,972 @@
+1
+00:00:02,000 --> 00:00:05,146
+Windows viene de fábrica configurado para
+
+2
+00:00:05,146 --> 00:00:06,060
+dos cosas:
+
+3
+00:00:06,060 --> 00:00:08,441
+mostrarte cosas que no pediste y
+
+4
+00:00:08,441 --> 00:00:11,213
+consumir recursos que tu PC necesita
+
+5
+00:00:11,213 --> 00:00:12,810
+para trabajar o jugar.
+
+6
+00:00:12,810 --> 00:00:15,332
+No importa si tienes una laptop
+
+7
+00:00:15,332 --> 00:00:18,420
+básica o una computadora gamer potente:
+
+8
+00:00:18,420 --> 00:00:20,276
+hoy te voy a enseñar diez
+
+9
+00:00:20,276 --> 00:00:23,122
+trucos y ajustes esenciales que debes
+
+10
+00:00:23,122 --> 00:00:25,968
+activar o desactivar ahora mismo para
+
+11
+00:00:25,968 --> 00:00:28,290
+que tu PC vuele, consuma menos
+
+12
+00:00:28,290 --> 00:00:30,612
+batería, no te espíe y trabaje
+
+13
+00:00:30,612 --> 00:00:32,010
+a tu favor.
+
+14
+00:00:32,010 --> 00:00:33,908
+El truco número ocho te salvará
+
+15
+00:00:33,908 --> 00:00:35,855
+la vida si la pantalla se
+
+16
+00:00:35,855 --> 00:00:38,177
+te congela, y el número cuatro
+
+17
+00:00:38,177 --> 00:00:40,948
+es la mejor función de productividad
+
+18
+00:00:40,948 --> 00:00:42,450
+que casi nadie usa.
+
+19
+00:00:42,450 --> 00:00:43,420
+¡Vamos allá!
+
+20
+00:00:43,420 --> 00:00:44,350
+Truco uno:
+
+21
+00:00:44,350 --> 00:00:46,630
+desactivar las animaciones pesadas.
+
+22
+00:00:46,630 --> 00:00:49,450
+Windows gasta procesador cada vez que
+
+23
+00:00:49,450 --> 00:00:51,861
+abres una ventana solo para hacer
+
+24
+00:00:51,861 --> 00:00:53,400
+transiciones bonitas.
+
+25
+00:00:53,400 --> 00:00:56,117
+Presiona Windows más R, escribe sysdm
+
+26
+00:00:56,117 --> 00:00:58,730
+punto cpl y presiona Enter.
+
+27
+00:00:58,730 --> 00:01:00,941
+Ve a Opciones avanzadas, en Rendimiento
+
+28
+00:01:00,941 --> 00:01:03,849
+pulsa Configuración y marca Ajustar para
+
+29
+00:01:03,849 --> 00:01:06,860
+obtener el mejor rendimiento.
+
+30
+00:01:06,860 --> 00:01:09,470
+Ahora activa manualmente solo dos casillas:
+
+31
+00:01:09,470 --> 00:01:11,723
+Mostrar vistas en miniatura en lugar
+
+32
+00:01:11,723 --> 00:01:14,135
+de iconos, y Suavizar bordes para
+
+33
+00:01:14,135 --> 00:01:16,490
+las fuentes de pantalla.
+
+34
+00:01:16,490 --> 00:01:17,730
+Listo:
+
+35
+00:01:17,730 --> 00:01:18,888
+las ventanas se abren al instante,
+
+36
+00:01:18,888 --> 00:01:19,810
+sin tirones.
+
+37
+00:01:19,810 --> 00:01:20,527
+Truco dos:
+
+38
+00:01:20,527 --> 00:01:23,140
+apagar los programas fantasma de inicio.
+
+39
+00:01:23,140 --> 00:01:26,129
+Cada programa que instalas quiere encenderse
+
+40
+00:01:26,129 --> 00:01:27,627
+junto con tu PC y hace
+
+41
+00:01:27,627 --> 00:01:29,170
+que arranque el doble de lento.
+
+42
+00:01:29,170 --> 00:01:32,187
+Presiona Control más Shift más Escape
+
+43
+00:01:32,187 --> 00:01:34,727
+para abrir el Administrador de tareas,
+
+44
+00:01:34,727 --> 00:01:36,421
+pulsa Más detalles y ve a
+
+45
+00:01:36,421 --> 00:01:37,640
+Aplicaciones de arranque.
+
+46
+00:01:37,640 --> 00:01:40,459
+Revisa la columna Impacto de inicio
+
+47
+00:01:40,459 --> 00:01:42,218
+y desactiva todo lo que no
+
+48
+00:01:42,218 --> 00:01:43,480
+sea indispensable:
+
+49
+00:01:43,480 --> 00:01:46,713
+Spotify, navegadores, Steam, Discord y lanzadores
+
+50
+00:01:46,713 --> 00:01:47,890
+de juegos.
+
+51
+00:01:47,890 --> 00:01:47,940
+Ojo:
+
+52
+00:01:47,940 --> 00:01:50,882
+no desactives controladores de audio, antivirus
+
+53
+00:01:50,882 --> 00:01:52,445
+ni nada de Intel, AMD o
+
+54
+00:01:52,445 --> 00:01:52,560
+Nvidia.
+
+55
+00:01:52,560 --> 00:01:54,790
+Todo lo demás, desactivado.
+
+56
+00:01:54,790 --> 00:01:55,980
+Truco tres:
+
+57
+00:01:55,980 --> 00:01:58,830
+matar la publicidad y las sugerencias
+
+58
+00:01:58,830 --> 00:02:00,380
+del sistema.
+
+59
+00:02:00,380 --> 00:02:03,031
+¿Sabías que Windows viene con anuncios
+
+60
+00:02:03,031 --> 00:02:03,530
+integrados?
+
+61
+00:02:03,530 --> 00:02:06,182
+Te sugiere apps en el menú
+
+62
+00:02:06,182 --> 00:02:08,929
+inicio, en la pantalla de bloqueo
+
+63
+00:02:08,929 --> 00:02:12,420
+y hasta en las notificaciones.
+
+64
+00:02:12,420 --> 00:02:13,890
+Vamos a callarlo por completo.
+
+65
+00:02:13,890 --> 00:02:16,767
+Ve a Configuración con Windows más
+
+66
+00:02:16,767 --> 00:02:19,029
+I, entra en Sistema y luego
+
+67
+00:02:19,029 --> 00:02:20,880
+en Notificaciones.
+
+68
+00:02:20,880 --> 00:02:24,200
+Baja hasta el final, despliega Configuración
+
+69
+00:02:24,200 --> 00:02:27,260
+adicional y desmarca tres casillas:
+
+70
+00:02:27,260 --> 00:02:30,341
+Mostrar la experiencia de bienvenida de
+
+71
+00:02:30,341 --> 00:02:34,138
+Windows, Sugerir formas de aprovechar Windows,
+
+72
+00:02:34,138 --> 00:02:36,885
+y Obtener trucos y sugerencias al
+
+73
+00:02:36,885 --> 00:02:37,760
+usar Windows.
+
+74
+00:02:37,760 --> 00:02:40,763
+Con esto dejas de recibir alertas
+
+75
+00:02:40,763 --> 00:02:43,349
+que parecen del sistema pero en
+
+76
+00:02:43,349 --> 00:02:46,500
+realidad son promociones de Microsoft.
+
+77
+00:02:46,500 --> 00:02:47,680
+Truco cuatro:
+
+78
+00:02:47,680 --> 00:02:51,020
+activar el súper portapapeles.
+
+79
+00:02:51,020 --> 00:02:52,318
+Este es el truco de productividad
+
+80
+00:02:52,318 --> 00:02:53,690
+definitivo.
+
+81
+00:02:53,690 --> 00:02:56,148
+Normalmente copias algo con Control más
+
+82
+00:02:56,148 --> 00:02:57,989
+C, copias otra cosa y lo
+
+83
+00:02:57,989 --> 00:02:59,590
+primero que copiaste se borra.
+
+84
+00:02:59,590 --> 00:03:01,700
+Ya no más.
+
+85
+00:03:01,700 --> 00:03:03,660
+Presiona en tu teclado Windows más
+
+86
+00:03:03,660 --> 00:03:04,830
+V.
+
+87
+00:03:04,830 --> 00:03:06,385
+Te aparecerá una ventana que dice
+
+88
+00:03:06,385 --> 00:03:07,880
+Historial del portapapeles.
+
+89
+00:03:07,880 --> 00:03:10,010
+Haz clic en Activar.
+
+90
+00:03:10,010 --> 00:03:12,056
+A partir de ahora, cada vez
+
+91
+00:03:12,056 --> 00:03:14,413
+que copies un texto, una imagen
+
+92
+00:03:14,413 --> 00:03:16,475
+o un enlace, se guardará en
+
+93
+00:03:16,475 --> 00:03:17,740
+una lista.
+
+94
+00:03:17,740 --> 00:03:20,010
+Pulsando Windows más V podrás elegir
+
+95
+00:03:20,010 --> 00:03:23,545
+cualquiera de los últimos veinticinco elementos
+
+96
+00:03:23,545 --> 00:03:24,870
+que copiaste.
+
+97
+00:03:24,870 --> 00:03:27,449
+¡Incluso puedes anclar textos que uses
+
+98
+00:03:27,449 --> 00:03:29,584
+siempre, como tu correo o tu
+
+99
+00:03:29,584 --> 00:03:30,910
+número de cuenta!
+
+100
+00:03:30,910 --> 00:03:32,100
+Truco cinco:
+
+101
+00:03:32,100 --> 00:03:34,152
+modo de juego y GPU acelerada
+
+102
+00:03:34,152 --> 00:03:36,370
+por hardware.
+
+103
+00:03:36,370 --> 00:03:37,544
+Si juegas o editas video, este
+
+104
+00:03:37,544 --> 00:03:39,731
+ajuste le dice a Windows que
+
+105
+00:03:39,731 --> 00:03:42,445
+priorice tu tarjeta gráfica real en
+
+106
+00:03:42,445 --> 00:03:45,084
+vez de gastar recursos en procesos
+
+107
+00:03:45,084 --> 00:03:46,610
+secundarios.
+
+108
+00:03:46,610 --> 00:03:48,929
+Entra a Configuración con Windows más
+
+109
+00:03:48,929 --> 00:03:50,889
+I, ve a la sección Juegos
+
+110
+00:03:50,889 --> 00:03:51,950
+y entra en Modo de juego.
+
+111
+00:03:51,950 --> 00:03:55,090
+Asegúrate de que esté activado.
+
+112
+00:03:55,090 --> 00:03:57,825
+Ahora haz clic abajo en Gráficos,
+
+113
+00:03:57,825 --> 00:04:00,614
+entra en Cambiar la configuración de
+
+114
+00:04:00,614 --> 00:04:03,856
+gráficos predeterminada y activa la opción
+
+115
+00:04:03,856 --> 00:04:07,520
+Programación de GPU acelerada por hardware.
+
+116
+00:04:07,520 --> 00:04:09,661
+Esto reduce la latencia y delega
+
+117
+00:04:09,661 --> 00:04:12,451
+la gestión de memoria directamente a
+
+118
+00:04:12,451 --> 00:04:14,350
+tu tarjeta de video.
+
+119
+00:04:14,350 --> 00:04:16,673
+Te pedirá reiniciar el equipo para
+
+120
+00:04:16,673 --> 00:04:18,030
+que surta efecto.
+
+121
+00:04:18,030 --> 00:04:19,230
+Truco seis:
+
+122
+00:04:19,230 --> 00:04:21,263
+eliminar el bloatware y los juegos
+
+123
+00:04:21,263 --> 00:04:22,270
+basura.
+
+124
+00:04:22,270 --> 00:04:24,634
+Cuando compras o instalas Windows, viene
+
+125
+00:04:24,634 --> 00:04:27,592
+con juegos preinstalados como Candy Crush,
+
+126
+00:04:27,592 --> 00:04:29,725
+TikTok o apps de streaming que
+
+127
+00:04:29,725 --> 00:04:30,430
+nunca pediste.
+
+128
+00:04:30,430 --> 00:04:33,990
+Ve a Configuración, Aplicaciones, Aplicaciones
+
+129
+00:04:33,990 --> 00:04:34,260
+instaladas.
+
+130
+00:04:34,260 --> 00:04:36,948
+Ordena la lista por Tamaño, de
+
+131
+00:04:36,948 --> 00:04:38,875
+mayor a menor, para ver qué
+
+132
+00:04:38,875 --> 00:04:40,780
+te está robando espacio.
+
+133
+00:04:40,780 --> 00:04:43,828
+Desinstala sin miedo los juegos preinstalados,
+
+134
+00:04:43,828 --> 00:04:46,373
+las versiones de prueba de antivirus
+
+135
+00:04:46,373 --> 00:04:48,850
+obsoletos y las herramientas que no
+
+136
+00:04:48,850 --> 00:04:49,270
+utilices.
+
+137
+00:04:49,270 --> 00:04:50,650
+Consejo pro:
+
+138
+00:04:50,650 --> 00:04:52,565
+en Windows once, en la sección
+
+139
+00:04:52,565 --> 00:04:55,041
+de aplicaciones, busca las apps que
+
+140
+00:04:55,041 --> 00:04:57,105
+corren en segundo plano y pon
+
+141
+00:04:57,105 --> 00:04:59,307
+los permisos en Nunca, para que
+
+142
+00:04:59,307 --> 00:05:01,852
+no consuman memoria RAM cuando estén
+
+143
+00:05:01,852 --> 00:05:02,540
+cerradas.
+
+144
+00:05:02,540 --> 00:05:03,750
+Truco siete:
+
+145
+00:05:03,750 --> 00:05:07,460
+limpieza automática con Sensor de almacenamiento.
+
+146
+00:05:07,460 --> 00:05:09,618
+Windows acumula gigas enteros de archivos
+
+147
+00:05:09,618 --> 00:05:11,420
+residuales:
+
+148
+00:05:11,420 --> 00:05:13,594
+copias de seguridad de actualizaciones viejas,
+
+149
+00:05:13,594 --> 00:05:15,760
+archivos temporales e historiales de caché.
+
+150
+00:05:15,760 --> 00:05:17,630
+Deja que Windows los borre solo.
+
+151
+00:05:17,630 --> 00:05:21,750
+Ve a Configuración, Sistema, Almacenamiento
+
+152
+00:05:21,750 --> 00:05:24,177
+y enciende el interruptor de Sensor
+
+153
+00:05:24,177 --> 00:05:26,150
+de almacenamiento.
+
+154
+00:05:26,150 --> 00:05:28,650
+Haz clic sobre él para configurarlo:
+
+155
+00:05:28,650 --> 00:05:31,389
+dile que borre archivos temporales automáticamente
+
+156
+00:05:31,389 --> 00:05:33,780
+cada semana o cada mes.
+
+157
+00:05:33,780 --> 00:05:34,692
+Y ahí mismo, haz clic en
+
+158
+00:05:34,692 --> 00:05:37,590
+Archivos temporales, selecciona la casilla
+
+159
+00:05:37,590 --> 00:05:40,287
+de Archivos de actualización de Windows
+
+160
+00:05:40,287 --> 00:05:42,578
+anteriores, que a veces pesan más
+
+161
+00:05:42,578 --> 00:05:44,466
+de veinte gigas, y pulsa en
+
+162
+00:05:44,466 --> 00:05:45,170
+Quitar archivos.
+
+163
+00:05:45,170 --> 00:05:48,173
+Recuperarás espacio de inmediato y el
+
+164
+00:05:48,173 --> 00:05:50,330
+disco trabajará más desahogado.
+
+165
+00:05:50,330 --> 00:05:51,540
+Truco ocho:
+
+166
+00:05:51,540 --> 00:05:53,767
+el atajo secreto cuando se congela
+
+167
+00:05:53,767 --> 00:05:55,320
+la pantalla.
+
+168
+00:05:55,320 --> 00:05:56,985
+¿Alguna vez se te ha congelado
+
+169
+00:05:56,985 --> 00:05:58,886
+un juego o la pantalla se
+
+170
+00:05:58,886 --> 00:06:00,714
+ha quedado en negro y lo
+
+171
+00:06:00,714 --> 00:06:02,615
+único que se te ocurre es
+
+172
+00:06:02,615 --> 00:06:05,100
+apagar la PC del botón?
+
+173
+00:06:05,100 --> 00:06:05,930
+Nunca más lo hagas.
+
+174
+00:06:05,930 --> 00:06:08,466
+Windows tiene un comando secreto de
+
+175
+00:06:08,466 --> 00:06:11,500
+reinicio para el controlador de video.
+
+176
+00:06:11,500 --> 00:06:14,169
+Presiona Windows más Control más Shift
+
+177
+00:06:14,169 --> 00:06:15,040
+más B.
+
+178
+00:06:15,040 --> 00:06:17,899
+Cuando lo presionas, la pantalla parpadeará
+
+179
+00:06:17,899 --> 00:06:20,605
+por un segundo, escucharás un pitido
+
+180
+00:06:20,605 --> 00:06:23,091
+corto y el controlador gráfico se
+
+181
+00:06:23,091 --> 00:06:25,724
+reinicia en caliente sin cerrar tus
+
+182
+00:06:25,724 --> 00:06:28,260
+ventanas ni apagar la computadora.
+
+183
+00:06:28,260 --> 00:06:30,989
+Guárdate este truco porque cuando lo
+
+184
+00:06:30,989 --> 00:06:32,890
+necesitas, vale oro puro.
+
+185
+00:06:32,890 --> 00:06:33,970
+Truco nueve:
+
+186
+00:06:33,970 --> 00:06:36,250
+navegar más rápido y privado con
+
+187
+00:06:36,250 --> 00:06:37,730
+DNS sobre HTTPS.
+
+188
+00:06:37,730 --> 00:06:40,267
+Por defecto, tu proveedor de internet
+
+189
+00:06:40,267 --> 00:06:42,459
+registra cada página a la que
+
+190
+00:06:42,459 --> 00:06:44,723
+entras a través de su servidor
+
+191
+00:06:44,723 --> 00:06:45,088
+DNS.
+
+192
+00:06:45,088 --> 00:06:47,791
+Puedes hacer que tus páginas carguen
+
+193
+00:06:47,791 --> 00:06:50,347
+más rápido y cifrar esas búsquedas
+
+194
+00:06:50,347 --> 00:06:52,420
+directamente desde Windows once.
+
+195
+00:06:52,420 --> 00:06:55,387
+Ve a Configuración, Red e Internet,
+
+196
+00:06:55,387 --> 00:06:57,651
+haz clic en las propiedades de
+
+197
+00:06:57,651 --> 00:07:00,354
+tu conexión, Wi-Fi o Ethernet, busca
+
+198
+00:07:00,354 --> 00:07:02,837
+Asignación de servidor DNS y dale
+
+199
+00:07:02,837 --> 00:07:03,568
+a Editar.
+
+200
+00:07:03,568 --> 00:07:06,051
+Cámbialo de Automático a Manual y
+
+201
+00:07:06,051 --> 00:07:07,430
+activa IPv4.
+
+202
+00:07:07,430 --> 00:07:09,557
+En DNS preferido escribe uno punto
+
+203
+00:07:09,557 --> 00:07:11,602
+uno punto uno punto uno, el
+
+204
+00:07:11,602 --> 00:07:14,305
+DNS ultrarrápido de Cloudflare, y en
+
+205
+00:07:14,305 --> 00:07:17,227
+cifrado de DNS selecciona Solo cifrado,
+
+206
+00:07:17,227 --> 00:07:17,860
+DNS sobre HTTPS.
+
+207
+00:07:17,860 --> 00:07:18,980
+Listo:
+
+208
+00:07:18,980 --> 00:07:21,244
+tu conexión ahora es más veloz
+
+209
+00:07:21,244 --> 00:07:22,997
+y nadie en tu red local
+
+210
+00:07:22,997 --> 00:07:24,750
+sabrá qué webs visitas.
+
+211
+00:07:24,750 --> 00:07:26,280
+Truco diez:
+
+212
+00:07:26,280 --> 00:07:29,040
+frenar la telemetría agresiva de Windows.
+
+213
+00:07:29,040 --> 00:07:29,750
+El último ajuste:
+
+214
+00:07:29,750 --> 00:07:32,858
+evitar que Microsoft registre cómo escribes,
+
+215
+00:07:32,858 --> 00:07:34,799
+qué buscas y tus hábitos de
+
+216
+00:07:34,799 --> 00:07:35,145
+uso.
+
+217
+00:07:35,145 --> 00:07:38,194
+Ve a Configuración, Privacidad y seguridad,
+
+218
+00:07:38,194 --> 00:07:41,620
+entra en Diagnóstico y comentarios.
+
+219
+00:07:41,620 --> 00:07:43,184
+Desactiva la opción Enviar datos de
+
+220
+00:07:43,184 --> 00:07:47,190
+diagnóstico opcionales, deja solo los obligatorios.
+
+221
+00:07:47,190 --> 00:07:49,768
+Desactiva Mejorar las entradas manuscritas
+
+222
+00:07:49,768 --> 00:07:52,609
+y la escritura, y desactiva Experiencias
+
+223
+00:07:52,609 --> 00:07:54,540
+personalizadas.
+
+224
+00:07:54,540 --> 00:07:55,450
+No vas a romper nada del
+
+225
+00:07:55,450 --> 00:07:58,569
+sistema, simplemente estás cerrando el grifo
+
+226
+00:07:58,569 --> 00:08:00,786
+del envío constante de datos de
+
+227
+00:08:00,786 --> 00:08:01,410
+rastreo.
+
+228
+00:08:01,410 --> 00:08:03,751
+Si aplicas estos diez cambios, te
+
+229
+00:08:03,751 --> 00:08:06,024
+aseguro que tu PC responderá con
+
+230
+00:08:06,024 --> 00:08:08,296
+más rapidez, estará más limpia y
+
+231
+00:08:08,296 --> 00:08:10,844
+tendrás una experiencia de uso mucho
+
+232
+00:08:10,844 --> 00:08:12,700
+más fluida.
+
+233
+00:08:12,700 --> 00:08:14,350
+Dime en los comentarios:
+
+234
+00:08:14,350 --> 00:08:16,830
+¿cuál de estos trucos no conocías?
+
+235
+00:08:16,830 --> 00:08:18,143
+¿El atajo de pantalla congelada o
+
+236
+00:08:18,143 --> 00:08:19,590
+el portapapeles con historial?
+
+237
+00:08:19,590 --> 00:08:22,343
+Si te sirvió el video, déjame
+
+238
+00:08:22,343 --> 00:08:24,547
+un like y suscríbete, porque en
+
+239
+00:08:24,547 --> 00:08:26,337
+el próximo video te voy a
+
+240
+00:08:26,337 --> 00:08:29,505
+enseñar los cinco mejores programas gratuitos
+
+241
+00:08:29,505 --> 00:08:31,502
+y de código abierto que todo
+
+242
+00:08:31,502 --> 00:08:33,600
+usuario de Windows debe tener.
+
+243
+00:08:33,600 --> 00:08:35,840
+¡Nos vemos en el próximo video!
+

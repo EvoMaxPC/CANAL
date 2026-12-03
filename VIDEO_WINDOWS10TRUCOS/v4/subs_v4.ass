@@ -1,0 +1,1186 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,56,&H00FFFFFF,&H00EFA400,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,1,2,300,300,58,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:02.00,0:00:02.60,Sub,,0,0,0,,{\kf60}Windows
+Dialogue: 0,0:00:02.60,0:00:03.05,Sub,,0,0,0,,Windows {\kf45}viene
+Dialogue: 0,0:00:03.05,0:00:03.27,Sub,,0,0,0,,Windows viene {\kf22}de
+Dialogue: 0,0:00:03.27,0:00:03.87,Sub,,0,0,0,,Windows viene de {\kf60}fábrica
+Dialogue: 0,0:00:03.87,0:00:04.77,Sub,,0,0,0,,Windows viene de fábrica {\kf90}configurado
+Dialogue: 0,0:00:04.77,0:00:05.15,Sub,,0,0,0,,Windows viene de fábrica configurado {\kf37}para
+Dialogue: 0,0:00:05.15,0:00:05.48,Sub,,0,0,0,,{\kf33}dos
+Dialogue: 0,0:00:05.48,0:00:06.06,Sub,,0,0,0,,dos {\kf58}cosas:
+Dialogue: 0,0:00:06.06,0:00:06.78,Sub,,0,0,0,,{\kf72}mostrarte
+Dialogue: 0,0:00:06.78,0:00:07.21,Sub,,0,0,0,,mostrarte {\kf43}cosas
+Dialogue: 0,0:00:07.21,0:00:07.50,Sub,,0,0,0,,mostrarte cosas {\kf29}que
+Dialogue: 0,0:00:07.50,0:00:07.72,Sub,,0,0,0,,mostrarte cosas que {\kf22}no
+Dialogue: 0,0:00:07.72,0:00:08.30,Sub,,0,0,0,,mostrarte cosas que no {\kf58}pediste
+Dialogue: 0,0:00:08.30,0:00:08.44,Sub,,0,0,0,,mostrarte cosas que no pediste {\kf14}y
+Dialogue: 0,0:00:08.44,0:00:09.12,Sub,,0,0,0,,{\kf67}consumir
+Dialogue: 0,0:00:09.12,0:00:09.79,Sub,,0,0,0,,consumir {\kf67}recursos
+Dialogue: 0,0:00:09.79,0:00:10.09,Sub,,0,0,0,,consumir recursos {\kf30}que
+Dialogue: 0,0:00:10.09,0:00:10.31,Sub,,0,0,0,,consumir recursos que {\kf22}tu
+Dialogue: 0,0:00:10.31,0:00:10.54,Sub,,0,0,0,,consumir recursos que tu {\kf22}PC
+Dialogue: 0,0:00:10.54,0:00:11.21,Sub,,0,0,0,,consumir recursos que tu PC {\kf67}necesita
+Dialogue: 0,0:00:11.21,0:00:11.56,Sub,,0,0,0,,{\kf35}para
+Dialogue: 0,0:00:11.56,0:00:12.18,Sub,,0,0,0,,para {\kf63}trabajar
+Dialogue: 0,0:00:12.18,0:00:12.32,Sub,,0,0,0,,para trabajar {\kf14}o
+Dialogue: 0,0:00:12.32,0:00:12.81,Sub,,0,0,0,,para trabajar o {\kf49}jugar.
+Dialogue: 0,0:00:12.81,0:00:13.05,Sub,,0,0,0,,{\kf24}No
+Dialogue: 0,0:00:13.05,0:00:13.68,Sub,,0,0,0,,No {\kf63}importa
+Dialogue: 0,0:00:13.68,0:00:13.91,Sub,,0,0,0,,No importa {\kf24}si
+Dialogue: 0,0:00:13.91,0:00:14.47,Sub,,0,0,0,,No importa si {\kf55}tienes
+Dialogue: 0,0:00:14.47,0:00:14.78,Sub,,0,0,0,,No importa si tienes {\kf32}una
+Dialogue: 0,0:00:14.78,0:00:15.33,Sub,,0,0,0,,No importa si tienes una {\kf55}laptop
+Dialogue: 0,0:00:15.33,0:00:15.87,Sub,,0,0,0,,{\kf54}básica
+Dialogue: 0,0:00:15.87,0:00:16.03,Sub,,0,0,0,,básica {\kf15}o
+Dialogue: 0,0:00:16.03,0:00:16.34,Sub,,0,0,0,,básica o {\kf31}una
+Dialogue: 0,0:00:16.34,0:00:17.26,Sub,,0,0,0,,básica o una {\kf93}computadora
+Dialogue: 0,0:00:17.26,0:00:17.73,Sub,,0,0,0,,básica o una computadora {\kf46}gamer
+Dialogue: 0,0:00:17.73,0:00:18.42,Sub,,0,0,0,,básica o una computadora gamer {\kf69}potente:
+Dialogue: 0,0:00:18.42,0:00:18.71,Sub,,0,0,0,,{\kf29}hoy
+Dialogue: 0,0:00:18.71,0:00:18.92,Sub,,0,0,0,,hoy {\kf21}te
+Dialogue: 0,0:00:18.92,0:00:19.21,Sub,,0,0,0,,hoy te {\kf29}voy
+Dialogue: 0,0:00:19.21,0:00:19.35,Sub,,0,0,0,,hoy te voy {\kf14}a
+Dialogue: 0,0:00:19.35,0:00:19.92,Sub,,0,0,0,,hoy te voy a {\kf57}enseñar
+Dialogue: 0,0:00:19.92,0:00:20.28,Sub,,0,0,0,,hoy te voy a enseñar {\kf36}diez
+Dialogue: 0,0:00:20.28,0:00:20.80,Sub,,0,0,0,,{\kf52}trucos
+Dialogue: 0,0:00:20.80,0:00:20.95,Sub,,0,0,0,,trucos {\kf15}y
+Dialogue: 0,0:00:20.95,0:00:21.55,Sub,,0,0,0,,trucos y {\kf60}ajustes
+Dialogue: 0,0:00:21.55,0:00:22.37,Sub,,0,0,0,,trucos y ajustes {\kf82}esenciales
+Dialogue: 0,0:00:22.37,0:00:22.67,Sub,,0,0,0,,trucos y ajustes esenciales {\kf30}que
+Dialogue: 0,0:00:22.67,0:00:23.12,Sub,,0,0,0,,trucos y ajustes esenciales que {\kf45}debes
+Dialogue: 0,0:00:23.12,0:00:23.72,Sub,,0,0,0,,{\kf60}activar
+Dialogue: 0,0:00:23.72,0:00:23.87,Sub,,0,0,0,,activar {\kf15}o
+Dialogue: 0,0:00:23.87,0:00:24.69,Sub,,0,0,0,,activar o {\kf82}desactivar
+Dialogue: 0,0:00:24.69,0:00:25.14,Sub,,0,0,0,,activar o desactivar {\kf45}ahora
+Dialogue: 0,0:00:25.14,0:00:25.59,Sub,,0,0,0,,activar o desactivar ahora {\kf45}mismo
+Dialogue: 0,0:00:25.59,0:00:25.97,Sub,,0,0,0,,activar o desactivar ahora mismo {\kf37}para
+Dialogue: 0,0:00:25.97,0:00:26.27,Sub,,0,0,0,,{\kf30}que
+Dialogue: 0,0:00:26.27,0:00:26.49,Sub,,0,0,0,,que {\kf22}tu
+Dialogue: 0,0:00:26.49,0:00:26.72,Sub,,0,0,0,,que tu {\kf22}PC
+Dialogue: 0,0:00:26.72,0:00:27.24,Sub,,0,0,0,,que tu PC {\kf52}vuele,
+Dialogue: 0,0:00:27.24,0:00:27.84,Sub,,0,0,0,,que tu PC vuele, {\kf60}consuma
+Dialogue: 0,0:00:27.84,0:00:28.29,Sub,,0,0,0,,que tu PC vuele, consuma {\kf45}menos
+Dialogue: 0,0:00:28.29,0:00:28.96,Sub,,0,0,0,,{\kf67}batería,
+Dialogue: 0,0:00:28.96,0:00:29.19,Sub,,0,0,0,,batería, {\kf22}no
+Dialogue: 0,0:00:29.19,0:00:29.41,Sub,,0,0,0,,batería, no {\kf22}te
+Dialogue: 0,0:00:29.41,0:00:29.86,Sub,,0,0,0,,batería, no te {\kf45}espíe
+Dialogue: 0,0:00:29.86,0:00:30.01,Sub,,0,0,0,,batería, no te espíe {\kf15}y
+Dialogue: 0,0:00:30.01,0:00:30.61,Sub,,0,0,0,,batería, no te espíe y {\kf60}trabaje
+Dialogue: 0,0:00:30.61,0:00:30.85,Sub,,0,0,0,,{\kf23}a
+Dialogue: 0,0:00:30.85,0:00:31.19,Sub,,0,0,0,,a {\kf35}tu
+Dialogue: 0,0:00:31.19,0:00:32.01,Sub,,0,0,0,,a tu {\kf82}favor.
+Dialogue: 0,0:00:32.01,0:00:32.19,Sub,,0,0,0,,{\kf18}El
+Dialogue: 0,0:00:32.19,0:00:32.54,Sub,,0,0,0,,El {\kf36}truco
+Dialogue: 0,0:00:32.54,0:00:32.96,Sub,,0,0,0,,El truco {\kf42}número
+Dialogue: 0,0:00:32.96,0:00:33.26,Sub,,0,0,0,,El truco número {\kf30}ocho
+Dialogue: 0,0:00:33.26,0:00:33.43,Sub,,0,0,0,,El truco número ocho {\kf18}te
+Dialogue: 0,0:00:33.43,0:00:33.91,Sub,,0,0,0,,El truco número ocho te {\kf47}salvará
+Dialogue: 0,0:00:33.91,0:00:34.13,Sub,,0,0,0,,{\kf22}la
+Dialogue: 0,0:00:34.13,0:00:34.51,Sub,,0,0,0,,la {\kf37}vida
+Dialogue: 0,0:00:34.51,0:00:34.73,Sub,,0,0,0,,la vida {\kf22}si
+Dialogue: 0,0:00:34.73,0:00:34.96,Sub,,0,0,0,,la vida si {\kf22}la
+Dialogue: 0,0:00:34.96,0:00:35.63,Sub,,0,0,0,,la vida si la {\kf67}pantalla
+Dialogue: 0,0:00:35.63,0:00:35.86,Sub,,0,0,0,,la vida si la pantalla {\kf22}se
+Dialogue: 0,0:00:35.86,0:00:36.08,Sub,,0,0,0,,{\kf22}te
+Dialogue: 0,0:00:36.08,0:00:36.75,Sub,,0,0,0,,te {\kf67}congela,
+Dialogue: 0,0:00:36.75,0:00:36.90,Sub,,0,0,0,,te congela, {\kf15}y
+Dialogue: 0,0:00:36.90,0:00:37.13,Sub,,0,0,0,,te congela, y {\kf22}el
+Dialogue: 0,0:00:37.13,0:00:37.65,Sub,,0,0,0,,te congela, y el {\kf52}número
+Dialogue: 0,0:00:37.65,0:00:38.18,Sub,,0,0,0,,te congela, y el número {\kf52}cuatro
+Dialogue: 0,0:00:38.18,0:00:38.40,Sub,,0,0,0,,{\kf22}es
+Dialogue: 0,0:00:38.40,0:00:38.63,Sub,,0,0,0,,es {\kf22}la
+Dialogue: 0,0:00:38.63,0:00:39.08,Sub,,0,0,0,,es la {\kf45}mejor
+Dialogue: 0,0:00:39.08,0:00:39.67,Sub,,0,0,0,,es la mejor {\kf60}función
+Dialogue: 0,0:00:39.67,0:00:39.90,Sub,,0,0,0,,es la mejor función {\kf22}de
+Dialogue: 0,0:00:39.90,0:00:40.95,Sub,,0,0,0,,es la mejor función de {\kf105}productividad
+Dialogue: 0,0:00:40.95,0:00:41.25,Sub,,0,0,0,,{\kf30}que
+Dialogue: 0,0:00:41.25,0:00:41.62,Sub,,0,0,0,,que {\kf38}casi
+Dialogue: 0,0:00:41.62,0:00:42.07,Sub,,0,0,0,,que casi {\kf45}nadie
+Dialogue: 0,0:00:42.07,0:00:42.45,Sub,,0,0,0,,que casi nadie {\kf38}usa.
+Dialogue: 0,0:00:42.45,0:00:42.97,Sub,,0,0,0,,{\kf52}¡Vamos
+Dialogue: 0,0:00:42.97,0:00:43.42,Sub,,0,0,0,,¡Vamos {\kf45}allá!
+Dialogue: 0,0:00:43.42,0:00:43.93,Sub,,0,0,0,,{\kf51}Truco
+Dialogue: 0,0:00:43.93,0:00:44.35,Sub,,0,0,0,,Truco {\kf42}uno:
+Dialogue: 0,0:00:44.35,0:00:45.05,Sub,,0,0,0,,{\kf70}desactivar
+Dialogue: 0,0:00:45.05,0:00:45.30,Sub,,0,0,0,,desactivar {\kf25}las
+Dialogue: 0,0:00:45.30,0:00:46.06,Sub,,0,0,0,,desactivar las {\kf76}animaciones
+Dialogue: 0,0:00:46.06,0:00:46.63,Sub,,0,0,0,,desactivar las animaciones {\kf57}pesadas.
+Dialogue: 0,0:00:46.63,0:00:47.22,Sub,,0,0,0,,{\kf59}Windows
+Dialogue: 0,0:00:47.22,0:00:47.67,Sub,,0,0,0,,Windows {\kf45}gasta
+Dialogue: 0,0:00:47.67,0:00:48.48,Sub,,0,0,0,,Windows gasta {\kf82}procesador
+Dialogue: 0,0:00:48.48,0:00:48.86,Sub,,0,0,0,,Windows gasta procesador {\kf37}cada
+Dialogue: 0,0:00:48.86,0:00:49.15,Sub,,0,0,0,,Windows gasta procesador cada {\kf30}vez
+Dialogue: 0,0:00:49.15,0:00:49.45,Sub,,0,0,0,,Windows gasta procesador cada vez {\kf30}que
+Dialogue: 0,0:00:49.45,0:00:49.88,Sub,,0,0,0,,{\kf43}abres
+Dialogue: 0,0:00:49.88,0:00:50.16,Sub,,0,0,0,,abres {\kf28}una
+Dialogue: 0,0:00:50.16,0:00:50.73,Sub,,0,0,0,,abres una {\kf57}ventana
+Dialogue: 0,0:00:50.73,0:00:51.08,Sub,,0,0,0,,abres una ventana {\kf35}solo
+Dialogue: 0,0:00:51.08,0:00:51.44,Sub,,0,0,0,,abres una ventana solo {\kf35}para
+Dialogue: 0,0:00:51.44,0:00:51.86,Sub,,0,0,0,,abres una ventana solo para {\kf43}hacer
+Dialogue: 0,0:00:51.86,0:00:52.77,Sub,,0,0,0,,{\kf91}transiciones
+Dialogue: 0,0:00:52.77,0:00:53.40,Sub,,0,0,0,,transiciones {\kf63}bonitas.
+Dialogue: 0,0:00:53.40,0:00:54.04,Sub,,0,0,0,,{\kf64}Presiona
+Dialogue: 0,0:00:54.04,0:00:54.62,Sub,,0,0,0,,Presiona {\kf57}Windows
+Dialogue: 0,0:00:54.62,0:00:54.90,Sub,,0,0,0,,Presiona Windows {\kf29}más
+Dialogue: 0,0:00:54.90,0:00:55.12,Sub,,0,0,0,,Presiona Windows más {\kf21}R,
+Dialogue: 0,0:00:55.12,0:00:55.69,Sub,,0,0,0,,Presiona Windows más R, {\kf57}escribe
+Dialogue: 0,0:00:55.69,0:00:56.12,Sub,,0,0,0,,Presiona Windows más R, escribe {\kf43}sysdm
+Dialogue: 0,0:00:56.12,0:00:56.68,Sub,,0,0,0,,{\kf56}punto
+Dialogue: 0,0:00:56.68,0:00:57.05,Sub,,0,0,0,,punto {\kf37}cpl
+Dialogue: 0,0:00:57.05,0:00:57.24,Sub,,0,0,0,,punto cpl {\kf19}y
+Dialogue: 0,0:00:57.24,0:00:58.08,Sub,,0,0,0,,punto cpl y {\kf84}presiona
+Dialogue: 0,0:00:58.08,0:00:58.73,Sub,,0,0,0,,punto cpl y presiona {\kf65}Enter.
+Dialogue: 0,0:00:58.73,0:00:58.90,Sub,,0,0,0,,{\kf17}Ve
+Dialogue: 0,0:00:58.90,0:00:59.01,Sub,,0,0,0,,Ve {\kf11}a
+Dialogue: 0,0:00:59.01,0:00:59.50,Sub,,0,0,0,,Ve a {\kf50}Opciones
+Dialogue: 0,0:00:59.50,0:01:00.11,Sub,,0,0,0,,Ve a Opciones {\kf61}avanzadas,
+Dialogue: 0,0:01:00.11,0:01:00.28,Sub,,0,0,0,,Ve a Opciones avanzadas, {\kf17}en
+Dialogue: 0,0:01:00.28,0:01:00.94,Sub,,0,0,0,,Ve a Opciones avanzadas, en {\kf66}Rendimiento
+Dialogue: 0,0:01:00.94,0:01:01.37,Sub,,0,0,0,,{\kf43}pulsa
+Dialogue: 0,0:01:01.37,0:01:02.36,Sub,,0,0,0,,pulsa {\kf99}Configuración
+Dialogue: 0,0:01:02.36,0:01:02.50,Sub,,0,0,0,,pulsa Configuración {\kf14}y
+Dialogue: 0,0:01:02.50,0:01:02.93,Sub,,0,0,0,,pulsa Configuración y {\kf43}marca
+Dialogue: 0,0:01:02.93,0:01:03.49,Sub,,0,0,0,,pulsa Configuración y marca {\kf57}Ajustar
+Dialogue: 0,0:01:03.49,0:01:03.85,Sub,,0,0,0,,pulsa Configuración y marca Ajustar {\kf35}para
+Dialogue: 0,0:01:03.85,0:01:04.65,Sub,,0,0,0,,{\kf80}obtener
+Dialogue: 0,0:01:04.65,0:01:04.95,Sub,,0,0,0,,obtener {\kf30}el
+Dialogue: 0,0:01:04.95,0:01:05.56,Sub,,0,0,0,,obtener el {\kf60}mejor
+Dialogue: 0,0:01:05.56,0:01:06.86,Sub,,0,0,0,,obtener el mejor {\kf130}rendimiento.
+Dialogue: 0,0:01:06.86,0:01:07.22,Sub,,0,0,0,,{\kf36}Ahora
+Dialogue: 0,0:01:07.22,0:01:07.63,Sub,,0,0,0,,Ahora {\kf42}activa
+Dialogue: 0,0:01:07.63,0:01:08.34,Sub,,0,0,0,,Ahora activa {\kf71}manualmente
+Dialogue: 0,0:01:08.34,0:01:08.64,Sub,,0,0,0,,Ahora activa manualmente {\kf30}solo
+Dialogue: 0,0:01:08.64,0:01:08.88,Sub,,0,0,0,,Ahora activa manualmente solo {\kf24}dos
+Dialogue: 0,0:01:08.88,0:01:09.47,Sub,,0,0,0,,Ahora activa manualmente solo dos {\kf59}casillas:
+Dialogue: 0,0:01:09.47,0:01:09.96,Sub,,0,0,0,,{\kf49}Mostrar
+Dialogue: 0,0:01:09.96,0:01:10.38,Sub,,0,0,0,,Mostrar {\kf43}vistas
+Dialogue: 0,0:01:10.38,0:01:10.57,Sub,,0,0,0,,Mostrar vistas {\kf18}en
+Dialogue: 0,0:01:10.57,0:01:11.18,Sub,,0,0,0,,Mostrar vistas en {\kf61}miniatura
+Dialogue: 0,0:01:11.18,0:01:11.36,Sub,,0,0,0,,Mostrar vistas en miniatura {\kf18}en
+Dialogue: 0,0:01:11.36,0:01:11.72,Sub,,0,0,0,,Mostrar vistas en miniatura en {\kf37}lugar
+Dialogue: 0,0:01:11.72,0:01:11.94,Sub,,0,0,0,,{\kf21}de
+Dialogue: 0,0:01:11.94,0:01:12.50,Sub,,0,0,0,,de {\kf57}iconos,
+Dialogue: 0,0:01:12.50,0:01:12.65,Sub,,0,0,0,,de iconos, {\kf14}y
+Dialogue: 0,0:01:12.65,0:01:13.28,Sub,,0,0,0,,de iconos, y {\kf64}Suavizar
+Dialogue: 0,0:01:13.28,0:01:13.78,Sub,,0,0,0,,de iconos, y Suavizar {\kf50}bordes
+Dialogue: 0,0:01:13.78,0:01:14.14,Sub,,0,0,0,,de iconos, y Suavizar bordes {\kf35}para
+Dialogue: 0,0:01:14.14,0:01:14.51,Sub,,0,0,0,,{\kf38}las
+Dialogue: 0,0:01:14.51,0:01:15.27,Sub,,0,0,0,,las {\kf75}fuentes
+Dialogue: 0,0:01:15.27,0:01:15.55,Sub,,0,0,0,,las fuentes {\kf28}de
+Dialogue: 0,0:01:15.55,0:01:16.49,Sub,,0,0,0,,las fuentes de {\kf94}pantalla.
+Dialogue: 0,0:01:16.49,0:01:17.73,Sub,,0,0,0,,{\kf124}Listo:
+Dialogue: 0,0:01:17.73,0:01:17.86,Sub,,0,0,0,,{\kf13}las
+Dialogue: 0,0:01:17.86,0:01:18.16,Sub,,0,0,0,,las {\kf30}ventanas
+Dialogue: 0,0:01:18.16,0:01:18.26,Sub,,0,0,0,,las ventanas {\kf10}se
+Dialogue: 0,0:01:18.26,0:01:18.46,Sub,,0,0,0,,las ventanas se {\kf20}abren
+Dialogue: 0,0:01:18.46,0:01:18.56,Sub,,0,0,0,,las ventanas se abren {\kf10}al
+Dialogue: 0,0:01:18.56,0:01:18.89,Sub,,0,0,0,,las ventanas se abren al {\kf33}instante,
+Dialogue: 0,0:01:18.89,0:01:19.17,Sub,,0,0,0,,{\kf28}sin
+Dialogue: 0,0:01:19.17,0:01:19.81,Sub,,0,0,0,,sin {\kf64}tirones.
+Dialogue: 0,0:01:19.81,0:01:20.20,Sub,,0,0,0,,{\kf39}Truco
+Dialogue: 0,0:01:20.20,0:01:20.53,Sub,,0,0,0,,Truco {\kf33}dos:
+Dialogue: 0,0:01:20.53,0:01:20.97,Sub,,0,0,0,,{\kf45}apagar
+Dialogue: 0,0:01:20.97,0:01:21.23,Sub,,0,0,0,,apagar {\kf25}los
+Dialogue: 0,0:01:21.23,0:01:21.87,Sub,,0,0,0,,apagar los {\kf64}programas
+Dialogue: 0,0:01:21.87,0:01:22.44,Sub,,0,0,0,,apagar los programas {\kf57}fantasma
+Dialogue: 0,0:01:22.44,0:01:22.63,Sub,,0,0,0,,apagar los programas fantasma {\kf19}de
+Dialogue: 0,0:01:22.63,0:01:23.14,Sub,,0,0,0,,apagar los programas fantasma de {\kf51}inicio.
+Dialogue: 0,0:01:23.14,0:01:23.47,Sub,,0,0,0,,{\kf33}Cada
+Dialogue: 0,0:01:23.47,0:01:24.07,Sub,,0,0,0,,Cada {\kf60}programa
+Dialogue: 0,0:01:24.07,0:01:24.34,Sub,,0,0,0,,Cada programa {\kf27}que
+Dialogue: 0,0:01:24.34,0:01:24.93,Sub,,0,0,0,,Cada programa que {\kf60}instalas
+Dialogue: 0,0:01:24.93,0:01:25.40,Sub,,0,0,0,,Cada programa que instalas {\kf46}quiere
+Dialogue: 0,0:01:25.40,0:01:26.13,Sub,,0,0,0,,Cada programa que instalas quiere {\kf73}encenderse
+Dialogue: 0,0:01:26.13,0:01:26.52,Sub,,0,0,0,,{\kf39}junto
+Dialogue: 0,0:01:26.52,0:01:26.78,Sub,,0,0,0,,junto {\kf26}con
+Dialogue: 0,0:01:26.78,0:01:26.98,Sub,,0,0,0,,junto con {\kf20}tu
+Dialogue: 0,0:01:26.98,0:01:27.17,Sub,,0,0,0,,junto con tu {\kf20}PC
+Dialogue: 0,0:01:27.17,0:01:27.30,Sub,,0,0,0,,junto con tu PC {\kf13}y
+Dialogue: 0,0:01:27.30,0:01:27.63,Sub,,0,0,0,,junto con tu PC y {\kf33}hace
+Dialogue: 0,0:01:27.63,0:01:27.82,Sub,,0,0,0,,{\kf19}que
+Dialogue: 0,0:01:27.82,0:01:28.25,Sub,,0,0,0,,que {\kf43}arranque
+Dialogue: 0,0:01:28.25,0:01:28.40,Sub,,0,0,0,,que arranque {\kf14}el
+Dialogue: 0,0:01:28.40,0:01:28.69,Sub,,0,0,0,,que arranque el {\kf29}doble
+Dialogue: 0,0:01:28.69,0:01:28.83,Sub,,0,0,0,,que arranque el doble {\kf14}de
+Dialogue: 0,0:01:28.83,0:01:29.17,Sub,,0,0,0,,que arranque el doble de {\kf34}lento.
+Dialogue: 0,0:01:29.17,0:01:29.88,Sub,,0,0,0,,{\kf71}Presiona
+Dialogue: 0,0:01:29.88,0:01:30.52,Sub,,0,0,0,,Presiona {\kf64}Control
+Dialogue: 0,0:01:30.52,0:01:30.84,Sub,,0,0,0,,Presiona Control {\kf32}más
+Dialogue: 0,0:01:30.84,0:01:31.31,Sub,,0,0,0,,Presiona Control más {\kf48}Shift
+Dialogue: 0,0:01:31.31,0:01:31.63,Sub,,0,0,0,,Presiona Control más Shift {\kf32}más
+Dialogue: 0,0:01:31.63,0:01:32.19,Sub,,0,0,0,,Presiona Control más Shift más {\kf56}Escape
+Dialogue: 0,0:01:32.19,0:01:32.51,Sub,,0,0,0,,{\kf33}para
+Dialogue: 0,0:01:32.51,0:01:32.90,Sub,,0,0,0,,para {\kf39}abrir
+Dialogue: 0,0:01:32.90,0:01:33.10,Sub,,0,0,0,,para abrir {\kf20}el
+Dialogue: 0,0:01:33.10,0:01:34.01,Sub,,0,0,0,,para abrir el {\kf91}Administrador
+Dialogue: 0,0:01:34.01,0:01:34.21,Sub,,0,0,0,,para abrir el Administrador {\kf20}de
+Dialogue: 0,0:01:34.21,0:01:34.73,Sub,,0,0,0,,para abrir el Administrador de {\kf52}tareas,
+Dialogue: 0,0:01:34.73,0:01:35.12,Sub,,0,0,0,,{\kf39}pulsa
+Dialogue: 0,0:01:35.12,0:01:35.38,Sub,,0,0,0,,pulsa {\kf26}Más
+Dialogue: 0,0:01:35.38,0:01:35.96,Sub,,0,0,0,,pulsa Más {\kf59}detalles
+Dialogue: 0,0:01:35.96,0:01:36.09,Sub,,0,0,0,,pulsa Más detalles {\kf13}y
+Dialogue: 0,0:01:36.09,0:01:36.29,Sub,,0,0,0,,pulsa Más detalles y {\kf20}ve
+Dialogue: 0,0:01:36.29,0:01:36.42,Sub,,0,0,0,,pulsa Más detalles y ve {\kf13}a
+Dialogue: 0,0:01:36.42,0:01:37.03,Sub,,0,0,0,,{\kf61}Aplicaciones
+Dialogue: 0,0:01:37.03,0:01:37.17,Sub,,0,0,0,,Aplicaciones {\kf14}de
+Dialogue: 0,0:01:37.17,0:01:37.64,Sub,,0,0,0,,Aplicaciones de {\kf47}arranque.
+Dialogue: 0,0:01:37.64,0:01:38.19,Sub,,0,0,0,,{\kf55}Revisa
+Dialogue: 0,0:01:38.19,0:01:38.42,Sub,,0,0,0,,Revisa {\kf23}la
+Dialogue: 0,0:01:38.42,0:01:39.05,Sub,,0,0,0,,Revisa la {\kf63}columna
+Dialogue: 0,0:01:39.05,0:01:39.68,Sub,,0,0,0,,Revisa la columna {\kf63}Impacto
+Dialogue: 0,0:01:39.68,0:01:39.91,Sub,,0,0,0,,Revisa la columna Impacto {\kf23}de
+Dialogue: 0,0:01:39.91,0:01:40.46,Sub,,0,0,0,,Revisa la columna Impacto de {\kf55}inicio
+Dialogue: 0,0:01:40.46,0:01:40.59,Sub,,0,0,0,,{\kf13}y
+Dialogue: 0,0:01:40.59,0:01:41.24,Sub,,0,0,0,,y {\kf65}desactiva
+Dialogue: 0,0:01:41.24,0:01:41.57,Sub,,0,0,0,,y desactiva {\kf33}todo
+Dialogue: 0,0:01:41.57,0:01:41.76,Sub,,0,0,0,,y desactiva todo {\kf20}lo
+Dialogue: 0,0:01:41.76,0:01:42.02,Sub,,0,0,0,,y desactiva todo lo {\kf26}que
+Dialogue: 0,0:01:42.02,0:01:42.22,Sub,,0,0,0,,y desactiva todo lo que {\kf20}no
+Dialogue: 0,0:01:42.22,0:01:42.48,Sub,,0,0,0,,{\kf27}sea
+Dialogue: 0,0:01:42.48,0:01:43.48,Sub,,0,0,0,,sea {\kf100}indispensable:
+Dialogue: 0,0:01:43.48,0:01:44.06,Sub,,0,0,0,,{\kf58}Spotify,
+Dialogue: 0,0:01:44.06,0:01:44.90,Sub,,0,0,0,,Spotify, {\kf84}navegadores,
+Dialogue: 0,0:01:44.90,0:01:45.35,Sub,,0,0,0,,Spotify, navegadores, {\kf45}Steam,
+Dialogue: 0,0:01:45.35,0:01:45.87,Sub,,0,0,0,,Spotify, navegadores, Steam, {\kf52}Discord
+Dialogue: 0,0:01:45.87,0:01:46.00,Sub,,0,0,0,,Spotify, navegadores, Steam, Discord {\kf13}y
+Dialogue: 0,0:01:46.00,0:01:46.71,Sub,,0,0,0,,Spotify, navegadores, Steam, Discord y {\kf71}lanzadores
+Dialogue: 0,0:01:46.71,0:01:47.03,Sub,,0,0,0,,{\kf32}de
+Dialogue: 0,0:01:47.03,0:01:47.89,Sub,,0,0,0,,de {\kf86}juegos.
+Dialogue: 0,0:01:47.89,0:01:47.94,Sub,,0,0,0,,{\kf5}Ojo:
+Dialogue: 0,0:01:47.94,0:01:48.12,Sub,,0,0,0,,{\kf18}no
+Dialogue: 0,0:01:48.12,0:01:48.80,Sub,,0,0,0,,no {\kf67}desactives
+Dialogue: 0,0:01:48.80,0:01:49.66,Sub,,0,0,0,,no desactives {\kf86}controladores
+Dialogue: 0,0:01:49.66,0:01:49.84,Sub,,0,0,0,,no desactives controladores {\kf18}de
+Dialogue: 0,0:01:49.84,0:01:50.27,Sub,,0,0,0,,no desactives controladores de {\kf43}audio,
+Dialogue: 0,0:01:50.27,0:01:50.88,Sub,,0,0,0,,no desactives controladores de audio, {\kf61}antivirus
+Dialogue: 0,0:01:50.88,0:01:51.08,Sub,,0,0,0,,{\kf20}ni
+Dialogue: 0,0:01:51.08,0:01:51.40,Sub,,0,0,0,,ni {\kf33}nada
+Dialogue: 0,0:01:51.40,0:01:51.60,Sub,,0,0,0,,ni nada {\kf20}de
+Dialogue: 0,0:01:51.60,0:01:52.05,Sub,,0,0,0,,ni nada de {\kf46}Intel,
+Dialogue: 0,0:01:52.05,0:01:52.31,Sub,,0,0,0,,ni nada de Intel, {\kf26}AMD
+Dialogue: 0,0:01:52.31,0:01:52.44,Sub,,0,0,0,,ni nada de Intel, AMD {\kf13}o
+Dialogue: 0,0:01:52.44,0:01:52.56,Sub,,0,0,0,,{\kf12}Nvidia.
+Dialogue: 0,0:01:52.56,0:01:52.96,Sub,,0,0,0,,{\kf40}Todo
+Dialogue: 0,0:01:52.96,0:01:53.20,Sub,,0,0,0,,Todo {\kf24}lo
+Dialogue: 0,0:01:53.20,0:01:53.75,Sub,,0,0,0,,Todo lo {\kf56}demás,
+Dialogue: 0,0:01:53.75,0:01:54.79,Sub,,0,0,0,,Todo lo demás, {\kf104}desactivado.
+Dialogue: 0,0:01:54.79,0:01:55.39,Sub,,0,0,0,,{\kf60}Truco
+Dialogue: 0,0:01:55.39,0:01:55.98,Sub,,0,0,0,,Truco {\kf60}tres:
+Dialogue: 0,0:01:55.98,0:01:56.43,Sub,,0,0,0,,{\kf45}matar
+Dialogue: 0,0:01:56.43,0:01:56.65,Sub,,0,0,0,,matar {\kf22}la
+Dialogue: 0,0:01:56.65,0:01:57.48,Sub,,0,0,0,,matar la {\kf82}publicidad
+Dialogue: 0,0:01:57.48,0:01:57.63,Sub,,0,0,0,,matar la publicidad {\kf15}y
+Dialogue: 0,0:01:57.63,0:01:57.93,Sub,,0,0,0,,matar la publicidad y {\kf30}las
+Dialogue: 0,0:01:57.93,0:01:58.83,Sub,,0,0,0,,matar la publicidad y las {\kf90}sugerencias
+Dialogue: 0,0:01:58.83,0:01:59.31,Sub,,0,0,0,,{\kf48}del
+Dialogue: 0,0:01:59.31,0:02:00.38,Sub,,0,0,0,,del {\kf107}sistema.
+Dialogue: 0,0:02:00.38,0:02:00.92,Sub,,0,0,0,,{\kf54}¿Sabías
+Dialogue: 0,0:02:00.92,0:02:01.20,Sub,,0,0,0,,¿Sabías {\kf27}que
+Dialogue: 0,0:02:01.20,0:02:01.74,Sub,,0,0,0,,¿Sabías que {\kf54}Windows
+Dialogue: 0,0:02:01.74,0:02:02.15,Sub,,0,0,0,,¿Sabías que Windows {\kf41}viene
+Dialogue: 0,0:02:02.15,0:02:02.42,Sub,,0,0,0,,¿Sabías que Windows viene {\kf27}con
+Dialogue: 0,0:02:02.42,0:02:03.03,Sub,,0,0,0,,¿Sabías que Windows viene con {\kf61}anuncios
+Dialogue: 0,0:02:03.03,0:02:03.53,Sub,,0,0,0,,{\kf50}integrados?
+Dialogue: 0,0:02:03.53,0:02:03.82,Sub,,0,0,0,,{\kf29}Te
+Dialogue: 0,0:02:03.82,0:02:04.61,Sub,,0,0,0,,Te {\kf79}sugiere
+Dialogue: 0,0:02:04.61,0:02:05.10,Sub,,0,0,0,,Te sugiere {\kf49}apps
+Dialogue: 0,0:02:05.10,0:02:05.40,Sub,,0,0,0,,Te sugiere apps {\kf29}en
+Dialogue: 0,0:02:05.40,0:02:05.69,Sub,,0,0,0,,Te sugiere apps en {\kf29}el
+Dialogue: 0,0:02:05.69,0:02:06.18,Sub,,0,0,0,,Te sugiere apps en el {\kf49}menú
+Dialogue: 0,0:02:06.18,0:02:06.83,Sub,,0,0,0,,{\kf65}inicio,
+Dialogue: 0,0:02:06.83,0:02:07.07,Sub,,0,0,0,,inicio, {\kf24}en
+Dialogue: 0,0:02:07.07,0:02:07.31,Sub,,0,0,0,,inicio, en {\kf24}la
+Dialogue: 0,0:02:07.31,0:02:08.04,Sub,,0,0,0,,inicio, en la {\kf73}pantalla
+Dialogue: 0,0:02:08.04,0:02:08.28,Sub,,0,0,0,,inicio, en la pantalla {\kf24}de
+Dialogue: 0,0:02:08.28,0:02:08.93,Sub,,0,0,0,,inicio, en la pantalla de {\kf65}bloqueo
+Dialogue: 0,0:02:08.93,0:02:09.15,Sub,,0,0,0,,{\kf23}y
+Dialogue: 0,0:02:09.15,0:02:09.83,Sub,,0,0,0,,y {\kf68}hasta
+Dialogue: 0,0:02:09.83,0:02:10.17,Sub,,0,0,0,,y hasta {\kf34}en
+Dialogue: 0,0:02:10.17,0:02:10.62,Sub,,0,0,0,,y hasta en {\kf45}las
+Dialogue: 0,0:02:10.62,0:02:12.42,Sub,,0,0,0,,y hasta en las {\kf180}notificaciones.
+Dialogue: 0,0:02:12.42,0:02:12.70,Sub,,0,0,0,,{\kf28}Vamos
+Dialogue: 0,0:02:12.70,0:02:12.80,Sub,,0,0,0,,Vamos {\kf9}a
+Dialogue: 0,0:02:12.80,0:02:13.23,Sub,,0,0,0,,Vamos a {\kf43}callarlo
+Dialogue: 0,0:02:13.23,0:02:13.42,Sub,,0,0,0,,Vamos a callarlo {\kf19}por
+Dialogue: 0,0:02:13.42,0:02:13.89,Sub,,0,0,0,,Vamos a callarlo por {\kf47}completo.
+Dialogue: 0,0:02:13.89,0:02:14.14,Sub,,0,0,0,,{\kf25}Ve
+Dialogue: 0,0:02:14.14,0:02:14.30,Sub,,0,0,0,,Ve {\kf16}a
+Dialogue: 0,0:02:14.30,0:02:15.45,Sub,,0,0,0,,Ve a {\kf115}Configuración
+Dialogue: 0,0:02:15.45,0:02:15.78,Sub,,0,0,0,,Ve a Configuración {\kf33}con
+Dialogue: 0,0:02:15.78,0:02:16.44,Sub,,0,0,0,,Ve a Configuración con {\kf66}Windows
+Dialogue: 0,0:02:16.44,0:02:16.77,Sub,,0,0,0,,Ve a Configuración con Windows {\kf33}más
+Dialogue: 0,0:02:16.77,0:02:17.01,Sub,,0,0,0,,{\kf24}I,
+Dialogue: 0,0:02:17.01,0:02:17.49,Sub,,0,0,0,,I, {\kf48}entra
+Dialogue: 0,0:02:17.49,0:02:17.74,Sub,,0,0,0,,I, entra {\kf24}en
+Dialogue: 0,0:02:17.74,0:02:18.38,Sub,,0,0,0,,I, entra en {\kf65}Sistema
+Dialogue: 0,0:02:18.38,0:02:18.54,Sub,,0,0,0,,I, entra en Sistema {\kf16}y
+Dialogue: 0,0:02:18.54,0:02:19.03,Sub,,0,0,0,,I, entra en Sistema y {\kf48}luego
+Dialogue: 0,0:02:19.03,0:02:19.32,Sub,,0,0,0,,{\kf29}en
+Dialogue: 0,0:02:19.32,0:02:20.88,Sub,,0,0,0,,en {\kf156}Notificaciones.
+Dialogue: 0,0:02:20.88,0:02:21.25,Sub,,0,0,0,,{\kf37}Baja
+Dialogue: 0,0:02:21.25,0:02:21.69,Sub,,0,0,0,,Baja {\kf44}hasta
+Dialogue: 0,0:02:21.69,0:02:21.91,Sub,,0,0,0,,Baja hasta {\kf22}el
+Dialogue: 0,0:02:21.91,0:02:22.43,Sub,,0,0,0,,Baja hasta el {\kf52}final,
+Dialogue: 0,0:02:22.43,0:02:23.17,Sub,,0,0,0,,Baja hasta el final, {\kf74}despliega
+Dialogue: 0,0:02:23.17,0:02:24.20,Sub,,0,0,0,,Baja hasta el final, despliega {\kf103}Configuración
+Dialogue: 0,0:02:24.20,0:02:25.05,Sub,,0,0,0,,{\kf85}adicional
+Dialogue: 0,0:02:25.05,0:02:25.22,Sub,,0,0,0,,adicional {\kf17}y
+Dialogue: 0,0:02:25.22,0:02:25.99,Sub,,0,0,0,,adicional y {\kf76}desmarca
+Dialogue: 0,0:02:25.99,0:02:26.41,Sub,,0,0,0,,adicional y desmarca {\kf42}tres
+Dialogue: 0,0:02:26.41,0:02:27.26,Sub,,0,0,0,,adicional y desmarca tres {\kf85}casillas:
+Dialogue: 0,0:02:27.26,0:02:27.88,Sub,,0,0,0,,{\kf62}Mostrar
+Dialogue: 0,0:02:27.88,0:02:28.11,Sub,,0,0,0,,Mostrar {\kf23}la
+Dialogue: 0,0:02:28.11,0:02:29.03,Sub,,0,0,0,,Mostrar la {\kf92}experiencia
+Dialogue: 0,0:02:29.03,0:02:29.26,Sub,,0,0,0,,Mostrar la experiencia {\kf23}de
+Dialogue: 0,0:02:29.26,0:02:30.11,Sub,,0,0,0,,Mostrar la experiencia de {\kf85}bienvenida
+Dialogue: 0,0:02:30.11,0:02:30.34,Sub,,0,0,0,,Mostrar la experiencia de bienvenida {\kf23}de
+Dialogue: 0,0:02:30.34,0:02:31.07,Sub,,0,0,0,,{\kf73}Windows,
+Dialogue: 0,0:02:31.07,0:02:31.71,Sub,,0,0,0,,Windows, {\kf65}Sugerir
+Dialogue: 0,0:02:31.71,0:02:32.28,Sub,,0,0,0,,Windows, Sugerir {\kf57}formas
+Dialogue: 0,0:02:32.28,0:02:32.52,Sub,,0,0,0,,Windows, Sugerir formas {\kf24}de
+Dialogue: 0,0:02:32.52,0:02:33.41,Sub,,0,0,0,,Windows, Sugerir formas de {\kf89}aprovechar
+Dialogue: 0,0:02:33.41,0:02:34.14,Sub,,0,0,0,,Windows, Sugerir formas de aprovechar {\kf73}Windows,
+Dialogue: 0,0:02:34.14,0:02:34.30,Sub,,0,0,0,,{\kf16}y
+Dialogue: 0,0:02:34.30,0:02:34.95,Sub,,0,0,0,,y {\kf65}Obtener
+Dialogue: 0,0:02:34.95,0:02:35.51,Sub,,0,0,0,,y Obtener {\kf57}trucos
+Dialogue: 0,0:02:35.51,0:02:35.67,Sub,,0,0,0,,y Obtener trucos {\kf16}y
+Dialogue: 0,0:02:35.67,0:02:36.64,Sub,,0,0,0,,y Obtener trucos y {\kf97}sugerencias
+Dialogue: 0,0:02:36.64,0:02:36.89,Sub,,0,0,0,,y Obtener trucos y sugerencias {\kf24}al
+Dialogue: 0,0:02:36.89,0:02:37.20,Sub,,0,0,0,,{\kf31}usar
+Dialogue: 0,0:02:37.20,0:02:37.76,Sub,,0,0,0,,usar {\kf56}Windows.
+Dialogue: 0,0:02:37.76,0:02:38.11,Sub,,0,0,0,,{\kf35}Con
+Dialogue: 0,0:02:38.11,0:02:38.56,Sub,,0,0,0,,Con {\kf44}esto
+Dialogue: 0,0:02:38.56,0:02:39.09,Sub,,0,0,0,,Con esto {\kf53}dejas
+Dialogue: 0,0:02:39.09,0:02:39.35,Sub,,0,0,0,,Con esto dejas {\kf27}de
+Dialogue: 0,0:02:39.35,0:02:40.06,Sub,,0,0,0,,Con esto dejas de {\kf71}recibir
+Dialogue: 0,0:02:40.06,0:02:40.76,Sub,,0,0,0,,Con esto dejas de recibir {\kf71}alertas
+Dialogue: 0,0:02:40.76,0:02:41.09,Sub,,0,0,0,,{\kf32}que
+Dialogue: 0,0:02:41.09,0:02:41.73,Sub,,0,0,0,,que {\kf65}parecen
+Dialogue: 0,0:02:41.73,0:02:42.06,Sub,,0,0,0,,que parecen {\kf32}del
+Dialogue: 0,0:02:42.06,0:02:42.70,Sub,,0,0,0,,que parecen del {\kf65}sistema
+Dialogue: 0,0:02:42.70,0:02:43.11,Sub,,0,0,0,,que parecen del sistema {\kf40}pero
+Dialogue: 0,0:02:43.11,0:02:43.35,Sub,,0,0,0,,que parecen del sistema pero {\kf24}en
+Dialogue: 0,0:02:43.35,0:02:44.08,Sub,,0,0,0,,{\kf73}realidad
+Dialogue: 0,0:02:44.08,0:02:44.40,Sub,,0,0,0,,realidad {\kf32}son
+Dialogue: 0,0:02:44.40,0:02:45.37,Sub,,0,0,0,,realidad son {\kf97}promociones
+Dialogue: 0,0:02:45.37,0:02:45.61,Sub,,0,0,0,,realidad son promociones {\kf24}de
+Dialogue: 0,0:02:45.61,0:02:46.50,Sub,,0,0,0,,realidad son promociones de {\kf89}Microsoft.
+Dialogue: 0,0:02:46.50,0:02:47.01,Sub,,0,0,0,,{\kf51}Truco
+Dialogue: 0,0:02:47.01,0:02:47.68,Sub,,0,0,0,,Truco {\kf67}cuatro:
+Dialogue: 0,0:02:47.68,0:02:48.54,Sub,,0,0,0,,{\kf86}activar
+Dialogue: 0,0:02:48.54,0:02:48.87,Sub,,0,0,0,,activar {\kf32}el
+Dialogue: 0,0:02:48.87,0:02:49.51,Sub,,0,0,0,,activar el {\kf65}súper
+Dialogue: 0,0:02:49.51,0:02:51.02,Sub,,0,0,0,,activar el súper {\kf151}portapapeles.
+Dialogue: 0,0:02:51.02,0:02:51.21,Sub,,0,0,0,,{\kf19}Este
+Dialogue: 0,0:02:51.21,0:02:51.33,Sub,,0,0,0,,Este {\kf11}es
+Dialogue: 0,0:02:51.33,0:02:51.44,Sub,,0,0,0,,Este es {\kf11}el
+Dialogue: 0,0:02:51.44,0:02:51.67,Sub,,0,0,0,,Este es el {\kf23}truco
+Dialogue: 0,0:02:51.67,0:02:51.78,Sub,,0,0,0,,Este es el truco {\kf11}de
+Dialogue: 0,0:02:51.78,0:02:52.32,Sub,,0,0,0,,Este es el truco de {\kf53}productividad
+Dialogue: 0,0:02:52.32,0:02:53.69,Sub,,0,0,0,,{\kf137}definitivo.
+Dialogue: 0,0:02:53.69,0:02:54.43,Sub,,0,0,0,,{\kf74}Normalmente
+Dialogue: 0,0:02:54.43,0:02:54.86,Sub,,0,0,0,,Normalmente {\kf43}copias
+Dialogue: 0,0:02:54.86,0:02:55.16,Sub,,0,0,0,,Normalmente copias {\kf31}algo
+Dialogue: 0,0:02:55.16,0:02:55.41,Sub,,0,0,0,,Normalmente copias algo {\kf25}con
+Dialogue: 0,0:02:55.41,0:02:55.90,Sub,,0,0,0,,Normalmente copias algo con {\kf49}Control
+Dialogue: 0,0:02:55.90,0:02:56.15,Sub,,0,0,0,,Normalmente copias algo con Control {\kf25}más
+Dialogue: 0,0:02:56.15,0:02:56.37,Sub,,0,0,0,,{\kf22}C,
+Dialogue: 0,0:02:56.37,0:02:56.88,Sub,,0,0,0,,C, {\kf52}copias
+Dialogue: 0,0:02:56.88,0:02:57.25,Sub,,0,0,0,,C, copias {\kf37}otra
+Dialogue: 0,0:02:57.25,0:02:57.62,Sub,,0,0,0,,C, copias otra {\kf37}cosa
+Dialogue: 0,0:02:57.62,0:02:57.77,Sub,,0,0,0,,C, copias otra cosa {\kf15}y
+Dialogue: 0,0:02:57.77,0:02:57.99,Sub,,0,0,0,,C, copias otra cosa y {\kf22}lo
+Dialogue: 0,0:02:57.99,0:02:58.40,Sub,,0,0,0,,{\kf41}primero
+Dialogue: 0,0:02:58.40,0:02:58.61,Sub,,0,0,0,,primero {\kf21}que
+Dialogue: 0,0:02:58.61,0:02:59.07,Sub,,0,0,0,,primero que {\kf46}copiaste
+Dialogue: 0,0:02:59.07,0:02:59.23,Sub,,0,0,0,,primero que copiaste {\kf15}se
+Dialogue: 0,0:02:59.23,0:02:59.59,Sub,,0,0,0,,primero que copiaste se {\kf36}borra.
+Dialogue: 0,0:02:59.59,0:03:00.17,Sub,,0,0,0,,{\kf58}Ya
+Dialogue: 0,0:03:00.17,0:03:00.74,Sub,,0,0,0,,Ya {\kf58}no
+Dialogue: 0,0:03:00.74,0:03:01.70,Sub,,0,0,0,,Ya no {\kf96}más.
+Dialogue: 0,0:03:01.70,0:03:02.20,Sub,,0,0,0,,{\kf50}Presiona
+Dialogue: 0,0:03:02.20,0:03:02.37,Sub,,0,0,0,,Presiona {\kf17}en
+Dialogue: 0,0:03:02.37,0:03:02.54,Sub,,0,0,0,,Presiona en {\kf17}tu
+Dialogue: 0,0:03:02.54,0:03:02.99,Sub,,0,0,0,,Presiona en tu {\kf45}teclado
+Dialogue: 0,0:03:02.99,0:03:03.44,Sub,,0,0,0,,Presiona en tu teclado {\kf45}Windows
+Dialogue: 0,0:03:03.44,0:03:03.66,Sub,,0,0,0,,Presiona en tu teclado Windows {\kf22}más
+Dialogue: 0,0:03:03.66,0:03:04.83,Sub,,0,0,0,,{\kf117}V.
+Dialogue: 0,0:03:04.83,0:03:04.97,Sub,,0,0,0,,{\kf14}Te
+Dialogue: 0,0:03:04.97,0:03:05.42,Sub,,0,0,0,,Te {\kf46}aparecerá
+Dialogue: 0,0:03:05.42,0:03:05.61,Sub,,0,0,0,,Te aparecerá {\kf18}una
+Dialogue: 0,0:03:05.61,0:03:05.97,Sub,,0,0,0,,Te aparecerá una {\kf37}ventana
+Dialogue: 0,0:03:05.97,0:03:06.16,Sub,,0,0,0,,Te aparecerá una ventana {\kf18}que
+Dialogue: 0,0:03:06.16,0:03:06.39,Sub,,0,0,0,,Te aparecerá una ventana que {\kf23}dice
+Dialogue: 0,0:03:06.39,0:03:06.92,Sub,,0,0,0,,{\kf53}Historial
+Dialogue: 0,0:03:06.92,0:03:07.13,Sub,,0,0,0,,Historial {\kf21}del
+Dialogue: 0,0:03:07.13,0:03:07.88,Sub,,0,0,0,,Historial del {\kf75}portapapeles.
+Dialogue: 0,0:03:07.88,0:03:08.29,Sub,,0,0,0,,{\kf41}Haz
+Dialogue: 0,0:03:08.29,0:03:08.79,Sub,,0,0,0,,Haz {\kf51}clic
+Dialogue: 0,0:03:08.79,0:03:09.10,Sub,,0,0,0,,Haz clic {\kf30}en
+Dialogue: 0,0:03:09.10,0:03:10.01,Sub,,0,0,0,,Haz clic en {\kf91}Activar.
+Dialogue: 0,0:03:10.01,0:03:10.16,Sub,,0,0,0,,{\kf15}A
+Dialogue: 0,0:03:10.16,0:03:10.67,Sub,,0,0,0,,A {\kf51}partir
+Dialogue: 0,0:03:10.67,0:03:10.89,Sub,,0,0,0,,A partir {\kf22}de
+Dialogue: 0,0:03:10.89,0:03:11.40,Sub,,0,0,0,,A partir de {\kf51}ahora,
+Dialogue: 0,0:03:11.40,0:03:11.76,Sub,,0,0,0,,A partir de ahora, {\kf37}cada
+Dialogue: 0,0:03:11.76,0:03:12.06,Sub,,0,0,0,,A partir de ahora, cada {\kf29}vez
+Dialogue: 0,0:03:12.06,0:03:12.35,Sub,,0,0,0,,{\kf29}que
+Dialogue: 0,0:03:12.35,0:03:12.87,Sub,,0,0,0,,que {\kf52}copies
+Dialogue: 0,0:03:12.87,0:03:13.09,Sub,,0,0,0,,que copies {\kf22}un
+Dialogue: 0,0:03:13.09,0:03:13.60,Sub,,0,0,0,,que copies un {\kf52}texto,
+Dialogue: 0,0:03:13.60,0:03:13.90,Sub,,0,0,0,,que copies un texto, {\kf29}una
+Dialogue: 0,0:03:13.90,0:03:14.41,Sub,,0,0,0,,que copies un texto, una {\kf52}imagen
+Dialogue: 0,0:03:14.41,0:03:14.56,Sub,,0,0,0,,{\kf15}o
+Dialogue: 0,0:03:14.56,0:03:14.78,Sub,,0,0,0,,o {\kf22}un
+Dialogue: 0,0:03:14.78,0:03:15.37,Sub,,0,0,0,,o un {\kf59}enlace,
+Dialogue: 0,0:03:15.37,0:03:15.59,Sub,,0,0,0,,o un enlace, {\kf22}se
+Dialogue: 0,0:03:15.59,0:03:16.25,Sub,,0,0,0,,o un enlace, se {\kf66}guardará
+Dialogue: 0,0:03:16.25,0:03:16.47,Sub,,0,0,0,,o un enlace, se guardará {\kf22}en
+Dialogue: 0,0:03:16.47,0:03:16.93,Sub,,0,0,0,,{\kf46}una
+Dialogue: 0,0:03:16.93,0:03:17.74,Sub,,0,0,0,,una {\kf81}lista.
+Dialogue: 0,0:03:17.74,0:03:18.29,Sub,,0,0,0,,{\kf55}Pulsando
+Dialogue: 0,0:03:18.29,0:03:18.78,Sub,,0,0,0,,Pulsando {\kf49}Windows
+Dialogue: 0,0:03:18.78,0:03:19.03,Sub,,0,0,0,,Pulsando Windows {\kf25}más
+Dialogue: 0,0:03:19.03,0:03:19.15,Sub,,0,0,0,,Pulsando Windows más {\kf12}V
+Dialogue: 0,0:03:19.15,0:03:19.58,Sub,,0,0,0,,Pulsando Windows más V {\kf43}podrás
+Dialogue: 0,0:03:19.58,0:03:20.01,Sub,,0,0,0,,Pulsando Windows más V podrás {\kf43}elegir
+Dialogue: 0,0:03:20.01,0:03:20.82,Sub,,0,0,0,,{\kf81}cualquiera
+Dialogue: 0,0:03:20.82,0:03:21.04,Sub,,0,0,0,,cualquiera {\kf22}de
+Dialogue: 0,0:03:21.04,0:03:21.34,Sub,,0,0,0,,cualquiera de {\kf29}los
+Dialogue: 0,0:03:21.34,0:03:21.92,Sub,,0,0,0,,cualquiera de los {\kf59}últimos
+Dialogue: 0,0:03:21.92,0:03:22.81,Sub,,0,0,0,,cualquiera de los últimos {\kf88}veinticinco
+Dialogue: 0,0:03:22.81,0:03:23.55,Sub,,0,0,0,,cualquiera de los últimos veinticinco {\kf74}elementos
+Dialogue: 0,0:03:23.55,0:03:23.92,Sub,,0,0,0,,{\kf38}que
+Dialogue: 0,0:03:23.92,0:03:24.87,Sub,,0,0,0,,que {\kf95}copiaste.
+Dialogue: 0,0:03:24.87,0:03:25.47,Sub,,0,0,0,,{\kf60}¡Incluso
+Dialogue: 0,0:03:25.47,0:03:25.93,Sub,,0,0,0,,¡Incluso {\kf46}puedes
+Dialogue: 0,0:03:25.93,0:03:26.39,Sub,,0,0,0,,¡Incluso puedes {\kf46}anclar
+Dialogue: 0,0:03:26.39,0:03:26.85,Sub,,0,0,0,,¡Incluso puedes anclar {\kf46}textos
+Dialogue: 0,0:03:26.85,0:03:27.12,Sub,,0,0,0,,¡Incluso puedes anclar textos {\kf26}que
+Dialogue: 0,0:03:27.12,0:03:27.45,Sub,,0,0,0,,¡Incluso puedes anclar textos que {\kf33}uses
+Dialogue: 0,0:03:27.45,0:03:28.11,Sub,,0,0,0,,{\kf66}siempre,
+Dialogue: 0,0:03:28.11,0:03:28.48,Sub,,0,0,0,,siempre, {\kf37}como
+Dialogue: 0,0:03:28.48,0:03:28.70,Sub,,0,0,0,,siempre, como {\kf22}tu
+Dialogue: 0,0:03:28.70,0:03:29.22,Sub,,0,0,0,,siempre, como tu {\kf52}correo
+Dialogue: 0,0:03:29.22,0:03:29.36,Sub,,0,0,0,,siempre, como tu correo {\kf15}o
+Dialogue: 0,0:03:29.36,0:03:29.58,Sub,,0,0,0,,siempre, como tu correo o {\kf22}tu
+Dialogue: 0,0:03:29.58,0:03:30.10,Sub,,0,0,0,,{\kf52}número
+Dialogue: 0,0:03:30.10,0:03:30.32,Sub,,0,0,0,,número {\kf22}de
+Dialogue: 0,0:03:30.32,0:03:30.91,Sub,,0,0,0,,número de {\kf59}cuenta!
+Dialogue: 0,0:03:30.91,0:03:31.46,Sub,,0,0,0,,{\kf55}Truco
+Dialogue: 0,0:03:31.46,0:03:32.10,Sub,,0,0,0,,Truco {\kf64}cinco:
+Dialogue: 0,0:03:32.10,0:03:32.44,Sub,,0,0,0,,{\kf34}modo
+Dialogue: 0,0:03:32.44,0:03:32.65,Sub,,0,0,0,,modo {\kf21}de
+Dialogue: 0,0:03:32.65,0:03:33.06,Sub,,0,0,0,,modo de {\kf41}juego
+Dialogue: 0,0:03:33.06,0:03:33.19,Sub,,0,0,0,,modo de juego {\kf14}y
+Dialogue: 0,0:03:33.19,0:03:33.47,Sub,,0,0,0,,modo de juego y {\kf27}GPU
+Dialogue: 0,0:03:33.47,0:03:34.15,Sub,,0,0,0,,modo de juego y GPU {\kf68}acelerada
+Dialogue: 0,0:03:34.15,0:03:34.79,Sub,,0,0,0,,{\kf63}por
+Dialogue: 0,0:03:34.79,0:03:36.37,Sub,,0,0,0,,por {\kf158}hardware.
+Dialogue: 0,0:03:36.37,0:03:36.48,Sub,,0,0,0,,{\kf11}Si
+Dialogue: 0,0:03:36.48,0:03:36.75,Sub,,0,0,0,,Si {\kf27}juegas
+Dialogue: 0,0:03:36.75,0:03:36.82,Sub,,0,0,0,,Si juegas {\kf8}o
+Dialogue: 0,0:03:36.82,0:03:37.09,Sub,,0,0,0,,Si juegas o {\kf27}editas
+Dialogue: 0,0:03:37.09,0:03:37.36,Sub,,0,0,0,,Si juegas o editas {\kf27}video,
+Dialogue: 0,0:03:37.36,0:03:37.54,Sub,,0,0,0,,Si juegas o editas video, {\kf19}este
+Dialogue: 0,0:03:37.54,0:03:38.07,Sub,,0,0,0,,{\kf53}ajuste
+Dialogue: 0,0:03:38.07,0:03:38.30,Sub,,0,0,0,,ajuste {\kf23}le
+Dialogue: 0,0:03:38.30,0:03:38.68,Sub,,0,0,0,,ajuste le {\kf38}dice
+Dialogue: 0,0:03:38.68,0:03:38.83,Sub,,0,0,0,,ajuste le dice {\kf15}a
+Dialogue: 0,0:03:38.83,0:03:39.43,Sub,,0,0,0,,ajuste le dice a {\kf60}Windows
+Dialogue: 0,0:03:39.43,0:03:39.73,Sub,,0,0,0,,ajuste le dice a Windows {\kf30}que
+Dialogue: 0,0:03:39.73,0:03:40.41,Sub,,0,0,0,,{\kf68}priorice
+Dialogue: 0,0:03:40.41,0:03:40.64,Sub,,0,0,0,,priorice {\kf23}tu
+Dialogue: 0,0:03:40.64,0:03:41.24,Sub,,0,0,0,,priorice tu {\kf60}tarjeta
+Dialogue: 0,0:03:41.24,0:03:41.84,Sub,,0,0,0,,priorice tu tarjeta {\kf60}gráfica
+Dialogue: 0,0:03:41.84,0:03:42.22,Sub,,0,0,0,,priorice tu tarjeta gráfica {\kf38}real
+Dialogue: 0,0:03:42.22,0:03:42.44,Sub,,0,0,0,,priorice tu tarjeta gráfica real {\kf23}en
+Dialogue: 0,0:03:42.44,0:03:42.75,Sub,,0,0,0,,{\kf30}vez
+Dialogue: 0,0:03:42.75,0:03:42.97,Sub,,0,0,0,,vez {\kf23}de
+Dialogue: 0,0:03:42.97,0:03:43.50,Sub,,0,0,0,,vez de {\kf53}gastar
+Dialogue: 0,0:03:43.50,0:03:44.18,Sub,,0,0,0,,vez de gastar {\kf68}recursos
+Dialogue: 0,0:03:44.18,0:03:44.41,Sub,,0,0,0,,vez de gastar recursos {\kf23}en
+Dialogue: 0,0:03:44.41,0:03:45.08,Sub,,0,0,0,,vez de gastar recursos en {\kf68}procesos
+Dialogue: 0,0:03:45.08,0:03:46.61,Sub,,0,0,0,,{\kf153}secundarios.
+Dialogue: 0,0:03:46.61,0:03:46.98,Sub,,0,0,0,,{\kf37}Entra
+Dialogue: 0,0:03:46.98,0:03:47.10,Sub,,0,0,0,,Entra {\kf12}a
+Dialogue: 0,0:03:47.10,0:03:47.95,Sub,,0,0,0,,Entra a {\kf85}Configuración
+Dialogue: 0,0:03:47.95,0:03:48.20,Sub,,0,0,0,,Entra a Configuración {\kf24}con
+Dialogue: 0,0:03:48.20,0:03:48.68,Sub,,0,0,0,,Entra a Configuración con {\kf49}Windows
+Dialogue: 0,0:03:48.68,0:03:48.93,Sub,,0,0,0,,Entra a Configuración con Windows {\kf24}más
+Dialogue: 0,0:03:48.93,0:03:49.15,Sub,,0,0,0,,{\kf23}I,
+Dialogue: 0,0:03:49.15,0:03:49.38,Sub,,0,0,0,,I, {\kf23}ve
+Dialogue: 0,0:03:49.38,0:03:49.53,Sub,,0,0,0,,I, ve {\kf15}a
+Dialogue: 0,0:03:49.53,0:03:49.76,Sub,,0,0,0,,I, ve a {\kf23}la
+Dialogue: 0,0:03:49.76,0:03:50.36,Sub,,0,0,0,,I, ve a la {\kf60}sección
+Dialogue: 0,0:03:50.36,0:03:50.89,Sub,,0,0,0,,I, ve a la sección {\kf53}Juegos
+Dialogue: 0,0:03:50.89,0:03:50.97,Sub,,0,0,0,,{\kf8}y
+Dialogue: 0,0:03:50.97,0:03:51.22,Sub,,0,0,0,,y {\kf24}entra
+Dialogue: 0,0:03:51.22,0:03:51.34,Sub,,0,0,0,,y entra {\kf12}en
+Dialogue: 0,0:03:51.34,0:03:51.54,Sub,,0,0,0,,y entra en {\kf20}Modo
+Dialogue: 0,0:03:51.54,0:03:51.66,Sub,,0,0,0,,y entra en Modo {\kf12}de
+Dialogue: 0,0:03:51.66,0:03:51.95,Sub,,0,0,0,,y entra en Modo de {\kf29}juego.
+Dialogue: 0,0:03:51.95,0:03:52.93,Sub,,0,0,0,,{\kf98}Asegúrate
+Dialogue: 0,0:03:52.93,0:03:53.23,Sub,,0,0,0,,Asegúrate {\kf29}de
+Dialogue: 0,0:03:53.23,0:03:53.62,Sub,,0,0,0,,Asegúrate de {\kf39}que
+Dialogue: 0,0:03:53.62,0:03:54.11,Sub,,0,0,0,,Asegúrate de que {\kf49}esté
+Dialogue: 0,0:03:54.11,0:03:55.09,Sub,,0,0,0,,Asegúrate de que esté {\kf98}activado.
+Dialogue: 0,0:03:55.09,0:03:55.57,Sub,,0,0,0,,{\kf48}Ahora
+Dialogue: 0,0:03:55.57,0:03:55.89,Sub,,0,0,0,,Ahora {\kf32}haz
+Dialogue: 0,0:03:55.89,0:03:56.30,Sub,,0,0,0,,Ahora haz {\kf40}clic
+Dialogue: 0,0:03:56.30,0:03:56.78,Sub,,0,0,0,,Ahora haz clic {\kf48}abajo
+Dialogue: 0,0:03:56.78,0:03:57.02,Sub,,0,0,0,,Ahora haz clic abajo {\kf24}en
+Dialogue: 0,0:03:57.02,0:03:57.82,Sub,,0,0,0,,Ahora haz clic abajo en {\kf80}Gráficos,
+Dialogue: 0,0:03:57.82,0:03:58.28,Sub,,0,0,0,,{\kf45}entra
+Dialogue: 0,0:03:58.28,0:03:58.50,Sub,,0,0,0,,entra {\kf23}en
+Dialogue: 0,0:03:58.50,0:03:59.11,Sub,,0,0,0,,entra en {\kf60}Cambiar
+Dialogue: 0,0:03:59.11,0:03:59.33,Sub,,0,0,0,,entra en Cambiar {\kf23}la
+Dialogue: 0,0:03:59.33,0:04:00.39,Sub,,0,0,0,,entra en Cambiar la {\kf106}configuración
+Dialogue: 0,0:04:00.39,0:04:00.61,Sub,,0,0,0,,entra en Cambiar la configuración {\kf23}de
+Dialogue: 0,0:04:00.61,0:04:01.29,Sub,,0,0,0,,{\kf68}gráficos
+Dialogue: 0,0:04:01.29,0:04:02.42,Sub,,0,0,0,,gráficos {\kf113}predeterminada
+Dialogue: 0,0:04:02.42,0:04:02.57,Sub,,0,0,0,,gráficos predeterminada {\kf15}y
+Dialogue: 0,0:04:02.57,0:04:03.10,Sub,,0,0,0,,gráficos predeterminada y {\kf53}activa
+Dialogue: 0,0:04:03.10,0:04:03.33,Sub,,0,0,0,,gráficos predeterminada y activa {\kf23}la
+Dialogue: 0,0:04:03.33,0:04:03.86,Sub,,0,0,0,,gráficos predeterminada y activa la {\kf53}opción
+Dialogue: 0,0:04:03.86,0:04:04.94,Sub,,0,0,0,,{\kf108}Programación
+Dialogue: 0,0:04:04.94,0:04:05.19,Sub,,0,0,0,,Programación {\kf25}de
+Dialogue: 0,0:04:05.19,0:04:05.52,Sub,,0,0,0,,Programación de {\kf33}GPU
+Dialogue: 0,0:04:05.52,0:04:06.35,Sub,,0,0,0,,Programación de GPU {\kf83}acelerada
+Dialogue: 0,0:04:06.35,0:04:06.69,Sub,,0,0,0,,Programación de GPU acelerada {\kf33}por
+Dialogue: 0,0:04:06.69,0:04:07.52,Sub,,0,0,0,,Programación de GPU acelerada por {\kf83}hardware.
+Dialogue: 0,0:04:07.52,0:04:07.84,Sub,,0,0,0,,{\kf32}Esto
+Dialogue: 0,0:04:07.84,0:04:08.30,Sub,,0,0,0,,Esto {\kf45}reduce
+Dialogue: 0,0:04:08.30,0:04:08.49,Sub,,0,0,0,,Esto reduce {\kf19}la
+Dialogue: 0,0:04:08.49,0:04:09.08,Sub,,0,0,0,,Esto reduce la {\kf58}latencia
+Dialogue: 0,0:04:09.08,0:04:09.21,Sub,,0,0,0,,Esto reduce la latencia {\kf13}y
+Dialogue: 0,0:04:09.21,0:04:09.66,Sub,,0,0,0,,Esto reduce la latencia y {\kf45}delega
+Dialogue: 0,0:04:09.66,0:04:09.89,Sub,,0,0,0,,{\kf23}la
+Dialogue: 0,0:04:09.89,0:04:10.49,Sub,,0,0,0,,la {\kf60}gestión
+Dialogue: 0,0:04:10.49,0:04:10.72,Sub,,0,0,0,,la gestión {\kf23}de
+Dialogue: 0,0:04:10.72,0:04:11.32,Sub,,0,0,0,,la gestión de {\kf60}memoria
+Dialogue: 0,0:04:11.32,0:04:12.30,Sub,,0,0,0,,la gestión de memoria {\kf98}directamente
+Dialogue: 0,0:04:12.30,0:04:12.45,Sub,,0,0,0,,la gestión de memoria directamente {\kf15}a
+Dialogue: 0,0:04:12.45,0:04:12.72,Sub,,0,0,0,,{\kf27}tu
+Dialogue: 0,0:04:12.72,0:04:13.45,Sub,,0,0,0,,tu {\kf72}tarjeta
+Dialogue: 0,0:04:13.45,0:04:13.72,Sub,,0,0,0,,tu tarjeta {\kf27}de
+Dialogue: 0,0:04:13.72,0:04:14.35,Sub,,0,0,0,,tu tarjeta de {\kf63}video.
+Dialogue: 0,0:04:14.35,0:04:14.55,Sub,,0,0,0,,{\kf20}Te
+Dialogue: 0,0:04:14.55,0:04:15.01,Sub,,0,0,0,,Te {\kf46}pedirá
+Dialogue: 0,0:04:15.01,0:04:15.68,Sub,,0,0,0,,Te pedirá {\kf66}reiniciar
+Dialogue: 0,0:04:15.68,0:04:15.88,Sub,,0,0,0,,Te pedirá reiniciar {\kf20}el
+Dialogue: 0,0:04:15.88,0:04:16.34,Sub,,0,0,0,,Te pedirá reiniciar el {\kf46}equipo
+Dialogue: 0,0:04:16.34,0:04:16.67,Sub,,0,0,0,,Te pedirá reiniciar el equipo {\kf33}para
+Dialogue: 0,0:04:16.67,0:04:16.97,Sub,,0,0,0,,{\kf30}que
+Dialogue: 0,0:04:16.97,0:04:17.43,Sub,,0,0,0,,que {\kf45}surta
+Dialogue: 0,0:04:17.43,0:04:18.03,Sub,,0,0,0,,que surta {\kf60}efecto.
+Dialogue: 0,0:04:18.03,0:04:18.63,Sub,,0,0,0,,{\kf60}Truco
+Dialogue: 0,0:04:18.63,0:04:19.23,Sub,,0,0,0,,Truco {\kf60}seis:
+Dialogue: 0,0:04:19.23,0:04:19.75,Sub,,0,0,0,,{\kf52}eliminar
+Dialogue: 0,0:04:19.75,0:04:19.93,Sub,,0,0,0,,eliminar {\kf17}el
+Dialogue: 0,0:04:19.93,0:04:20.51,Sub,,0,0,0,,eliminar el {\kf58}bloatware
+Dialogue: 0,0:04:20.51,0:04:20.62,Sub,,0,0,0,,eliminar el bloatware {\kf12}y
+Dialogue: 0,0:04:20.62,0:04:20.86,Sub,,0,0,0,,eliminar el bloatware y {\kf23}los
+Dialogue: 0,0:04:20.86,0:04:21.26,Sub,,0,0,0,,eliminar el bloatware y los {\kf41}juegos
+Dialogue: 0,0:04:21.26,0:04:22.27,Sub,,0,0,0,,{\kf101}basura.
+Dialogue: 0,0:04:22.27,0:04:22.67,Sub,,0,0,0,,{\kf40}Cuando
+Dialogue: 0,0:04:22.67,0:04:23.13,Sub,,0,0,0,,Cuando {\kf46}compras
+Dialogue: 0,0:04:23.13,0:04:23.25,Sub,,0,0,0,,Cuando compras {\kf12}o
+Dialogue: 0,0:04:23.25,0:04:23.77,Sub,,0,0,0,,Cuando compras o {\kf52}instalas
+Dialogue: 0,0:04:23.77,0:04:24.29,Sub,,0,0,0,,Cuando compras o instalas {\kf52}Windows,
+Dialogue: 0,0:04:24.29,0:04:24.63,Sub,,0,0,0,,Cuando compras o instalas Windows, {\kf35}viene
+Dialogue: 0,0:04:24.63,0:04:24.91,Sub,,0,0,0,,{\kf28}con
+Dialogue: 0,0:04:24.91,0:04:25.39,Sub,,0,0,0,,con {\kf48}juegos
+Dialogue: 0,0:04:25.39,0:04:26.35,Sub,,0,0,0,,con juegos {\kf96}preinstalados
+Dialogue: 0,0:04:26.35,0:04:26.70,Sub,,0,0,0,,con juegos preinstalados {\kf34}como
+Dialogue: 0,0:04:26.70,0:04:27.11,Sub,,0,0,0,,con juegos preinstalados como {\kf41}Candy
+Dialogue: 0,0:04:27.11,0:04:27.59,Sub,,0,0,0,,con juegos preinstalados como Candy {\kf48}Crush,
+Dialogue: 0,0:04:27.59,0:04:28.07,Sub,,0,0,0,,{\kf48}TikTok
+Dialogue: 0,0:04:28.07,0:04:28.21,Sub,,0,0,0,,TikTok {\kf14}o
+Dialogue: 0,0:04:28.21,0:04:28.56,Sub,,0,0,0,,TikTok o {\kf34}apps
+Dialogue: 0,0:04:28.56,0:04:28.76,Sub,,0,0,0,,TikTok o apps {\kf21}de
+Dialogue: 0,0:04:28.76,0:04:29.45,Sub,,0,0,0,,TikTok o apps de {\kf69}streaming
+Dialogue: 0,0:04:29.45,0:04:29.73,Sub,,0,0,0,,TikTok o apps de streaming {\kf28}que
+Dialogue: 0,0:04:29.73,0:04:30.01,Sub,,0,0,0,,{\kf28}nunca
+Dialogue: 0,0:04:30.01,0:04:30.43,Sub,,0,0,0,,nunca {\kf42}pediste.
+Dialogue: 0,0:04:30.43,0:04:30.66,Sub,,0,0,0,,{\kf23}Ve
+Dialogue: 0,0:04:30.66,0:04:30.81,Sub,,0,0,0,,Ve {\kf15}a
+Dialogue: 0,0:04:30.81,0:04:31.95,Sub,,0,0,0,,Ve a {\kf114}Configuración,
+Dialogue: 0,0:04:31.95,0:04:33.01,Sub,,0,0,0,,Ve a Configuración, {\kf106}Aplicaciones,
+Dialogue: 0,0:04:33.01,0:04:33.99,Sub,,0,0,0,,Ve a Configuración, Aplicaciones, {\kf98}Aplicaciones
+Dialogue: 0,0:04:33.99,0:04:34.26,Sub,,0,0,0,,{\kf27}instaladas.
+Dialogue: 0,0:04:34.26,0:04:34.87,Sub,,0,0,0,,{\kf61}Ordena
+Dialogue: 0,0:04:34.87,0:04:35.13,Sub,,0,0,0,,Ordena {\kf26}la
+Dialogue: 0,0:04:35.13,0:04:35.65,Sub,,0,0,0,,Ordena la {\kf52}lista
+Dialogue: 0,0:04:35.65,0:04:35.99,Sub,,0,0,0,,Ordena la lista {\kf35}por
+Dialogue: 0,0:04:35.99,0:04:36.69,Sub,,0,0,0,,Ordena la lista por {\kf69}Tamaño,
+Dialogue: 0,0:04:36.69,0:04:36.95,Sub,,0,0,0,,Ordena la lista por Tamaño, {\kf26}de
+Dialogue: 0,0:04:36.95,0:04:37.36,Sub,,0,0,0,,{\kf41}mayor
+Dialogue: 0,0:04:37.36,0:04:37.50,Sub,,0,0,0,,mayor {\kf14}a
+Dialogue: 0,0:04:37.50,0:04:37.98,Sub,,0,0,0,,mayor a {\kf48}menor,
+Dialogue: 0,0:04:37.98,0:04:38.32,Sub,,0,0,0,,mayor a menor, {\kf34}para
+Dialogue: 0,0:04:38.32,0:04:38.60,Sub,,0,0,0,,mayor a menor, para {\kf28}ver
+Dialogue: 0,0:04:38.60,0:04:38.87,Sub,,0,0,0,,mayor a menor, para ver {\kf28}qué
+Dialogue: 0,0:04:38.87,0:04:39.10,Sub,,0,0,0,,{\kf23}te
+Dialogue: 0,0:04:39.10,0:04:39.48,Sub,,0,0,0,,te {\kf38}está
+Dialogue: 0,0:04:39.48,0:04:40.09,Sub,,0,0,0,,te está {\kf61}robando
+Dialogue: 0,0:04:40.09,0:04:40.78,Sub,,0,0,0,,te está robando {\kf69}espacio.
+Dialogue: 0,0:04:40.78,0:04:41.49,Sub,,0,0,0,,{\kf71}Desinstala
+Dialogue: 0,0:04:41.49,0:04:41.75,Sub,,0,0,0,,Desinstala {\kf26}sin
+Dialogue: 0,0:04:41.75,0:04:42.14,Sub,,0,0,0,,Desinstala sin {\kf39}miedo
+Dialogue: 0,0:04:42.14,0:04:42.40,Sub,,0,0,0,,Desinstala sin miedo {\kf26}los
+Dialogue: 0,0:04:42.40,0:04:42.86,Sub,,0,0,0,,Desinstala sin miedo los {\kf45}juegos
+Dialogue: 0,0:04:42.86,0:04:43.83,Sub,,0,0,0,,Desinstala sin miedo los juegos {\kf97}preinstalados,
+Dialogue: 0,0:04:43.83,0:04:44.10,Sub,,0,0,0,,{\kf28}las
+Dialogue: 0,0:04:44.10,0:04:44.79,Sub,,0,0,0,,las {\kf69}versiones
+Dialogue: 0,0:04:44.79,0:04:45.00,Sub,,0,0,0,,las versiones {\kf21}de
+Dialogue: 0,0:04:45.00,0:04:45.48,Sub,,0,0,0,,las versiones de {\kf48}prueba
+Dialogue: 0,0:04:45.48,0:04:45.69,Sub,,0,0,0,,las versiones de prueba {\kf21}de
+Dialogue: 0,0:04:45.69,0:04:46.37,Sub,,0,0,0,,las versiones de prueba de {\kf69}antivirus
+Dialogue: 0,0:04:46.37,0:04:47.06,Sub,,0,0,0,,{\kf69}obsoletos
+Dialogue: 0,0:04:47.06,0:04:47.20,Sub,,0,0,0,,obsoletos {\kf14}y
+Dialogue: 0,0:04:47.20,0:04:47.47,Sub,,0,0,0,,obsoletos y {\kf28}las
+Dialogue: 0,0:04:47.47,0:04:48.37,Sub,,0,0,0,,obsoletos y las {\kf89}herramientas
+Dialogue: 0,0:04:48.37,0:04:48.64,Sub,,0,0,0,,obsoletos y las herramientas {\kf28}que
+Dialogue: 0,0:04:48.64,0:04:48.85,Sub,,0,0,0,,obsoletos y las herramientas que {\kf21}no
+Dialogue: 0,0:04:48.85,0:04:49.27,Sub,,0,0,0,,{\kf42}utilices.
+Dialogue: 0,0:04:49.27,0:04:50.12,Sub,,0,0,0,,{\kf85}Consejo
+Dialogue: 0,0:04:50.12,0:04:50.65,Sub,,0,0,0,,Consejo {\kf53}pro:
+Dialogue: 0,0:04:50.65,0:04:50.84,Sub,,0,0,0,,{\kf19}en
+Dialogue: 0,0:04:50.84,0:04:51.33,Sub,,0,0,0,,en {\kf49}Windows
+Dialogue: 0,0:04:51.33,0:04:51.70,Sub,,0,0,0,,en Windows {\kf37}once,
+Dialogue: 0,0:04:51.70,0:04:51.89,Sub,,0,0,0,,en Windows once, {\kf19}en
+Dialogue: 0,0:04:51.89,0:04:52.07,Sub,,0,0,0,,en Windows once, en {\kf19}la
+Dialogue: 0,0:04:52.07,0:04:52.56,Sub,,0,0,0,,en Windows once, en la {\kf49}sección
+Dialogue: 0,0:04:52.56,0:04:52.77,Sub,,0,0,0,,{\kf21}de
+Dialogue: 0,0:04:52.77,0:04:53.73,Sub,,0,0,0,,de {\kf96}aplicaciones,
+Dialogue: 0,0:04:53.73,0:04:54.15,Sub,,0,0,0,,de aplicaciones, {\kf41}busca
+Dialogue: 0,0:04:54.15,0:04:54.42,Sub,,0,0,0,,de aplicaciones, busca {\kf28}las
+Dialogue: 0,0:04:54.42,0:04:54.77,Sub,,0,0,0,,de aplicaciones, busca las {\kf34}apps
+Dialogue: 0,0:04:54.77,0:04:55.04,Sub,,0,0,0,,de aplicaciones, busca las apps {\kf28}que
+Dialogue: 0,0:04:55.04,0:04:55.52,Sub,,0,0,0,,{\kf48}corren
+Dialogue: 0,0:04:55.52,0:04:55.73,Sub,,0,0,0,,corren {\kf21}en
+Dialogue: 0,0:04:55.73,0:04:56.28,Sub,,0,0,0,,corren en {\kf55}segundo
+Dialogue: 0,0:04:56.28,0:04:56.69,Sub,,0,0,0,,corren en segundo {\kf41}plano
+Dialogue: 0,0:04:56.69,0:04:56.83,Sub,,0,0,0,,corren en segundo plano {\kf14}y
+Dialogue: 0,0:04:56.83,0:04:57.11,Sub,,0,0,0,,corren en segundo plano y {\kf28}pon
+Dialogue: 0,0:04:57.11,0:04:57.38,Sub,,0,0,0,,{\kf28}los
+Dialogue: 0,0:04:57.38,0:04:58.00,Sub,,0,0,0,,los {\kf62}permisos
+Dialogue: 0,0:04:58.00,0:04:58.21,Sub,,0,0,0,,los permisos {\kf21}en
+Dialogue: 0,0:04:58.21,0:04:58.69,Sub,,0,0,0,,los permisos en {\kf48}Nunca,
+Dialogue: 0,0:04:58.69,0:04:59.03,Sub,,0,0,0,,los permisos en Nunca, {\kf34}para
+Dialogue: 0,0:04:59.03,0:04:59.31,Sub,,0,0,0,,los permisos en Nunca, para {\kf28}que
+Dialogue: 0,0:04:59.31,0:04:59.51,Sub,,0,0,0,,{\kf21}no
+Dialogue: 0,0:04:59.51,0:05:00.13,Sub,,0,0,0,,no {\kf62}consuman
+Dialogue: 0,0:05:00.13,0:05:00.68,Sub,,0,0,0,,no consuman {\kf55}memoria
+Dialogue: 0,0:05:00.68,0:05:00.96,Sub,,0,0,0,,no consuman memoria {\kf28}RAM
+Dialogue: 0,0:05:00.96,0:05:01.44,Sub,,0,0,0,,no consuman memoria RAM {\kf48}cuando
+Dialogue: 0,0:05:01.44,0:05:01.85,Sub,,0,0,0,,no consuman memoria RAM cuando {\kf41}estén
+Dialogue: 0,0:05:01.85,0:05:02.54,Sub,,0,0,0,,{\kf69}cerradas.
+Dialogue: 0,0:05:02.54,0:05:03.10,Sub,,0,0,0,,{\kf56}Truco
+Dialogue: 0,0:05:03.10,0:05:03.75,Sub,,0,0,0,,Truco {\kf65}siete:
+Dialogue: 0,0:05:03.75,0:05:04.42,Sub,,0,0,0,,{\kf67}limpieza
+Dialogue: 0,0:05:04.42,0:05:05.23,Sub,,0,0,0,,limpieza {\kf82}automática
+Dialogue: 0,0:05:05.23,0:05:05.53,Sub,,0,0,0,,limpieza automática {\kf30}con
+Dialogue: 0,0:05:05.53,0:05:06.05,Sub,,0,0,0,,limpieza automática con {\kf52}Sensor
+Dialogue: 0,0:05:06.05,0:05:06.27,Sub,,0,0,0,,limpieza automática con Sensor {\kf22}de
+Dialogue: 0,0:05:06.27,0:05:07.46,Sub,,0,0,0,,limpieza automática con Sensor de {\kf119}almacenamiento.
+Dialogue: 0,0:05:07.46,0:05:07.87,Sub,,0,0,0,,{\kf41}Windows
+Dialogue: 0,0:05:07.87,0:05:08.28,Sub,,0,0,0,,Windows {\kf41}acumula
+Dialogue: 0,0:05:08.28,0:05:08.59,Sub,,0,0,0,,Windows acumula {\kf31}gigas
+Dialogue: 0,0:05:08.59,0:05:09.00,Sub,,0,0,0,,Windows acumula gigas {\kf41}enteros
+Dialogue: 0,0:05:09.00,0:05:09.16,Sub,,0,0,0,,Windows acumula gigas enteros {\kf15}de
+Dialogue: 0,0:05:09.16,0:05:09.62,Sub,,0,0,0,,Windows acumula gigas enteros de {\kf46}archivos
+Dialogue: 0,0:05:09.62,0:05:11.42,Sub,,0,0,0,,{\kf180}residuales:
+Dialogue: 0,0:05:11.42,0:05:11.74,Sub,,0,0,0,,{\kf32}copias
+Dialogue: 0,0:05:11.74,0:05:11.88,Sub,,0,0,0,,copias {\kf14}de
+Dialogue: 0,0:05:11.88,0:05:12.35,Sub,,0,0,0,,copias de {\kf46}seguridad
+Dialogue: 0,0:05:12.35,0:05:12.48,Sub,,0,0,0,,copias de seguridad {\kf14}de
+Dialogue: 0,0:05:12.48,0:05:13.22,Sub,,0,0,0,,copias de seguridad de {\kf74}actualizaciones
+Dialogue: 0,0:05:13.22,0:05:13.59,Sub,,0,0,0,,copias de seguridad de actualizaciones {\kf37}viejas,
+Dialogue: 0,0:05:13.59,0:05:14.04,Sub,,0,0,0,,{\kf44}archivos
+Dialogue: 0,0:05:14.04,0:05:14.58,Sub,,0,0,0,,archivos {\kf54}temporales
+Dialogue: 0,0:05:14.58,0:05:14.68,Sub,,0,0,0,,archivos temporales {\kf10}e
+Dialogue: 0,0:05:14.68,0:05:15.27,Sub,,0,0,0,,archivos temporales e {\kf59}historiales
+Dialogue: 0,0:05:15.27,0:05:15.42,Sub,,0,0,0,,archivos temporales e historiales {\kf15}de
+Dialogue: 0,0:05:15.42,0:05:15.76,Sub,,0,0,0,,archivos temporales e historiales de {\kf34}caché.
+Dialogue: 0,0:05:15.76,0:05:16.04,Sub,,0,0,0,,{\kf28}Deja
+Dialogue: 0,0:05:16.04,0:05:16.27,Sub,,0,0,0,,Deja {\kf23}que
+Dialogue: 0,0:05:16.27,0:05:16.72,Sub,,0,0,0,,Deja que {\kf45}Windows
+Dialogue: 0,0:05:16.72,0:05:16.95,Sub,,0,0,0,,Deja que Windows {\kf23}los
+Dialogue: 0,0:05:16.95,0:05:17.29,Sub,,0,0,0,,Deja que Windows los {\kf34}borre
+Dialogue: 0,0:05:17.29,0:05:17.63,Sub,,0,0,0,,Deja que Windows los borre {\kf34}solo.
+Dialogue: 0,0:05:17.63,0:05:17.91,Sub,,0,0,0,,{\kf28}Ve
+Dialogue: 0,0:05:17.91,0:05:18.10,Sub,,0,0,0,,Ve {\kf19}a
+Dialogue: 0,0:05:18.10,0:05:19.50,Sub,,0,0,0,,Ve a {\kf140}Configuración,
+Dialogue: 0,0:05:19.50,0:05:20.35,Sub,,0,0,0,,Ve a Configuración, {\kf84}Sistema,
+Dialogue: 0,0:05:20.35,0:05:21.75,Sub,,0,0,0,,Ve a Configuración, Sistema, {\kf140}Almacenamiento
+Dialogue: 0,0:05:21.75,0:05:21.89,Sub,,0,0,0,,{\kf13}y
+Dialogue: 0,0:05:21.89,0:05:22.49,Sub,,0,0,0,,y {\kf61}enciende
+Dialogue: 0,0:05:22.49,0:05:22.69,Sub,,0,0,0,,y enciende {\kf20}el
+Dialogue: 0,0:05:22.69,0:05:23.50,Sub,,0,0,0,,y enciende el {\kf81}interruptor
+Dialogue: 0,0:05:23.50,0:05:23.71,Sub,,0,0,0,,y enciende el interruptor {\kf20}de
+Dialogue: 0,0:05:23.71,0:05:24.18,Sub,,0,0,0,,y enciende el interruptor de {\kf47}Sensor
+Dialogue: 0,0:05:24.18,0:05:24.49,Sub,,0,0,0,,{\kf31}de
+Dialogue: 0,0:05:24.49,0:05:26.15,Sub,,0,0,0,,de {\kf166}almacenamiento.
+Dialogue: 0,0:05:26.15,0:05:26.42,Sub,,0,0,0,,{\kf27}Haz
+Dialogue: 0,0:05:26.42,0:05:26.76,Sub,,0,0,0,,Haz {\kf34}clic
+Dialogue: 0,0:05:26.76,0:05:27.16,Sub,,0,0,0,,Haz clic {\kf41}sobre
+Dialogue: 0,0:05:27.16,0:05:27.37,Sub,,0,0,0,,Haz clic sobre {\kf20}él
+Dialogue: 0,0:05:27.37,0:05:27.70,Sub,,0,0,0,,Haz clic sobre él {\kf34}para
+Dialogue: 0,0:05:27.70,0:05:28.65,Sub,,0,0,0,,Haz clic sobre él para {\kf95}configurarlo:
+Dialogue: 0,0:05:28.65,0:05:28.92,Sub,,0,0,0,,{\kf27}dile
+Dialogue: 0,0:05:28.92,0:05:29.13,Sub,,0,0,0,,dile {\kf21}que
+Dialogue: 0,0:05:29.13,0:05:29.46,Sub,,0,0,0,,dile que {\kf32}borre
+Dialogue: 0,0:05:29.46,0:05:29.94,Sub,,0,0,0,,dile que borre {\kf48}archivos
+Dialogue: 0,0:05:29.94,0:05:30.53,Sub,,0,0,0,,dile que borre archivos {\kf59}temporales
+Dialogue: 0,0:05:30.53,0:05:31.39,Sub,,0,0,0,,dile que borre archivos temporales {\kf86}automáticamente
+Dialogue: 0,0:05:31.39,0:05:31.89,Sub,,0,0,0,,{\kf50}cada
+Dialogue: 0,0:05:31.89,0:05:32.58,Sub,,0,0,0,,cada {\kf70}semana
+Dialogue: 0,0:05:32.58,0:05:32.78,Sub,,0,0,0,,cada semana {\kf20}o
+Dialogue: 0,0:05:32.78,0:05:33.28,Sub,,0,0,0,,cada semana o {\kf50}cada
+Dialogue: 0,0:05:33.28,0:05:33.78,Sub,,0,0,0,,cada semana o cada {\kf50}mes.
+Dialogue: 0,0:05:33.78,0:05:33.85,Sub,,0,0,0,,{\kf7}Y
+Dialogue: 0,0:05:33.85,0:05:34.00,Sub,,0,0,0,,Y {\kf15}ahí
+Dialogue: 0,0:05:34.00,0:05:34.25,Sub,,0,0,0,,Y ahí {\kf26}mismo,
+Dialogue: 0,0:05:34.25,0:05:34.40,Sub,,0,0,0,,Y ahí mismo, {\kf15}haz
+Dialogue: 0,0:05:34.40,0:05:34.58,Sub,,0,0,0,,Y ahí mismo, haz {\kf18}clic
+Dialogue: 0,0:05:34.58,0:05:34.69,Sub,,0,0,0,,Y ahí mismo, haz clic {\kf11}en
+Dialogue: 0,0:05:34.69,0:05:35.30,Sub,,0,0,0,,{\kf61}Archivos
+Dialogue: 0,0:05:35.30,0:05:36.11,Sub,,0,0,0,,Archivos {\kf81}temporales,
+Dialogue: 0,0:05:36.11,0:05:36.85,Sub,,0,0,0,,Archivos temporales, {\kf74}selecciona
+Dialogue: 0,0:05:36.85,0:05:37.05,Sub,,0,0,0,,Archivos temporales, selecciona {\kf20}la
+Dialogue: 0,0:05:37.05,0:05:37.59,Sub,,0,0,0,,Archivos temporales, selecciona la {\kf54}casilla
+Dialogue: 0,0:05:37.59,0:05:37.79,Sub,,0,0,0,,{\kf20}de
+Dialogue: 0,0:05:37.79,0:05:38.40,Sub,,0,0,0,,de {\kf61}Archivos
+Dialogue: 0,0:05:38.40,0:05:38.60,Sub,,0,0,0,,de Archivos {\kf20}de
+Dialogue: 0,0:05:38.60,0:05:39.55,Sub,,0,0,0,,de Archivos de {\kf94}actualización
+Dialogue: 0,0:05:39.55,0:05:39.75,Sub,,0,0,0,,de Archivos de actualización {\kf20}de
+Dialogue: 0,0:05:39.75,0:05:40.29,Sub,,0,0,0,,de Archivos de actualización de {\kf54}Windows
+Dialogue: 0,0:05:40.29,0:05:41.10,Sub,,0,0,0,,{\kf81}anteriores,
+Dialogue: 0,0:05:41.10,0:05:41.37,Sub,,0,0,0,,anteriores, {\kf27}que
+Dialogue: 0,0:05:41.37,0:05:41.50,Sub,,0,0,0,,anteriores, que {\kf13}a
+Dialogue: 0,0:05:41.50,0:05:41.90,Sub,,0,0,0,,anteriores, que a {\kf40}veces
+Dialogue: 0,0:05:41.90,0:05:42.31,Sub,,0,0,0,,anteriores, que a veces {\kf40}pesan
+Dialogue: 0,0:05:42.31,0:05:42.58,Sub,,0,0,0,,anteriores, que a veces pesan {\kf27}más
+Dialogue: 0,0:05:42.58,0:05:42.78,Sub,,0,0,0,,{\kf20}de
+Dialogue: 0,0:05:42.78,0:05:43.25,Sub,,0,0,0,,de {\kf47}veinte
+Dialogue: 0,0:05:43.25,0:05:43.72,Sub,,0,0,0,,de veinte {\kf47}gigas,
+Dialogue: 0,0:05:43.72,0:05:43.86,Sub,,0,0,0,,de veinte gigas, {\kf13}y
+Dialogue: 0,0:05:43.86,0:05:44.26,Sub,,0,0,0,,de veinte gigas, y {\kf40}pulsa
+Dialogue: 0,0:05:44.26,0:05:44.47,Sub,,0,0,0,,de veinte gigas, y pulsa {\kf20}en
+Dialogue: 0,0:05:44.47,0:05:44.76,Sub,,0,0,0,,{\kf29}Quitar
+Dialogue: 0,0:05:44.76,0:05:45.17,Sub,,0,0,0,,Quitar {\kf41}archivos.
+Dialogue: 0,0:05:45.17,0:05:46.12,Sub,,0,0,0,,{\kf95}Recuperarás
+Dialogue: 0,0:05:46.12,0:05:46.75,Sub,,0,0,0,,Recuperarás {\kf63}espacio
+Dialogue: 0,0:05:46.75,0:05:46.99,Sub,,0,0,0,,Recuperarás espacio {\kf24}de
+Dialogue: 0,0:05:46.99,0:05:47.78,Sub,,0,0,0,,Recuperarás espacio de {\kf79}inmediato
+Dialogue: 0,0:05:47.78,0:05:47.94,Sub,,0,0,0,,Recuperarás espacio de inmediato {\kf16}y
+Dialogue: 0,0:05:47.94,0:05:48.17,Sub,,0,0,0,,Recuperarás espacio de inmediato y {\kf24}el
+Dialogue: 0,0:05:48.17,0:05:48.58,Sub,,0,0,0,,{\kf40}disco
+Dialogue: 0,0:05:48.58,0:05:49.25,Sub,,0,0,0,,disco {\kf67}trabajará
+Dialogue: 0,0:05:49.25,0:05:49.52,Sub,,0,0,0,,disco trabajará {\kf27}más
+Dialogue: 0,0:05:49.52,0:05:50.33,Sub,,0,0,0,,disco trabajará más {\kf81}desahogado.
+Dialogue: 0,0:05:50.33,0:05:50.94,Sub,,0,0,0,,{\kf60}Truco
+Dialogue: 0,0:05:50.94,0:05:51.54,Sub,,0,0,0,,Truco {\kf60}ocho:
+Dialogue: 0,0:05:51.54,0:05:51.73,Sub,,0,0,0,,{\kf19}el
+Dialogue: 0,0:05:51.73,0:05:52.11,Sub,,0,0,0,,el {\kf38}atajo
+Dialogue: 0,0:05:52.11,0:05:52.62,Sub,,0,0,0,,el atajo {\kf51}secreto
+Dialogue: 0,0:05:52.62,0:05:53.07,Sub,,0,0,0,,el atajo secreto {\kf45}cuando
+Dialogue: 0,0:05:53.07,0:05:53.26,Sub,,0,0,0,,el atajo secreto cuando {\kf19}se
+Dialogue: 0,0:05:53.26,0:05:53.77,Sub,,0,0,0,,el atajo secreto cuando se {\kf51}congela
+Dialogue: 0,0:05:53.77,0:05:54.13,Sub,,0,0,0,,{\kf36}la
+Dialogue: 0,0:05:54.13,0:05:55.32,Sub,,0,0,0,,la {\kf119}pantalla.
+Dialogue: 0,0:05:55.32,0:05:55.75,Sub,,0,0,0,,{\kf43}¿Alguna
+Dialogue: 0,0:05:55.75,0:05:55.96,Sub,,0,0,0,,¿Alguna {\kf21}vez
+Dialogue: 0,0:05:55.96,0:05:56.13,Sub,,0,0,0,,¿Alguna vez {\kf16}se
+Dialogue: 0,0:05:56.13,0:05:56.29,Sub,,0,0,0,,¿Alguna vez se {\kf16}te
+Dialogue: 0,0:05:56.29,0:05:56.45,Sub,,0,0,0,,¿Alguna vez se te {\kf16}ha
+Dialogue: 0,0:05:56.45,0:05:56.98,Sub,,0,0,0,,¿Alguna vez se te ha {\kf54}congelado
+Dialogue: 0,0:05:56.98,0:05:57.20,Sub,,0,0,0,,{\kf22}un
+Dialogue: 0,0:05:57.20,0:05:57.64,Sub,,0,0,0,,un {\kf44}juego
+Dialogue: 0,0:05:57.64,0:05:57.79,Sub,,0,0,0,,un juego {\kf15}o
+Dialogue: 0,0:05:57.79,0:05:58.01,Sub,,0,0,0,,un juego o {\kf22}la
+Dialogue: 0,0:05:58.01,0:05:58.67,Sub,,0,0,0,,un juego o la {\kf66}pantalla
+Dialogue: 0,0:05:58.67,0:05:58.89,Sub,,0,0,0,,un juego o la pantalla {\kf22}se
+Dialogue: 0,0:05:58.89,0:05:59.11,Sub,,0,0,0,,{\kf22}ha
+Dialogue: 0,0:05:59.11,0:05:59.69,Sub,,0,0,0,,ha {\kf59}quedado
+Dialogue: 0,0:05:59.69,0:05:59.91,Sub,,0,0,0,,ha quedado {\kf22}en
+Dialogue: 0,0:05:59.91,0:06:00.35,Sub,,0,0,0,,ha quedado en {\kf44}negro
+Dialogue: 0,0:06:00.35,0:06:00.49,Sub,,0,0,0,,ha quedado en negro {\kf15}y
+Dialogue: 0,0:06:00.49,0:06:00.71,Sub,,0,0,0,,ha quedado en negro y {\kf22}lo
+Dialogue: 0,0:06:00.71,0:06:01.15,Sub,,0,0,0,,{\kf44}único
+Dialogue: 0,0:06:01.15,0:06:01.45,Sub,,0,0,0,,único {\kf29}que
+Dialogue: 0,0:06:01.45,0:06:01.66,Sub,,0,0,0,,único que {\kf22}se
+Dialogue: 0,0:06:01.66,0:06:01.88,Sub,,0,0,0,,único que se {\kf22}te
+Dialogue: 0,0:06:01.88,0:06:02.40,Sub,,0,0,0,,único que se te {\kf51}ocurre
+Dialogue: 0,0:06:02.40,0:06:02.62,Sub,,0,0,0,,único que se te ocurre {\kf22}es
+Dialogue: 0,0:06:02.62,0:06:03.34,Sub,,0,0,0,,{\kf72}apagar
+Dialogue: 0,0:06:03.34,0:06:03.65,Sub,,0,0,0,,apagar {\kf31}la
+Dialogue: 0,0:06:03.65,0:06:03.96,Sub,,0,0,0,,apagar la {\kf31}PC
+Dialogue: 0,0:06:03.96,0:06:04.38,Sub,,0,0,0,,apagar la PC {\kf41}del
+Dialogue: 0,0:06:04.38,0:06:05.10,Sub,,0,0,0,,apagar la PC del {\kf72}botón?
+Dialogue: 0,0:06:05.10,0:06:05.35,Sub,,0,0,0,,{\kf25}Nunca
+Dialogue: 0,0:06:05.35,0:06:05.51,Sub,,0,0,0,,Nunca {\kf17}más
+Dialogue: 0,0:06:05.51,0:06:05.64,Sub,,0,0,0,,Nunca más {\kf12}lo
+Dialogue: 0,0:06:05.64,0:06:05.93,Sub,,0,0,0,,Nunca más lo {\kf29}hagas.
+Dialogue: 0,0:06:05.93,0:06:06.49,Sub,,0,0,0,,{\kf56}Windows
+Dialogue: 0,0:06:06.49,0:06:06.92,Sub,,0,0,0,,Windows {\kf42}tiene
+Dialogue: 0,0:06:06.92,0:06:07.13,Sub,,0,0,0,,Windows tiene {\kf21}un
+Dialogue: 0,0:06:07.13,0:06:07.69,Sub,,0,0,0,,Windows tiene un {\kf56}comando
+Dialogue: 0,0:06:07.69,0:06:08.25,Sub,,0,0,0,,Windows tiene un comando {\kf56}secreto
+Dialogue: 0,0:06:08.25,0:06:08.47,Sub,,0,0,0,,Windows tiene un comando secreto {\kf21}de
+Dialogue: 0,0:06:08.47,0:06:09.17,Sub,,0,0,0,,{\kf70}reinicio
+Dialogue: 0,0:06:09.17,0:06:09.55,Sub,,0,0,0,,reinicio {\kf39}para
+Dialogue: 0,0:06:09.55,0:06:09.79,Sub,,0,0,0,,reinicio para {\kf23}el
+Dialogue: 0,0:06:09.79,0:06:10.72,Sub,,0,0,0,,reinicio para el {\kf93}controlador
+Dialogue: 0,0:06:10.72,0:06:10.96,Sub,,0,0,0,,reinicio para el controlador {\kf23}de
+Dialogue: 0,0:06:10.96,0:06:11.50,Sub,,0,0,0,,reinicio para el controlador de {\kf54}video.
+Dialogue: 0,0:06:11.50,0:06:12.12,Sub,,0,0,0,,{\kf62}Presiona
+Dialogue: 0,0:06:12.12,0:06:12.66,Sub,,0,0,0,,Presiona {\kf55}Windows
+Dialogue: 0,0:06:12.66,0:06:12.94,Sub,,0,0,0,,Presiona Windows {\kf27}más
+Dialogue: 0,0:06:12.94,0:06:13.48,Sub,,0,0,0,,Presiona Windows más {\kf55}Control
+Dialogue: 0,0:06:13.48,0:06:13.76,Sub,,0,0,0,,Presiona Windows más Control {\kf27}más
+Dialogue: 0,0:06:13.76,0:06:14.17,Sub,,0,0,0,,Presiona Windows más Control más {\kf41}Shift
+Dialogue: 0,0:06:14.17,0:06:14.67,Sub,,0,0,0,,{\kf50}más
+Dialogue: 0,0:06:14.67,0:06:15.04,Sub,,0,0,0,,más {\kf37}B.
+Dialogue: 0,0:06:15.04,0:06:15.49,Sub,,0,0,0,,{\kf45}Cuando
+Dialogue: 0,0:06:15.49,0:06:15.69,Sub,,0,0,0,,Cuando {\kf19}lo
+Dialogue: 0,0:06:15.69,0:06:16.40,Sub,,0,0,0,,Cuando lo {\kf71}presionas,
+Dialogue: 0,0:06:16.40,0:06:16.60,Sub,,0,0,0,,Cuando lo presionas, {\kf19}la
+Dialogue: 0,0:06:16.60,0:06:17.18,Sub,,0,0,0,,Cuando lo presionas, la {\kf58}pantalla
+Dialogue: 0,0:06:17.18,0:06:17.90,Sub,,0,0,0,,Cuando lo presionas, la pantalla {\kf71}parpadeará
+Dialogue: 0,0:06:17.90,0:06:18.19,Sub,,0,0,0,,{\kf29}por
+Dialogue: 0,0:06:18.19,0:06:18.41,Sub,,0,0,0,,por {\kf22}un
+Dialogue: 0,0:06:18.41,0:06:19.07,Sub,,0,0,0,,por un {\kf66}segundo,
+Dialogue: 0,0:06:19.07,0:06:19.87,Sub,,0,0,0,,por un segundo, {\kf80}escucharás
+Dialogue: 0,0:06:19.87,0:06:20.09,Sub,,0,0,0,,por un segundo, escucharás {\kf22}un
+Dialogue: 0,0:06:20.09,0:06:20.60,Sub,,0,0,0,,por un segundo, escucharás un {\kf51}pitido
+Dialogue: 0,0:06:20.60,0:06:21.04,Sub,,0,0,0,,{\kf44}corto
+Dialogue: 0,0:06:21.04,0:06:21.19,Sub,,0,0,0,,corto {\kf15}y
+Dialogue: 0,0:06:21.19,0:06:21.41,Sub,,0,0,0,,corto y {\kf22}el
+Dialogue: 0,0:06:21.41,0:06:22.29,Sub,,0,0,0,,corto y el {\kf88}controlador
+Dialogue: 0,0:06:22.29,0:06:22.87,Sub,,0,0,0,,corto y el controlador {\kf59}gráfico
+Dialogue: 0,0:06:22.87,0:06:23.09,Sub,,0,0,0,,corto y el controlador gráfico {\kf22}se
+Dialogue: 0,0:06:23.09,0:06:23.75,Sub,,0,0,0,,{\kf66}reinicia
+Dialogue: 0,0:06:23.75,0:06:23.97,Sub,,0,0,0,,reinicia {\kf22}en
+Dialogue: 0,0:06:23.97,0:06:24.63,Sub,,0,0,0,,reinicia en {\kf66}caliente
+Dialogue: 0,0:06:24.63,0:06:24.92,Sub,,0,0,0,,reinicia en caliente {\kf29}sin
+Dialogue: 0,0:06:24.92,0:06:25.43,Sub,,0,0,0,,reinicia en caliente sin {\kf51}cerrar
+Dialogue: 0,0:06:25.43,0:06:25.72,Sub,,0,0,0,,reinicia en caliente sin cerrar {\kf29}tus
+Dialogue: 0,0:06:25.72,0:06:26.38,Sub,,0,0,0,,{\kf65}ventanas
+Dialogue: 0,0:06:26.38,0:06:26.59,Sub,,0,0,0,,ventanas {\kf22}ni
+Dialogue: 0,0:06:26.59,0:06:27.10,Sub,,0,0,0,,ventanas ni {\kf51}apagar
+Dialogue: 0,0:06:27.10,0:06:27.32,Sub,,0,0,0,,ventanas ni apagar {\kf22}la
+Dialogue: 0,0:06:27.32,0:06:28.26,Sub,,0,0,0,,ventanas ni apagar la {\kf94}computadora.
+Dialogue: 0,0:06:28.26,0:06:28.92,Sub,,0,0,0,,{\kf66}Guárdate
+Dialogue: 0,0:06:28.92,0:06:29.29,Sub,,0,0,0,,Guárdate {\kf37}este
+Dialogue: 0,0:06:29.29,0:06:29.73,Sub,,0,0,0,,Guárdate este {\kf44}truco
+Dialogue: 0,0:06:29.73,0:06:30.25,Sub,,0,0,0,,Guárdate este truco {\kf52}porque
+Dialogue: 0,0:06:30.25,0:06:30.77,Sub,,0,0,0,,Guárdate este truco porque {\kf52}cuando
+Dialogue: 0,0:06:30.77,0:06:30.99,Sub,,0,0,0,,Guárdate este truco porque cuando {\kf22}lo
+Dialogue: 0,0:06:30.99,0:06:31.79,Sub,,0,0,0,,{\kf80}necesitas,
+Dialogue: 0,0:06:31.79,0:06:32.16,Sub,,0,0,0,,necesitas, {\kf37}vale
+Dialogue: 0,0:06:32.16,0:06:32.45,Sub,,0,0,0,,necesitas, vale {\kf29}oro
+Dialogue: 0,0:06:32.45,0:06:32.89,Sub,,0,0,0,,necesitas, vale oro {\kf44}puro.
+Dialogue: 0,0:06:32.89,0:06:33.39,Sub,,0,0,0,,{\kf50}Truco
+Dialogue: 0,0:06:33.39,0:06:33.97,Sub,,0,0,0,,Truco {\kf58}nueve:
+Dialogue: 0,0:06:33.97,0:06:34.52,Sub,,0,0,0,,{\kf55}navegar
+Dialogue: 0,0:06:34.52,0:06:34.80,Sub,,0,0,0,,navegar {\kf28}más
+Dialogue: 0,0:06:34.80,0:06:35.28,Sub,,0,0,0,,navegar más {\kf48}rápido
+Dialogue: 0,0:06:35.28,0:06:35.42,Sub,,0,0,0,,navegar más rápido {\kf14}y
+Dialogue: 0,0:06:35.42,0:06:35.97,Sub,,0,0,0,,navegar más rápido y {\kf55}privado
+Dialogue: 0,0:06:35.97,0:06:36.25,Sub,,0,0,0,,navegar más rápido y privado {\kf28}con
+Dialogue: 0,0:06:36.25,0:06:36.60,Sub,,0,0,0,,{\kf35}DNS
+Dialogue: 0,0:06:36.60,0:06:37.12,Sub,,0,0,0,,DNS {\kf52}sobre
+Dialogue: 0,0:06:37.12,0:06:37.73,Sub,,0,0,0,,DNS sobre {\kf61}HTTPS.
+Dialogue: 0,0:06:37.73,0:06:38.00,Sub,,0,0,0,,{\kf27}Por
+Dialogue: 0,0:06:38.00,0:06:38.60,Sub,,0,0,0,,Por {\kf60}defecto,
+Dialogue: 0,0:06:38.60,0:06:38.80,Sub,,0,0,0,,Por defecto, {\kf20}tu
+Dialogue: 0,0:06:38.80,0:06:39.47,Sub,,0,0,0,,Por defecto, tu {\kf67}proveedor
+Dialogue: 0,0:06:39.47,0:06:39.67,Sub,,0,0,0,,Por defecto, tu proveedor {\kf20}de
+Dialogue: 0,0:06:39.67,0:06:40.27,Sub,,0,0,0,,Por defecto, tu proveedor de {\kf60}internet
+Dialogue: 0,0:06:40.27,0:06:40.92,Sub,,0,0,0,,{\kf66}registra
+Dialogue: 0,0:06:40.92,0:06:41.29,Sub,,0,0,0,,registra {\kf37}cada
+Dialogue: 0,0:06:41.29,0:06:41.80,Sub,,0,0,0,,registra cada {\kf51}página
+Dialogue: 0,0:06:41.80,0:06:41.95,Sub,,0,0,0,,registra cada página {\kf15}a
+Dialogue: 0,0:06:41.95,0:06:42.17,Sub,,0,0,0,,registra cada página a {\kf22}la
+Dialogue: 0,0:06:42.17,0:06:42.46,Sub,,0,0,0,,registra cada página a la {\kf29}que
+Dialogue: 0,0:06:42.46,0:06:42.97,Sub,,0,0,0,,{\kf51}entras
+Dialogue: 0,0:06:42.97,0:06:43.12,Sub,,0,0,0,,entras {\kf15}a
+Dialogue: 0,0:06:43.12,0:06:43.63,Sub,,0,0,0,,entras a {\kf51}través
+Dialogue: 0,0:06:43.63,0:06:43.85,Sub,,0,0,0,,entras a través {\kf22}de
+Dialogue: 0,0:06:43.85,0:06:44.07,Sub,,0,0,0,,entras a través de {\kf22}su
+Dialogue: 0,0:06:44.07,0:06:44.72,Sub,,0,0,0,,entras a través de su {\kf66}servidor
+Dialogue: 0,0:06:44.72,0:06:45.09,Sub,,0,0,0,,{\kf37}DNS.
+Dialogue: 0,0:06:45.09,0:06:45.60,Sub,,0,0,0,,{\kf51}Puedes
+Dialogue: 0,0:06:45.60,0:06:46.04,Sub,,0,0,0,,Puedes {\kf44}hacer
+Dialogue: 0,0:06:46.04,0:06:46.33,Sub,,0,0,0,,Puedes hacer {\kf29}que
+Dialogue: 0,0:06:46.33,0:06:46.62,Sub,,0,0,0,,Puedes hacer que {\kf29}tus
+Dialogue: 0,0:06:46.62,0:06:47.21,Sub,,0,0,0,,Puedes hacer que tus {\kf58}páginas
+Dialogue: 0,0:06:47.21,0:06:47.79,Sub,,0,0,0,,Puedes hacer que tus páginas {\kf58}carguen
+Dialogue: 0,0:06:47.79,0:06:48.08,Sub,,0,0,0,,{\kf29}más
+Dialogue: 0,0:06:48.08,0:06:48.59,Sub,,0,0,0,,más {\kf51}rápido
+Dialogue: 0,0:06:48.59,0:06:48.74,Sub,,0,0,0,,más rápido {\kf15}y
+Dialogue: 0,0:06:48.74,0:06:49.25,Sub,,0,0,0,,más rápido y {\kf51}cifrar
+Dialogue: 0,0:06:49.25,0:06:49.62,Sub,,0,0,0,,más rápido y cifrar {\kf37}esas
+Dialogue: 0,0:06:49.62,0:06:50.35,Sub,,0,0,0,,más rápido y cifrar esas {\kf73}búsquedas
+Dialogue: 0,0:06:50.35,0:06:51.16,Sub,,0,0,0,,{\kf82}directamente
+Dialogue: 0,0:06:51.16,0:06:51.54,Sub,,0,0,0,,directamente {\kf38}desde
+Dialogue: 0,0:06:51.54,0:06:52.04,Sub,,0,0,0,,directamente desde {\kf50}Windows
+Dialogue: 0,0:06:52.04,0:06:52.42,Sub,,0,0,0,,directamente desde Windows {\kf38}once.
+Dialogue: 0,0:06:52.42,0:06:52.67,Sub,,0,0,0,,{\kf25}Ve
+Dialogue: 0,0:06:52.67,0:06:52.83,Sub,,0,0,0,,Ve {\kf16}a
+Dialogue: 0,0:06:52.83,0:06:54.07,Sub,,0,0,0,,Ve a {\kf124}Configuración,
+Dialogue: 0,0:06:54.07,0:06:54.40,Sub,,0,0,0,,Ve a Configuración, {\kf33}Red
+Dialogue: 0,0:06:54.40,0:06:54.56,Sub,,0,0,0,,Ve a Configuración, Red {\kf16}e
+Dialogue: 0,0:06:54.56,0:06:55.39,Sub,,0,0,0,,Ve a Configuración, Red e {\kf82}Internet,
+Dialogue: 0,0:06:55.39,0:06:55.68,Sub,,0,0,0,,{\kf29}haz
+Dialogue: 0,0:06:55.68,0:06:56.04,Sub,,0,0,0,,haz {\kf37}clic
+Dialogue: 0,0:06:56.04,0:06:56.26,Sub,,0,0,0,,haz clic {\kf22}en
+Dialogue: 0,0:06:56.26,0:06:56.56,Sub,,0,0,0,,haz clic en {\kf29}las
+Dialogue: 0,0:06:56.56,0:06:57.43,Sub,,0,0,0,,haz clic en las {\kf88}propiedades
+Dialogue: 0,0:06:57.43,0:06:57.65,Sub,,0,0,0,,haz clic en las propiedades {\kf22}de
+Dialogue: 0,0:06:57.65,0:06:57.87,Sub,,0,0,0,,{\kf22}tu
+Dialogue: 0,0:06:57.87,0:06:58.60,Sub,,0,0,0,,tu {\kf73}conexión,
+Dialogue: 0,0:06:58.60,0:06:59.04,Sub,,0,0,0,,tu conexión, {\kf44}Wi-Fi
+Dialogue: 0,0:06:59.04,0:06:59.19,Sub,,0,0,0,,tu conexión, Wi-Fi {\kf15}o
+Dialogue: 0,0:06:59.19,0:06:59.92,Sub,,0,0,0,,tu conexión, Wi-Fi o {\kf73}Ethernet,
+Dialogue: 0,0:06:59.92,0:07:00.35,Sub,,0,0,0,,tu conexión, Wi-Fi o Ethernet, {\kf44}busca
+Dialogue: 0,0:07:00.35,0:07:01.16,Sub,,0,0,0,,{\kf80}Asignación
+Dialogue: 0,0:07:01.16,0:07:01.38,Sub,,0,0,0,,Asignación {\kf22}de
+Dialogue: 0,0:07:01.38,0:07:02.03,Sub,,0,0,0,,Asignación de {\kf66}servidor
+Dialogue: 0,0:07:02.03,0:07:02.33,Sub,,0,0,0,,Asignación de servidor {\kf29}DNS
+Dialogue: 0,0:07:02.33,0:07:02.47,Sub,,0,0,0,,Asignación de servidor DNS {\kf15}y
+Dialogue: 0,0:07:02.47,0:07:02.84,Sub,,0,0,0,,Asignación de servidor DNS y {\kf37}dale
+Dialogue: 0,0:07:02.84,0:07:02.98,Sub,,0,0,0,,{\kf15}a
+Dialogue: 0,0:07:02.98,0:07:03.57,Sub,,0,0,0,,a {\kf58}Editar.
+Dialogue: 0,0:07:03.57,0:07:04.23,Sub,,0,0,0,,{\kf66}Cámbialo
+Dialogue: 0,0:07:04.23,0:07:04.44,Sub,,0,0,0,,Cámbialo {\kf22}de
+Dialogue: 0,0:07:04.44,0:07:05.25,Sub,,0,0,0,,Cámbialo de {\kf80}Automático
+Dialogue: 0,0:07:05.25,0:07:05.39,Sub,,0,0,0,,Cámbialo de Automático {\kf15}a
+Dialogue: 0,0:07:05.39,0:07:05.91,Sub,,0,0,0,,Cámbialo de Automático a {\kf51}Manual
+Dialogue: 0,0:07:05.91,0:07:06.05,Sub,,0,0,0,,Cámbialo de Automático a Manual {\kf15}y
+Dialogue: 0,0:07:06.05,0:07:06.79,Sub,,0,0,0,,{\kf74}activa
+Dialogue: 0,0:07:06.79,0:07:07.43,Sub,,0,0,0,,activa {\kf64}IPv4.
+Dialogue: 0,0:07:07.43,0:07:07.61,Sub,,0,0,0,,{\kf18}En
+Dialogue: 0,0:07:07.61,0:07:07.86,Sub,,0,0,0,,En {\kf24}DNS
+Dialogue: 0,0:07:07.86,0:07:08.46,Sub,,0,0,0,,En DNS {\kf61}preferido
+Dialogue: 0,0:07:08.46,0:07:08.95,Sub,,0,0,0,,En DNS preferido {\kf49}escribe
+Dialogue: 0,0:07:08.95,0:07:09.19,Sub,,0,0,0,,En DNS preferido escribe {\kf24}uno
+Dialogue: 0,0:07:09.19,0:07:09.56,Sub,,0,0,0,,En DNS preferido escribe uno {\kf36}punto
+Dialogue: 0,0:07:09.56,0:07:09.85,Sub,,0,0,0,,{\kf29}uno
+Dialogue: 0,0:07:09.85,0:07:10.29,Sub,,0,0,0,,uno {\kf44}punto
+Dialogue: 0,0:07:10.29,0:07:10.58,Sub,,0,0,0,,uno punto {\kf29}uno
+Dialogue: 0,0:07:10.58,0:07:11.02,Sub,,0,0,0,,uno punto uno {\kf44}punto
+Dialogue: 0,0:07:11.02,0:07:11.38,Sub,,0,0,0,,uno punto uno punto {\kf37}uno,
+Dialogue: 0,0:07:11.38,0:07:11.60,Sub,,0,0,0,,uno punto uno punto uno, {\kf22}el
+Dialogue: 0,0:07:11.60,0:07:11.89,Sub,,0,0,0,,{\kf29}DNS
+Dialogue: 0,0:07:11.89,0:07:12.84,Sub,,0,0,0,,DNS {\kf95}ultrarrápido
+Dialogue: 0,0:07:12.84,0:07:13.06,Sub,,0,0,0,,DNS ultrarrápido {\kf22}de
+Dialogue: 0,0:07:13.06,0:07:13.94,Sub,,0,0,0,,DNS ultrarrápido de {\kf88}Cloudflare,
+Dialogue: 0,0:07:13.94,0:07:14.09,Sub,,0,0,0,,DNS ultrarrápido de Cloudflare, {\kf15}y
+Dialogue: 0,0:07:14.09,0:07:14.30,Sub,,0,0,0,,DNS ultrarrápido de Cloudflare, y {\kf22}en
+Dialogue: 0,0:07:14.30,0:07:14.89,Sub,,0,0,0,,{\kf58}cifrado
+Dialogue: 0,0:07:14.89,0:07:15.11,Sub,,0,0,0,,cifrado {\kf22}de
+Dialogue: 0,0:07:15.11,0:07:15.40,Sub,,0,0,0,,cifrado de {\kf29}DNS
+Dialogue: 0,0:07:15.40,0:07:16.20,Sub,,0,0,0,,cifrado de DNS {\kf80}selecciona
+Dialogue: 0,0:07:16.20,0:07:16.57,Sub,,0,0,0,,cifrado de DNS selecciona {\kf37}Solo
+Dialogue: 0,0:07:16.57,0:07:17.23,Sub,,0,0,0,,cifrado de DNS selecciona Solo {\kf66}cifrado,
+Dialogue: 0,0:07:17.23,0:07:17.38,Sub,,0,0,0,,{\kf15}DNS
+Dialogue: 0,0:07:17.38,0:07:17.60,Sub,,0,0,0,,DNS {\kf22}sobre
+Dialogue: 0,0:07:17.60,0:07:17.86,Sub,,0,0,0,,DNS sobre {\kf26}HTTPS.
+Dialogue: 0,0:07:17.86,0:07:18.98,Sub,,0,0,0,,{\kf112}Listo:
+Dialogue: 0,0:07:18.98,0:07:19.20,Sub,,0,0,0,,{\kf22}tu
+Dialogue: 0,0:07:19.20,0:07:19.86,Sub,,0,0,0,,tu {\kf66}conexión
+Dialogue: 0,0:07:19.86,0:07:20.29,Sub,,0,0,0,,tu conexión {\kf44}ahora
+Dialogue: 0,0:07:20.29,0:07:20.51,Sub,,0,0,0,,tu conexión ahora {\kf22}es
+Dialogue: 0,0:07:20.51,0:07:20.81,Sub,,0,0,0,,tu conexión ahora es {\kf29}más
+Dialogue: 0,0:07:20.81,0:07:21.24,Sub,,0,0,0,,tu conexión ahora es más {\kf44}veloz
+Dialogue: 0,0:07:21.24,0:07:21.39,Sub,,0,0,0,,{\kf15}y
+Dialogue: 0,0:07:21.39,0:07:21.83,Sub,,0,0,0,,y {\kf44}nadie
+Dialogue: 0,0:07:21.83,0:07:22.05,Sub,,0,0,0,,y nadie {\kf22}en
+Dialogue: 0,0:07:22.05,0:07:22.27,Sub,,0,0,0,,y nadie en {\kf22}tu
+Dialogue: 0,0:07:22.27,0:07:22.56,Sub,,0,0,0,,y nadie en tu {\kf29}red
+Dialogue: 0,0:07:22.56,0:07:23.00,Sub,,0,0,0,,y nadie en tu red {\kf44}local
+Dialogue: 0,0:07:23.00,0:07:23.44,Sub,,0,0,0,,{\kf44}sabrá
+Dialogue: 0,0:07:23.44,0:07:23.73,Sub,,0,0,0,,sabrá {\kf29}qué
+Dialogue: 0,0:07:23.73,0:07:24.09,Sub,,0,0,0,,sabrá qué {\kf37}webs
+Dialogue: 0,0:07:24.09,0:07:24.75,Sub,,0,0,0,,sabrá qué webs {\kf66}visitas.
+Dialogue: 0,0:07:24.75,0:07:25.51,Sub,,0,0,0,,{\kf76}Truco
+Dialogue: 0,0:07:25.51,0:07:26.28,Sub,,0,0,0,,Truco {\kf76}diez:
+Dialogue: 0,0:07:26.28,0:07:26.74,Sub,,0,0,0,,{\kf46}frenar
+Dialogue: 0,0:07:26.74,0:07:26.94,Sub,,0,0,0,,frenar {\kf20}la
+Dialogue: 0,0:07:26.94,0:07:27.66,Sub,,0,0,0,,frenar la {\kf72}telemetría
+Dialogue: 0,0:07:27.66,0:07:28.25,Sub,,0,0,0,,frenar la telemetría {\kf59}agresiva
+Dialogue: 0,0:07:28.25,0:07:28.45,Sub,,0,0,0,,frenar la telemetría agresiva {\kf20}de
+Dialogue: 0,0:07:28.45,0:07:29.04,Sub,,0,0,0,,frenar la telemetría agresiva de {\kf59}Windows.
+Dialogue: 0,0:07:29.04,0:07:29.16,Sub,,0,0,0,,{\kf12}El
+Dialogue: 0,0:07:29.16,0:07:29.43,Sub,,0,0,0,,El {\kf28}último
+Dialogue: 0,0:07:29.43,0:07:29.75,Sub,,0,0,0,,El último {\kf32}ajuste:
+Dialogue: 0,0:07:29.75,0:07:30.23,Sub,,0,0,0,,{\kf48}evitar
+Dialogue: 0,0:07:30.23,0:07:30.51,Sub,,0,0,0,,evitar {\kf28}que
+Dialogue: 0,0:07:30.51,0:07:31.20,Sub,,0,0,0,,evitar que {\kf69}Microsoft
+Dialogue: 0,0:07:31.20,0:07:31.82,Sub,,0,0,0,,evitar que Microsoft {\kf62}registre
+Dialogue: 0,0:07:31.82,0:07:32.17,Sub,,0,0,0,,evitar que Microsoft registre {\kf35}cómo
+Dialogue: 0,0:07:32.17,0:07:32.86,Sub,,0,0,0,,evitar que Microsoft registre cómo {\kf69}escribes,
+Dialogue: 0,0:07:32.86,0:07:33.14,Sub,,0,0,0,,{\kf28}qué
+Dialogue: 0,0:07:33.14,0:07:33.62,Sub,,0,0,0,,qué {\kf49}buscas
+Dialogue: 0,0:07:33.62,0:07:33.76,Sub,,0,0,0,,qué buscas {\kf14}y
+Dialogue: 0,0:07:33.76,0:07:34.04,Sub,,0,0,0,,qué buscas y {\kf28}tus
+Dialogue: 0,0:07:34.04,0:07:34.59,Sub,,0,0,0,,qué buscas y tus {\kf55}hábitos
+Dialogue: 0,0:07:34.59,0:07:34.80,Sub,,0,0,0,,qué buscas y tus hábitos {\kf21}de
+Dialogue: 0,0:07:34.80,0:07:35.15,Sub,,0,0,0,,{\kf35}uso.
+Dialogue: 0,0:07:35.15,0:07:35.35,Sub,,0,0,0,,{\kf21}Ve
+Dialogue: 0,0:07:35.35,0:07:35.49,Sub,,0,0,0,,Ve {\kf14}a
+Dialogue: 0,0:07:35.49,0:07:36.53,Sub,,0,0,0,,Ve a {\kf104}Configuración,
+Dialogue: 0,0:07:36.53,0:07:37.29,Sub,,0,0,0,,Ve a Configuración, {\kf76}Privacidad
+Dialogue: 0,0:07:37.29,0:07:37.43,Sub,,0,0,0,,Ve a Configuración, Privacidad {\kf14}y
+Dialogue: 0,0:07:37.43,0:07:38.19,Sub,,0,0,0,,Ve a Configuración, Privacidad y {\kf76}seguridad,
+Dialogue: 0,0:07:38.19,0:07:38.77,Sub,,0,0,0,,{\kf57}entra
+Dialogue: 0,0:07:38.77,0:07:39.05,Sub,,0,0,0,,entra {\kf29}en
+Dialogue: 0,0:07:39.05,0:07:40.19,Sub,,0,0,0,,entra en {\kf114}Diagnóstico
+Dialogue: 0,0:07:40.19,0:07:40.38,Sub,,0,0,0,,entra en Diagnóstico {\kf19}y
+Dialogue: 0,0:07:40.38,0:07:41.62,Sub,,0,0,0,,entra en Diagnóstico y {\kf124}comentarios.
+Dialogue: 0,0:07:41.62,0:07:42.05,Sub,,0,0,0,,{\kf43}Desactiva
+Dialogue: 0,0:07:42.05,0:07:42.18,Sub,,0,0,0,,Desactiva {\kf13}la
+Dialogue: 0,0:07:42.18,0:07:42.49,Sub,,0,0,0,,Desactiva la {\kf30}opción
+Dialogue: 0,0:07:42.49,0:07:42.79,Sub,,0,0,0,,Desactiva la opción {\kf30}Enviar
+Dialogue: 0,0:07:42.79,0:07:43.05,Sub,,0,0,0,,Desactiva la opción Enviar {\kf26}datos
+Dialogue: 0,0:07:43.05,0:07:43.18,Sub,,0,0,0,,Desactiva la opción Enviar datos {\kf13}de
+Dialogue: 0,0:07:43.18,0:07:44.11,Sub,,0,0,0,,{\kf92}diagnóstico
+Dialogue: 0,0:07:44.11,0:07:45.03,Sub,,0,0,0,,diagnóstico {\kf92}opcionales,
+Dialogue: 0,0:07:45.03,0:07:45.42,Sub,,0,0,0,,diagnóstico opcionales, {\kf39}deja
+Dialogue: 0,0:07:45.42,0:07:45.80,Sub,,0,0,0,,diagnóstico opcionales, deja {\kf39}solo
+Dialogue: 0,0:07:45.80,0:07:46.11,Sub,,0,0,0,,diagnóstico opcionales, deja solo {\kf31}los
+Dialogue: 0,0:07:46.11,0:07:47.19,Sub,,0,0,0,,diagnóstico opcionales, deja solo los {\kf108}obligatorios.
+Dialogue: 0,0:07:47.19,0:07:47.79,Sub,,0,0,0,,{\kf60}Desactiva
+Dialogue: 0,0:07:47.79,0:07:48.27,Sub,,0,0,0,,Desactiva {\kf48}Mejorar
+Dialogue: 0,0:07:48.27,0:07:48.51,Sub,,0,0,0,,Desactiva Mejorar {\kf24}las
+Dialogue: 0,0:07:48.51,0:07:49.05,Sub,,0,0,0,,Desactiva Mejorar las {\kf54}entradas
+Dialogue: 0,0:07:49.05,0:07:49.77,Sub,,0,0,0,,Desactiva Mejorar las entradas {\kf72}manuscritas
+Dialogue: 0,0:07:49.77,0:07:49.91,Sub,,0,0,0,,{\kf14}y
+Dialogue: 0,0:07:49.91,0:07:50.11,Sub,,0,0,0,,y {\kf21}la
+Dialogue: 0,0:07:50.11,0:07:50.88,Sub,,0,0,0,,y la {\kf76}escritura,
+Dialogue: 0,0:07:50.88,0:07:51.01,Sub,,0,0,0,,y la escritura, {\kf14}y
+Dialogue: 0,0:07:51.01,0:07:51.71,Sub,,0,0,0,,y la escritura, y {\kf69}desactiva
+Dialogue: 0,0:07:51.71,0:07:52.61,Sub,,0,0,0,,y la escritura, y desactiva {\kf90}Experiencias
+Dialogue: 0,0:07:52.61,0:07:54.54,Sub,,0,0,0,,{\kf193}personalizadas.
+Dialogue: 0,0:07:54.54,0:07:54.65,Sub,,0,0,0,,{\kf11}No
+Dialogue: 0,0:07:54.65,0:07:54.79,Sub,,0,0,0,,No {\kf15}vas
+Dialogue: 0,0:07:54.79,0:07:54.87,Sub,,0,0,0,,No vas {\kf7}a
+Dialogue: 0,0:07:54.87,0:07:55.12,Sub,,0,0,0,,No vas a {\kf25}romper
+Dialogue: 0,0:07:55.12,0:07:55.30,Sub,,0,0,0,,No vas a romper {\kf18}nada
+Dialogue: 0,0:07:55.30,0:07:55.45,Sub,,0,0,0,,No vas a romper nada {\kf15}del
+Dialogue: 0,0:07:55.45,0:07:56.07,Sub,,0,0,0,,{\kf62}sistema,
+Dialogue: 0,0:07:56.07,0:07:56.91,Sub,,0,0,0,,sistema, {\kf83}simplemente
+Dialogue: 0,0:07:56.91,0:07:57.32,Sub,,0,0,0,,sistema, simplemente {\kf42}estás
+Dialogue: 0,0:07:57.32,0:07:57.94,Sub,,0,0,0,,sistema, simplemente estás {\kf62}cerrando
+Dialogue: 0,0:07:57.94,0:07:58.15,Sub,,0,0,0,,sistema, simplemente estás cerrando {\kf21}el
+Dialogue: 0,0:07:58.15,0:07:58.57,Sub,,0,0,0,,sistema, simplemente estás cerrando el {\kf42}grifo
+Dialogue: 0,0:07:58.57,0:07:58.85,Sub,,0,0,0,,{\kf28}del
+Dialogue: 0,0:07:58.85,0:07:59.26,Sub,,0,0,0,,del {\kf42}envío
+Dialogue: 0,0:07:59.26,0:07:59.95,Sub,,0,0,0,,del envío {\kf69}constante
+Dialogue: 0,0:07:59.95,0:08:00.16,Sub,,0,0,0,,del envío constante {\kf21}de
+Dialogue: 0,0:08:00.16,0:08:00.58,Sub,,0,0,0,,del envío constante de {\kf42}datos
+Dialogue: 0,0:08:00.58,0:08:00.79,Sub,,0,0,0,,del envío constante de datos {\kf21}de
+Dialogue: 0,0:08:00.79,0:08:01.41,Sub,,0,0,0,,{\kf62}rastreo.
+Dialogue: 0,0:08:01.41,0:08:01.62,Sub,,0,0,0,,{\kf21}Si
+Dialogue: 0,0:08:01.62,0:08:02.17,Sub,,0,0,0,,Si {\kf55}aplicas
+Dialogue: 0,0:08:02.17,0:08:02.58,Sub,,0,0,0,,Si aplicas {\kf41}estos
+Dialogue: 0,0:08:02.58,0:08:02.92,Sub,,0,0,0,,Si aplicas estos {\kf34}diez
+Dialogue: 0,0:08:02.92,0:08:03.54,Sub,,0,0,0,,Si aplicas estos diez {\kf62}cambios,
+Dialogue: 0,0:08:03.54,0:08:03.75,Sub,,0,0,0,,Si aplicas estos diez cambios, {\kf21}te
+Dialogue: 0,0:08:03.75,0:08:04.30,Sub,,0,0,0,,{\kf55}aseguro
+Dialogue: 0,0:08:04.30,0:08:04.58,Sub,,0,0,0,,aseguro {\kf28}que
+Dialogue: 0,0:08:04.58,0:08:04.78,Sub,,0,0,0,,aseguro que {\kf21}tu
+Dialogue: 0,0:08:04.78,0:08:04.99,Sub,,0,0,0,,aseguro que tu {\kf21}PC
+Dialogue: 0,0:08:04.99,0:08:05.75,Sub,,0,0,0,,aseguro que tu PC {\kf76}responderá
+Dialogue: 0,0:08:05.75,0:08:06.02,Sub,,0,0,0,,aseguro que tu PC responderá {\kf28}con
+Dialogue: 0,0:08:06.02,0:08:06.30,Sub,,0,0,0,,{\kf28}más
+Dialogue: 0,0:08:06.30,0:08:06.92,Sub,,0,0,0,,más {\kf62}rapidez,
+Dialogue: 0,0:08:06.92,0:08:07.40,Sub,,0,0,0,,más rapidez, {\kf48}estará
+Dialogue: 0,0:08:07.40,0:08:07.68,Sub,,0,0,0,,más rapidez, estará {\kf28}más
+Dialogue: 0,0:08:07.68,0:08:08.16,Sub,,0,0,0,,más rapidez, estará más {\kf48}limpia
+Dialogue: 0,0:08:08.16,0:08:08.30,Sub,,0,0,0,,más rapidez, estará más limpia {\kf14}y
+Dialogue: 0,0:08:08.30,0:08:08.85,Sub,,0,0,0,,{\kf55}tendrás
+Dialogue: 0,0:08:08.85,0:08:09.12,Sub,,0,0,0,,tendrás {\kf28}una
+Dialogue: 0,0:08:09.12,0:08:09.95,Sub,,0,0,0,,tendrás una {\kf83}experiencia
+Dialogue: 0,0:08:09.95,0:08:10.16,Sub,,0,0,0,,tendrás una experiencia {\kf21}de
+Dialogue: 0,0:08:10.16,0:08:10.43,Sub,,0,0,0,,tendrás una experiencia de {\kf28}uso
+Dialogue: 0,0:08:10.43,0:08:10.84,Sub,,0,0,0,,tendrás una experiencia de uso {\kf41}mucho
+Dialogue: 0,0:08:10.84,0:08:11.46,Sub,,0,0,0,,{\kf62}más
+Dialogue: 0,0:08:11.46,0:08:12.70,Sub,,0,0,0,,más {\kf124}fluida.
+Dialogue: 0,0:08:12.70,0:08:13.03,Sub,,0,0,0,,{\kf33}Dime
+Dialogue: 0,0:08:13.03,0:08:13.23,Sub,,0,0,0,,Dime {\kf20}en
+Dialogue: 0,0:08:13.23,0:08:13.49,Sub,,0,0,0,,Dime en {\kf26}los
+Dialogue: 0,0:08:13.49,0:08:14.35,Sub,,0,0,0,,Dime en los {\kf86}comentarios:
+Dialogue: 0,0:08:14.35,0:08:14.78,Sub,,0,0,0,,{\kf43}¿cuál
+Dialogue: 0,0:08:14.78,0:08:14.99,Sub,,0,0,0,,¿cuál {\kf21}de
+Dialogue: 0,0:08:14.99,0:08:15.41,Sub,,0,0,0,,¿cuál de {\kf43}estos
+Dialogue: 0,0:08:15.41,0:08:15.91,Sub,,0,0,0,,¿cuál de estos {\kf50}trucos
+Dialogue: 0,0:08:15.91,0:08:16.12,Sub,,0,0,0,,¿cuál de estos trucos {\kf21}no
+Dialogue: 0,0:08:16.12,0:08:16.83,Sub,,0,0,0,,¿cuál de estos trucos no {\kf71}conocías?
+Dialogue: 0,0:08:16.83,0:08:16.98,Sub,,0,0,0,,{\kf15}¿El
+Dialogue: 0,0:08:16.98,0:08:17.22,Sub,,0,0,0,,¿El {\kf23}atajo
+Dialogue: 0,0:08:17.22,0:08:17.33,Sub,,0,0,0,,¿El atajo {\kf12}de
+Dialogue: 0,0:08:17.33,0:08:17.68,Sub,,0,0,0,,¿El atajo de {\kf35}pantalla
+Dialogue: 0,0:08:17.68,0:08:18.07,Sub,,0,0,0,,¿El atajo de pantalla {\kf39}congelada
+Dialogue: 0,0:08:18.07,0:08:18.14,Sub,,0,0,0,,¿El atajo de pantalla congelada {\kf8}o
+Dialogue: 0,0:08:18.14,0:08:18.28,Sub,,0,0,0,,{\kf14}el
+Dialogue: 0,0:08:18.28,0:08:18.89,Sub,,0,0,0,,el {\kf61}portapapeles
+Dialogue: 0,0:08:18.89,0:08:19.08,Sub,,0,0,0,,el portapapeles {\kf19}con
+Dialogue: 0,0:08:19.08,0:08:19.59,Sub,,0,0,0,,el portapapeles con {\kf51}historial?
+Dialogue: 0,0:08:19.59,0:08:19.87,Sub,,0,0,0,,{\kf28}Si
+Dialogue: 0,0:08:19.87,0:08:20.14,Sub,,0,0,0,,Si {\kf28}te
+Dialogue: 0,0:08:20.14,0:08:20.78,Sub,,0,0,0,,Si te {\kf64}sirvió
+Dialogue: 0,0:08:20.78,0:08:21.06,Sub,,0,0,0,,Si te sirvió {\kf28}el
+Dialogue: 0,0:08:21.06,0:08:21.70,Sub,,0,0,0,,Si te sirvió el {\kf64}video,
+Dialogue: 0,0:08:21.70,0:08:22.34,Sub,,0,0,0,,Si te sirvió el video, {\kf64}déjame
+Dialogue: 0,0:08:22.34,0:08:22.55,Sub,,0,0,0,,{\kf21}un
+Dialogue: 0,0:08:22.55,0:08:22.89,Sub,,0,0,0,,un {\kf34}like
+Dialogue: 0,0:08:22.89,0:08:23.03,Sub,,0,0,0,,un like {\kf14}y
+Dialogue: 0,0:08:23.03,0:08:23.86,Sub,,0,0,0,,un like y {\kf83}suscríbete,
+Dialogue: 0,0:08:23.86,0:08:24.34,Sub,,0,0,0,,un like y suscríbete, {\kf48}porque
+Dialogue: 0,0:08:24.34,0:08:24.55,Sub,,0,0,0,,un like y suscríbete, porque {\kf21}en
+Dialogue: 0,0:08:24.55,0:08:24.75,Sub,,0,0,0,,{\kf21}el
+Dialogue: 0,0:08:24.75,0:08:25.30,Sub,,0,0,0,,el {\kf55}próximo
+Dialogue: 0,0:08:25.30,0:08:25.72,Sub,,0,0,0,,el próximo {\kf41}video
+Dialogue: 0,0:08:25.72,0:08:25.92,Sub,,0,0,0,,el próximo video {\kf21}te
+Dialogue: 0,0:08:25.92,0:08:26.20,Sub,,0,0,0,,el próximo video te {\kf28}voy
+Dialogue: 0,0:08:26.20,0:08:26.34,Sub,,0,0,0,,el próximo video te voy {\kf14}a
+Dialogue: 0,0:08:26.34,0:08:26.89,Sub,,0,0,0,,{\kf55}enseñar
+Dialogue: 0,0:08:26.89,0:08:27.16,Sub,,0,0,0,,enseñar {\kf28}los
+Dialogue: 0,0:08:27.16,0:08:27.58,Sub,,0,0,0,,enseñar los {\kf41}cinco
+Dialogue: 0,0:08:27.58,0:08:28.13,Sub,,0,0,0,,enseñar los cinco {\kf55}mejores
+Dialogue: 0,0:08:28.13,0:08:28.82,Sub,,0,0,0,,enseñar los cinco mejores {\kf69}programas
+Dialogue: 0,0:08:28.82,0:08:29.50,Sub,,0,0,0,,enseñar los cinco mejores programas {\kf69}gratuitos
+Dialogue: 0,0:08:29.50,0:08:29.64,Sub,,0,0,0,,{\kf14}y
+Dialogue: 0,0:08:29.64,0:08:29.85,Sub,,0,0,0,,y {\kf21}de
+Dialogue: 0,0:08:29.85,0:08:30.33,Sub,,0,0,0,,y de {\kf48}código
+Dialogue: 0,0:08:30.33,0:08:30.88,Sub,,0,0,0,,y de código {\kf55}abierto
+Dialogue: 0,0:08:30.88,0:08:31.16,Sub,,0,0,0,,y de código abierto {\kf28}que
+Dialogue: 0,0:08:31.16,0:08:31.50,Sub,,0,0,0,,y de código abierto que {\kf34}todo
+Dialogue: 0,0:08:31.50,0:08:32.04,Sub,,0,0,0,,{\kf54}usuario
+Dialogue: 0,0:08:32.04,0:08:32.25,Sub,,0,0,0,,usuario {\kf20}de
+Dialogue: 0,0:08:32.25,0:08:32.79,Sub,,0,0,0,,usuario de {\kf54}Windows
+Dialogue: 0,0:08:32.79,0:08:33.13,Sub,,0,0,0,,usuario de Windows {\kf34}debe
+Dialogue: 0,0:08:33.13,0:08:33.60,Sub,,0,0,0,,usuario de Windows debe {\kf47}tener.
+Dialogue: 0,0:08:33.60,0:08:33.95,Sub,,0,0,0,,{\kf35}¡Nos
+Dialogue: 0,0:08:33.95,0:08:34.37,Sub,,0,0,0,,¡Nos {\kf42}vemos
+Dialogue: 0,0:08:34.37,0:08:34.58,Sub,,0,0,0,,¡Nos vemos {\kf21}en
+Dialogue: 0,0:08:34.58,0:08:34.79,Sub,,0,0,0,,¡Nos vemos en {\kf21}el
+Dialogue: 0,0:08:34.79,0:08:35.35,Sub,,0,0,0,,¡Nos vemos en el {\kf56}próximo
+Dialogue: 0,0:08:35.35,0:08:35.84,Sub,,0,0,0,,¡Nos vemos en el próximo {\kf49}video!

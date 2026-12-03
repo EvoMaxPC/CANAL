@@ -28,7 +28,9 @@ BRAND_NAME = "EVO LABS PC"
 BRAND_TAG = "TU LABORATORIO DE PC"
 BRAND_PHIL = "Windows works for us, not us for Windows"
 
-_FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts")
+_ENGINE_DIR = os.path.dirname(os.path.abspath(__file__))
+_FONTS = os.path.join(_ENGINE_DIR, "..", "v4", "fonts")
+_PREVIEW = os.path.join(_ENGINE_DIR, "..", "v4")
 _FALLBACK_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 _FALLBACK_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 _FALLBACK_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
@@ -135,7 +137,7 @@ def logo_frame(t, dur=2.0, size=(1920, 1080), bg=None):
     → tagline → filosofía (aparece al final)."""
     w, h = size
     if bg is None:
-        bg_path = os.path.join(os.path.dirname(_FONTS), "..", "v3", "bg_brand.png")
+        bg_path = os.path.join(_ENGINE_DIR, "..", "v3", "bg_brand.png")
         bg = Image.open(bg_path).convert("RGB") if os.path.exists(bg_path) \
             else Image.new("RGB", size, BLACK)
     base = cover(bg, w, h).filter(ImageFilter.GaussianBlur(1.0))
@@ -195,11 +197,15 @@ def clamp01(x):
 
 # ---------------------------------------------------------------- SMOKE TEST
 if __name__ == "__main__":
-    out = os.path.join(os.path.dirname(_FONTS), "preview_brand.png")
+    out = os.path.join(_PREVIEW, "preview_brand.png")
     fr = logo_frame(1.5)
     fr.convert("RGB").save(out, quality=90)
     badge = chapter_badge(3)
     canvas = Image.new("RGBA", (1920, 1080), BLACK + (255,))
     canvas.alpha_composite(badge, (40, 36))
-    canvas.convert("RGB").save(os.path.join(os.path.dirname(_FONTS), "preview_badge.png"))
-    print("brand OK →", out)
+    canvas.convert("RGB").save(os.path.join(_PREVIEW, "preview_badge.png"))
+    # verificación de que Rajdhani y la foto SÍ cargan
+    assert font(40).getname()[0] == "Rajdhani", "fallback silencioso de fuente"
+    px = fr.convert("RGB").getpixel((80, 80))
+    assert sum(px) > 12, "bg de marca no cargó (fondo negro puro)"
+    print("brand OK (Rajdhani + bg marca) →", out)
