@@ -159,3 +159,24 @@
   cortes reaplicados (flash 81.8 en 53.55 s, fade 2.2 en 491.55 s). SRT
   byte-idéntico (md5 `f8985eb471b785e0564430956fcb89d5`); RMS −16.5 dB media /
   0.0 dB pico. Hoja: `v4/qc_polish_sheet.png`.
+
+## 15. Intro con efectos de retención (keywords grandes + flashes)
+
+- **`build_intro_v4.py`**: re-renderiza SOLO los segs 0-2 (hook) con duraciones
+  idénticas (14.08 / 13.67 / 13.67 s) — audio, SRT y bumpers intactos.
+- **6 keywords grandes** sincronizadas con la narración real (`D.BLOCKS[0]` +
+  cues del SRT), estilo placa INK + borde dorado + texto dorado 140-170 px, con
+  entrada (fundido + subida), barrido de brillo y salida:
+  - seg0: **NO PEDISTE** (local 4.10-6.55) y **CONSUMIR RECURSOS** (6.75-9.45)
+  - seg1: **GAMER POTENTE** (0.55-3.05) y **TU PC VUELE** (9.90-12.40)
+  - seg2: **TRUCO 8** (2.35-5.60) y **TRUCO 4** (8.50-11.35)
+- **Flash dorado** al arrancar cada beat (seg0 sincronizado con el whoosh de
+  SFX en RAW[0]=2.0; alphas 180→10 / 120→30).
+- Reconstrucción: seg_av 0-2 → `build_final_v4` (515.80 s) → concat bumper →
+  **536.00 s / 44,124,174 B**; SRT md5 idéntico (`f8985eb4…`); RMS −16.5 dB
+  idéntico; capítulos/Descripción sin cambios (timeline idéntico).
+- QC (11 frames): flashes detectados (media 119 / 60.6 / 58.2 vs ~21 base);
+  keywords en sus bandas (gold 23-70k px vs **control en 0**); geometría sin
+  solapes — placas en y682-857 (seg0), y117-289 (seg1), y600-744 (seg2),
+  libres de título, frase cinética, botones y subtítulos. Hoja:
+  `v4/qc_intro_sheet.png`.
