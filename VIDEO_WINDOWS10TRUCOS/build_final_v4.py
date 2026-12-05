@@ -271,8 +271,7 @@ if not (os.path.exists(sfx_path) and os.path.getsize(sfx_path) > 100_000):
 print("sfx ok", flush=True)
 
 # ================= 5) pasada 2: subs + grade + duck + 2-pass =================
-vf = (f"subtitles={ASS_PATH},"
-      "eq=contrast=1.05:saturation=1.13:brightness=0.004,format=yuv420p")
+vf = ("eq=contrast=1.05:saturation=1.13:brightness=0.004,format=yuv420p")
 af = ("[1:a]volume=-14dB,volume=2.4:enable='lt(t,1.35)',"
       "afade=t=in:st=0:d=0.7[m];"
       "[0:a]asplit=2[n1][n2];"

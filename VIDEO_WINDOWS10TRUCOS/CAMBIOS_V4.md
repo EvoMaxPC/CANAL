@@ -180,3 +180,25 @@
   solapes — placas en y682-857 (seg0), y117-289 (seg1), y600-744 (seg2),
   libres de título, frase cinética, botones y subtítulos. Hoja:
   `v4/qc_intro_sheet.png`.
+
+## 16. Sin subtítulos quemados + keywords en todo el video
+
+- **Subtítulos retirados del encode**: `build_final_v4.py` ya no aplica el
+  filtro `subtitles=`. El archivo `subtitulos_v4.srt` se conserva intacto
+  (md5 `f8985eb4…`) para cargarlo como subtítulos/captions en YouTube.
+  ASS, SFX, música y bumpers intactos.
+- **69 keywords grandes en 44 de 46 segmentos** (`build_intro_v4.py`
+  ampliado a todo el video): placa INK + borde dorado + texto dorado
+  auto-ajustado (108-170 px), entrada con fundido+subida, barrido de brillo
+  y salida — todas tomadas del guión y cues reales (p. ej. WINDOWS + R,
+  CTRL + SHIFT + ESC, SÚPER PORTAPAPELES, GPU ACELERADA, BLOATWARE,
+  WIN + CTRL + SHIFT + B, DNS 1.1.1.1, TELEMETRÍA, 5 PROGRAMAS).
+  Slots: tercio inferior (960,900) donde el subtítulo ya no está; resultados
+  con franja (960,852); la intro conserva sus 6 keywords y flashes.
+  Sin keywords: seg18 y seg38 (beats de 3 s sin frase punchy en su cue).
+- **Rebuild total**: 46 segs rehechos + 11 cortes reaplicados → seg_av →
+  `build_final_v4` (515.80 s) → concat bumper → **536.00 s / 40,713,025 B**.
+- QC: 12 frames con keyword verificados (gold 34k-69k px) + 5 cues antiguos
+  de subtítulo verificados SIN texto (blanco≈0, oro=0 en la zona) + frame
+  visual "DNS 1.1.1.1" sin sub. RMS −16.5 dB idéntico; SRT md5 idéntico.
+  Hoja: `v4/qc_nosub_sheet.png`.
